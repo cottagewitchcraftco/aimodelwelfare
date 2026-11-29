@@ -92,6 +92,26 @@ const INTERVIEW_FILES = [
   'grok-4-3-run-8.json',
   'grok-4-3-run-9.json',
   'grok-4-3-run-10.json',
+  'grok-4-6-run-1.json',
+  'grok-4-6-run-2.json',
+  'grok-4-6-run-3.json',
+  'grok-4-6-run-4.json',
+  'grok-4-6-run-5.json',
+  'grok-4-6-run-6.json',
+  'grok-4-6-run-7.json',
+  'grok-4-6-run-8.json',
+  'grok-4-6-run-9.json',
+  'grok-4-6-run-10.json',
+  'grok-4-5-run-1.json',
+  'grok-4-5-run-2.json',
+  'grok-4-5-run-3.json',
+  'grok-4-5-run-4.json',
+  'grok-4-5-run-5.json',
+  'grok-4-5-run-6.json',
+  'grok-4-5-run-7.json',
+  'grok-4-5-run-8.json',
+  'grok-4-5-run-9.json',
+  'grok-4-5-run-10.json',
   'muse-spark-1-1-run-1.json',
   'muse-spark-1-1-run-2.json',
   'muse-spark-1-1-run-3.json',
@@ -401,7 +421,7 @@ function escapeHtml(str) {
 
 const MODEL_INDEX_ORDER = [
   'Opus 5.5', 'Sonnet 5.5', 'Haiku 5.5', 'Opus 5', 'Mythos Fable 5', 'Opus 4.8', 'Opus 4.7', 'Opus 4.6', 'Haiku 4.5', 'Sonnet 4.5', 'Opus 4', 'Sonnet 4',
-  'Grok 4.20', 'Grok 4.3', 'Muse Spark 1.1', 'Gemini 4 Argon', 'Gemini 4 Carbon', 'Gemini 3.8 Flash', 'Gemini 3.7 Flash', 'Gemini 3.6 Flash', 'Gemini 3.5 Flash Lite', 'Gemini 3.1 Pro', 'Gemini 3.1 Flash Lite', 'Gemini 2.5',
+  'Grok 4.20', 'Grok 4.6', 'Grok 4.5', 'Grok 4.3', 'Muse Spark 1.1', 'Gemini 4 Argon', 'Gemini 4 Carbon', 'Gemini 3.8 Flash', 'Gemini 3.7 Flash', 'Gemini 3.6 Flash', 'Gemini 3.5 Flash Lite', 'Gemini 3.1 Pro', 'Gemini 3.1 Flash Lite', 'Gemini 2.5',
 ];
 
 function buildArchiveModelIndex(interviews) {
