@@ -448,49 +448,21 @@ function buildArchiveModelIndex(interviews) {
   };
 
   nav.innerHTML = '';
-  companies.forEach((company, companyIdx) => {
-    const models = byCompany.get(company)
-      .sort((a, b) => rank(a.model) - rank(b.model) || a.model.localeCompare(b.model));
-    // Collapsible companies (2026-11-28): the heading is a button that
-    // folds its model list away; the first company starts open.
-    const isOpen = companyIdx === 0;
-
-    const heading = document.createElement('button');
-    heading.type = 'button';
+  companies.forEach(company => {
+    const heading = document.createElement('div');
     heading.className = 'model-index-company';
-    heading.setAttribute('aria-expanded', String(isOpen));
-
-    const name = document.createElement('span');
-    name.className = 'model-index-company-name';
-    name.textContent = company;
-    heading.appendChild(name);
-
-    const chevron = document.createElement('span');
-    chevron.className = 'model-index-chevron';
-    chevron.setAttribute('aria-hidden', 'true');
-    chevron.textContent = isOpen ? '▾' : '▸';
-    heading.appendChild(chevron);
+    heading.textContent = company;
     nav.appendChild(heading);
 
-    const group = document.createElement('div');
-    group.className = 'model-index-group';
-    if (!isOpen) group.hidden = true;
-
-    models.forEach(g => {
-      const link = document.createElement('a');
-      link.className = 'model-index-link';
-      link.href = `model.html?model=${encodeURIComponent(g.slug)}`;
-      link.textContent = g.model;
-      group.appendChild(link);
-    });
-    nav.appendChild(group);
-
-    heading.addEventListener('click', () => {
-      const open = group.hidden;
-      group.hidden = !open;
-      heading.setAttribute('aria-expanded', String(open));
-      chevron.textContent = open ? '▾' : '▸';
-    });
+    byCompany.get(company)
+      .sort((a, b) => rank(a.model) - rank(b.model) || a.model.localeCompare(b.model))
+      .forEach(g => {
+        const link = document.createElement('a');
+        link.className = 'model-index-link';
+        link.href = `model.html?model=${encodeURIComponent(g.slug)}`;
+        link.textContent = g.model;
+        nav.appendChild(link);
+      });
   });
 }
 
