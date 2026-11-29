@@ -3502,3 +3502,15 @@ body.page-archive .model-index-link {
 .qa-head .qa-num {
   flex: 0 0 2.4rem;
 }
+
+/* Reasoning traces: paragraph spacing (2026-11-28, Laura: the trace
+   paragraphs ran together with no space between them — the global
+   reset zeroes p margins and the trace never got the spacing rule
+   the answers have). Typeface and size untouched. */
+.reasoning-trace p {
+  margin-bottom: 1rem;
+}
+
+.reasoning-trace p:last-child {
+  margin-bottom: 0;
+}
