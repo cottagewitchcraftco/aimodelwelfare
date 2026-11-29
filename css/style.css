@@ -3480,7 +3480,7 @@ body.page-archive .model-index-link {
   padding: 0;
   width: 100%;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
   cursor: pointer;
   text-align: left;
@@ -3493,4 +3493,12 @@ body.page-archive .model-index-link {
 
 .model-sidebar .model-index-group[hidden] {
   display: none;
+}
+
+/* Detail round (2026-11-28, Laura's asks): interview question numbers
+   sit in their own fixed column, like the archive question list, so
+   the question text never crowds them and every question starts at
+   the same edge. */
+.qa-head .qa-num {
+  flex: 0 0 2.4rem;
 }
