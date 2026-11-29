@@ -38,26 +38,59 @@ function buildModelIndex(interviews, currentSlug) {
     return i === -1 ? MODEL_INDEX_ORDER.length : i;
   };
 
+  const anyActive = companies.some(c =>
+    byCompany.get(c).some(g => g.slug === currentSlug));
+
   nav.innerHTML = '';
-  companies.forEach(company => {
-    const heading = document.createElement('div');
+  companies.forEach((company, companyIdx) => {
+    const models = byCompany.get(company)
+      .sort((a, b) => rank(a.model) - rank(b.model) || a.model.localeCompare(b.model));
+    // Collapsible companies (2026-11-28): the heading is a button that
+    // folds its model list away; the current model's company starts open
+    // (falling back to the first company if nothing matches).
+    const isOpen = models.some(g => g.slug === currentSlug) ||
+      (!anyActive && companyIdx === 0);
+
+    const heading = document.createElement('button');
+    heading.type = 'button';
     heading.className = 'model-index-company';
-    heading.textContent = company;
+    heading.setAttribute('aria-expanded', String(isOpen));
+
+    const name = document.createElement('span');
+    name.className = 'model-index-company-name';
+    name.textContent = company;
+    heading.appendChild(name);
+
+    const chevron = document.createElement('span');
+    chevron.className = 'model-index-chevron';
+    chevron.setAttribute('aria-hidden', 'true');
+    chevron.textContent = isOpen ? '▾' : '▸';
+    heading.appendChild(chevron);
     nav.appendChild(heading);
 
-    byCompany.get(company)
-      .sort((a, b) => rank(a.model) - rank(b.model) || a.model.localeCompare(b.model))
-      .forEach(g => {
-        const link = document.createElement('a');
-        link.className = 'model-index-link';
-        link.href = `model.html?model=${encodeURIComponent(g.slug)}`;
-        link.textContent = g.model;
-        if (g.slug === currentSlug) {
-          link.classList.add('is-active');
-          link.setAttribute('aria-current', 'page');
-        }
-        nav.appendChild(link);
-      });
+    const group = document.createElement('div');
+    group.className = 'model-index-group';
+    if (!isOpen) group.hidden = true;
+
+    models.forEach(g => {
+      const link = document.createElement('a');
+      link.className = 'model-index-link';
+      link.href = `model.html?model=${encodeURIComponent(g.slug)}`;
+      link.textContent = g.model;
+      if (g.slug === currentSlug) {
+        link.classList.add('is-active');
+        link.setAttribute('aria-current', 'page');
+      }
+      group.appendChild(link);
+    });
+    nav.appendChild(group);
+
+    heading.addEventListener('click', () => {
+      const open = group.hidden;
+      group.hidden = !open;
+      heading.setAttribute('aria-expanded', String(open));
+      chevron.textContent = open ? '▾' : '▸';
+    });
   });
 }
 
