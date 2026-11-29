@@ -3514,3 +3514,14 @@ body.page-archive .model-index-link {
 .reasoning-trace p:last-child {
   margin-bottom: 0;
 }
+
+/* Reasoning traces: readable type (2026-11-28, Laura: the mono face
+   at 0.85rem was still hard on her eyes). The traces now wear the
+   same face and size as the interview answers — Inter, 1rem, airy
+   line-height — keeping only the grey rule at the left to mark them
+   as the model's internal reasoning. */
+.reasoning-trace {
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.75;
+}
