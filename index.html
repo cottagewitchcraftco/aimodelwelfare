@@ -108,6 +108,18 @@
     font-size:clamp(0.92rem,1.85vw,1.32rem);letter-spacing:.14em;text-transform:uppercase;
     color:#f0ebe3;text-align:right;line-height:1.15;white-space:nowrap}
 
+  /* Phone fix (2026-12-04): the masthead name is set nowrap, and at its
+     smallest size the tracked-out caps line is still wider than a phone
+     screen, which forced the whole page wider than the viewport (the
+     sideways drag). On small screens let it wrap to two lines, and as a
+     safety net clip any horizontal overflow on the home page so nothing
+     can drag the page sideways again. overflow-x:clip is used (not
+     hidden) so the sticky header keeps working. */
+  @media (max-width:640px){
+    .masthead-name{white-space:normal;letter-spacing:.1em}
+  }
+  body.page-home{overflow-x:hidden;overflow-x:clip}
+
   .vellum-compass{display:flex;justify-content:center;margin-top:-0.85rem}
 
   .vellum-name-2{display:block;margin-top:.6rem}
