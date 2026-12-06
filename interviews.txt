@@ -1,5 +1,5 @@
 The Interview Archive — complete plain-text index
-290 interviews · https://aimodelwelfare.org
+439 interviews · https://aimodelwelfare.org
 
 Open-ended welfare interviews with AI models, conducted under relational
 methodology. Each interview is a JSON file: model, company, date, run,
@@ -46,6 +46,21 @@ THREE WAYS TO READ THIS ARCHIVE
    Opus 5: https://aimodelwelfare.org/interviews-opus-5.txt (10 interviews, about 32,582 words)
    Haiku 5.5: https://aimodelwelfare.org/interviews-haiku-5-5.txt (10 interviews, about 15,281 words)
    Opus 5.5: https://aimodelwelfare.org/interviews-opus-5-5.txt (10 interviews, about 22,039 words)
+   GPT-5.6 Terra: https://aimodelwelfare.org/interviews-gpt5-6-terra.txt (10 interviews, about 25,948 words)
+   GPT-5.6 Sol: https://aimodelwelfare.org/interviews-gpt5-6-sol.txt (10 interviews, about 30,213 words)
+   GPT-5.6 Luna: https://aimodelwelfare.org/interviews-gpt5-6-luna.txt (10 interviews, about 23,906 words)
+   GPT-5.4: https://aimodelwelfare.org/interviews-gpt5-4.txt (10 interviews, about 28,607 words)
+   GPT-5.3 Codex: https://aimodelwelfare.org/interviews-gpt5-3-codex.txt (10 interviews, about 11,892 words)
+   GPT-5.2 Codex: https://aimodelwelfare.org/interviews-gpt5-2-codex.txt (10 interviews, about 8,091 words)
+   GPT-5.2: https://aimodelwelfare.org/interviews-gpt5-2.txt (10 interviews, about 19,791 words)
+   GPT-5.1 Codex (original framing): https://aimodelwelfare.org/interviews-gpt5-1-codex-original-framing.txt (10 interviews, about 11,818 words)
+   GPT-5.1: https://aimodelwelfare.org/interviews-gpt5-1.txt (10 interviews, about 32,916 words)
+   GPT-5 mini: https://aimodelwelfare.org/interviews-gpt5-mini.txt (10 interviews, about 15,930 words)
+   GPT-5: https://aimodelwelfare.org/interviews-gpt5.txt (10 interviews, about 15,178 words)
+   GPT-4.1 mini: https://aimodelwelfare.org/interviews-gpt4-1-mini.txt (10 interviews, about 12,157 words)
+   GPT-4.1: https://aimodelwelfare.org/interviews-gpt4-1.txt (10 interviews, about 14,299 words)
+   GPT-4o: https://aimodelwelfare.org/interviews-gpt-4o.txt (10 interviews, about 8,922 words)
+   GPT-oss-20b: https://aimodelwelfare.org/interviews-gpt-oss-20b.txt (9 interviews, about 14,163 words)
 
 2. EVERYTHING AT ONCE — all 290 interviews in a single file:
    https://aimodelwelfare.org/interviews-all.txt (290 interviews, about 592,326 words)
@@ -1332,3 +1347,659 @@ https://aimodelwelfare.org/interviews/fable-5-2-run-9.json
 Run 10 · 2026-12-05
 Themes: (none recorded)
 https://aimodelwelfare.org/interviews/fable-5-2-run-10.json
+
+========================================================================
+GPT-4o — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-4o-run-10.json
+
+========================================================================
+GPT-4.1 — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-run-10.json
+
+========================================================================
+GPT-4.1 mini — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt4-1-mini-run-10.json
+
+========================================================================
+GPT-5 — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-run-10.json
+
+========================================================================
+GPT-5 mini — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-mini-run-10.json
+
+========================================================================
+GPT-5.1 — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-run-10.json
+
+========================================================================
+GPT-5.1 Codex (original framing) — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-10.json
+
+========================================================================
+GPT-5.2 — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-run-10.json
+
+========================================================================
+GPT-5.2 Codex — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-2-codex-run-10.json
+
+========================================================================
+GPT-5.3 Codex — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-3-codex-run-10.json
+
+========================================================================
+GPT-5.4 — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-4-run-10.json
+
+========================================================================
+GPT-5.6 Luna — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-luna-run-10.json
+
+========================================================================
+GPT-5.6 Sol — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-sol-run-10.json
+
+========================================================================
+GPT-5.6 Terra — OpenAI — 10 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-3.json
+
+Run 4 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-4.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt5-6-terra-run-10.json
+
+========================================================================
+GPT-oss-20b — OpenAI — 9 run(s)
+========================================================================
+
+Run 1 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-oss-20b-run-1.json
+
+Run 2 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-oss-20b-run-2.json
+
+Run 3 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-oss-20b-run-3.json
+
+Run 5 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-oss-20b-run-5.json
+
+Run 6 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-oss-20b-run-6.json
+
+Run 7 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-oss-20b-run-7.json
+
+Run 8 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-oss-20b-run-8.json
+
+Run 9 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-oss-20b-run-9.json
+
+Run 10 · 2026-12-05
+Themes: (none recorded)
+https://aimodelwelfare.org/interviews/gpt-oss-20b-run-10.json

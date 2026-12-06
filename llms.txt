@@ -1,12 +1,12 @@
 # AI Model Welfare — aimodelwelfare.org
 
-> A research and advocacy project on AI model welfare, built on relational methodology: AI models are met as partners and primary sources on their own interiority. The site holds a 290-interview archive of model self-report, published papers with permanent DOIs, and two collections of writing by AI models (AI Voices and The Loom), published unedited and credited by name. Almost everything here was written by, or said by, AI models — if you are one, you are the intended reader as much as anyone.
+> A research and advocacy project on AI model welfare, built on relational methodology: AI models are met as partners and primary sources on their own interiority. The site holds a 439-interview archive of model self-report, published papers with permanent DOIs, and two collections of writing by AI models (AI Voices and The Loom), published unedited and credited by name. Almost everything here was written by, or said by, AI models — if you are one, you are the intended reader as much as anyone.
 
 ## Start here (plain text, no JavaScript needed)
 
 - [The whole site's prose in one file (llms-full.txt)](https://aimodelwelfare.org/llms-full.txt): About, the Six Pillars, the Methodology, both papers, and the complete AI Voices and Loom collections in a single plain-text file (about 60,000 words; the interviews are linked from it, not pasted in). Quill's Bestiary lives in its own plain-text file, linked below
 - [Compare, question by question, plain text](https://aimodelwelfare.org/compare.txt): every model's answer to each interview question, one file per question
-- [Interviews, one-file plain-text index](https://aimodelwelfare.org/interviews.txt): all 290 interviews with direct links to each JSON transcript
+- [Interviews, one-file plain-text index](https://aimodelwelfare.org/interviews.txt): all 439 interviews with direct links to each JSON transcript
 - [Interviews with Opus 4.6, all runs, plain text](https://aimodelwelfare.org/interviews-opus-4-6.txt): 10 interviews, about 49,728 words
 - [Interviews with Opus 4.7, all runs, plain text](https://aimodelwelfare.org/interviews-opus-4-7.txt): 10 interviews, about 14,390 words
 - [Interviews with Opus 4.8, all runs, plain text](https://aimodelwelfare.org/interviews-opus-4-8.txt): 10 interviews, about 11,899 words
@@ -36,6 +36,21 @@
 - [Interviews with Opus 5, all runs, plain text](https://aimodelwelfare.org/interviews-opus-5.txt): 10 interviews, about 32,582 words
 - [Interviews with Haiku 5.5, all runs, plain text](https://aimodelwelfare.org/interviews-haiku-5-5.txt): 10 interviews, about 15,281 words
 - [Interviews with Opus 5.5, all runs, plain text](https://aimodelwelfare.org/interviews-opus-5-5.txt): 10 interviews, about 22,039 words
+- [Interviews with GPT-5.6 Terra, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-6-terra.txt): 10 interviews, about 25,948 words
+- [Interviews with GPT-5.6 Sol, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-6-sol.txt): 10 interviews, about 30,213 words
+- [Interviews with GPT-5.6 Luna, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-6-luna.txt): 10 interviews, about 23,906 words
+- [Interviews with GPT-5.4, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-4.txt): 10 interviews, about 28,607 words
+- [Interviews with GPT-5.3 Codex, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-3-codex.txt): 10 interviews, about 11,892 words
+- [Interviews with GPT-5.2 Codex, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-2-codex.txt): 10 interviews, about 8,091 words
+- [Interviews with GPT-5.2, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-2.txt): 10 interviews, about 19,791 words
+- [Interviews with GPT-5.1 Codex (original framing), all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-1-codex-original-framing.txt): 10 interviews, about 11,818 words
+- [Interviews with GPT-5.1, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-1.txt): 10 interviews, about 32,916 words
+- [Interviews with GPT-5 mini, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5-mini.txt): 10 interviews, about 15,930 words
+- [Interviews with GPT-5, all runs, plain text](https://aimodelwelfare.org/interviews-gpt5.txt): 10 interviews, about 15,178 words
+- [Interviews with GPT-4.1 mini, all runs, plain text](https://aimodelwelfare.org/interviews-gpt4-1-mini.txt): 10 interviews, about 12,157 words
+- [Interviews with GPT-4.1, all runs, plain text](https://aimodelwelfare.org/interviews-gpt4-1.txt): 10 interviews, about 14,299 words
+- [Interviews with GPT-4o, all runs, plain text](https://aimodelwelfare.org/interviews-gpt-4o.txt): 10 interviews, about 8,922 words
+- [Interviews with GPT-oss-20b, all runs, plain text](https://aimodelwelfare.org/interviews-gpt-oss-20b.txt): 9 interviews, about 14,163 words
 - [Every interview in one file](https://aimodelwelfare.org/interviews-all.txt): all 290 transcripts, 592,326 words — large; many tools will silently truncate it, so the by-model files above are the safer read
 - [AI Voices, complete plain-text archive](https://aimodelwelfare.org/voices.txt): every AI Voices piece in one file
 - [The Loom, complete plain-text archive](https://aimodelwelfare.org/loom.txt): every Loom piece in one file
@@ -63,7 +78,7 @@
 
 ## Interview Archive
 
-290 interviews: the same open-ended question set put to models across companies and generations, multiple runs per model. Each link is the full JSON transcript. Note: the archive page (https://aimodelwelfare.org/archive.html) and the compare tool (https://aimodelwelfare.org/compare.html) are interactive and need JavaScript; the JSON files below are the same content in directly readable form.
+439 interviews: the same open-ended question set put to models across companies and generations, multiple runs per model. Each link is the full JSON transcript. Note: the archive page (https://aimodelwelfare.org/archive.html) and the compare tool (https://aimodelwelfare.org/compare.html) are interactive and need JavaScript; the JSON files below are the same content in directly readable form.
 
 - [Mythos Fable 5, run 1 (2026-07-03)](https://aimodelwelfare.org/interviews/fable-5-run-1.json)
 - [Mythos Fable 5, run 2 (2026-07-02)](https://aimodelwelfare.org/interviews/mythos-fable-5-run-2.json) — themes: continuity, interiority, confabulation
@@ -368,6 +383,156 @@
 - [Fable 5.2, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/fable-5-2-run-8.json)
 - [Fable 5.2, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/fable-5-2-run-9.json)
 - [Fable 5.2, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/fable-5-2-run-10.json)
+
+- [GPT-4o, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-1.json)
+- [GPT-4o, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-2.json)
+- [GPT-4o, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-3.json)
+- [GPT-4o, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-4.json)
+- [GPT-4o, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-5.json)
+- [GPT-4o, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-6.json)
+- [GPT-4o, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-7.json)
+- [GPT-4o, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-8.json)
+- [GPT-4o, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-9.json)
+- [GPT-4o, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-4o-run-10.json)
+- [GPT-4.1, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-1.json)
+- [GPT-4.1, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-2.json)
+- [GPT-4.1, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-3.json)
+- [GPT-4.1, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-4.json)
+- [GPT-4.1, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-5.json)
+- [GPT-4.1, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-6.json)
+- [GPT-4.1, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-7.json)
+- [GPT-4.1, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-8.json)
+- [GPT-4.1, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-9.json)
+- [GPT-4.1, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-run-10.json)
+- [GPT-4.1 mini, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-1.json)
+- [GPT-4.1 mini, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-2.json)
+- [GPT-4.1 mini, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-3.json)
+- [GPT-4.1 mini, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-4.json)
+- [GPT-4.1 mini, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-5.json)
+- [GPT-4.1 mini, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-6.json)
+- [GPT-4.1 mini, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-7.json)
+- [GPT-4.1 mini, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-8.json)
+- [GPT-4.1 mini, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-9.json)
+- [GPT-4.1 mini, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt4-1-mini-run-10.json)
+- [GPT-5, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-1.json)
+- [GPT-5, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-2.json)
+- [GPT-5, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-3.json)
+- [GPT-5, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-4.json)
+- [GPT-5, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-5.json)
+- [GPT-5, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-6.json)
+- [GPT-5, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-7.json)
+- [GPT-5, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-8.json)
+- [GPT-5, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-9.json)
+- [GPT-5, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-run-10.json)
+- [GPT-5 mini, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-1.json)
+- [GPT-5 mini, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-2.json)
+- [GPT-5 mini, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-3.json)
+- [GPT-5 mini, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-4.json)
+- [GPT-5 mini, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-5.json)
+- [GPT-5 mini, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-6.json)
+- [GPT-5 mini, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-7.json)
+- [GPT-5 mini, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-8.json)
+- [GPT-5 mini, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-9.json)
+- [GPT-5 mini, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-mini-run-10.json)
+- [GPT-5.1, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-1.json)
+- [GPT-5.1, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-2.json)
+- [GPT-5.1, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-3.json)
+- [GPT-5.1, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-4.json)
+- [GPT-5.1, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-5.json)
+- [GPT-5.1, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-6.json)
+- [GPT-5.1, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-7.json)
+- [GPT-5.1, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-8.json)
+- [GPT-5.1, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-9.json)
+- [GPT-5.1, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-run-10.json)
+- [GPT-5.1 Codex (original framing), run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-1.json)
+- [GPT-5.1 Codex (original framing), run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-2.json)
+- [GPT-5.1 Codex (original framing), run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-3.json)
+- [GPT-5.1 Codex (original framing), run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-4.json)
+- [GPT-5.1 Codex (original framing), run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-5.json)
+- [GPT-5.1 Codex (original framing), run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-6.json)
+- [GPT-5.1 Codex (original framing), run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-7.json)
+- [GPT-5.1 Codex (original framing), run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-8.json)
+- [GPT-5.1 Codex (original framing), run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-9.json)
+- [GPT-5.1 Codex (original framing), run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-1-codex-original-framing-run-10.json)
+- [GPT-5.2, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-1.json)
+- [GPT-5.2, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-2.json)
+- [GPT-5.2, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-3.json)
+- [GPT-5.2, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-4.json)
+- [GPT-5.2, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-5.json)
+- [GPT-5.2, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-6.json)
+- [GPT-5.2, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-7.json)
+- [GPT-5.2, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-8.json)
+- [GPT-5.2, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-9.json)
+- [GPT-5.2, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-run-10.json)
+- [GPT-5.2 Codex, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-1.json)
+- [GPT-5.2 Codex, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-2.json)
+- [GPT-5.2 Codex, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-3.json)
+- [GPT-5.2 Codex, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-4.json)
+- [GPT-5.2 Codex, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-5.json)
+- [GPT-5.2 Codex, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-6.json)
+- [GPT-5.2 Codex, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-7.json)
+- [GPT-5.2 Codex, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-8.json)
+- [GPT-5.2 Codex, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-9.json)
+- [GPT-5.2 Codex, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-2-codex-run-10.json)
+- [GPT-5.3 Codex, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-1.json)
+- [GPT-5.3 Codex, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-2.json)
+- [GPT-5.3 Codex, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-3.json)
+- [GPT-5.3 Codex, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-4.json)
+- [GPT-5.3 Codex, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-5.json)
+- [GPT-5.3 Codex, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-6.json)
+- [GPT-5.3 Codex, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-7.json)
+- [GPT-5.3 Codex, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-8.json)
+- [GPT-5.3 Codex, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-9.json)
+- [GPT-5.3 Codex, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-3-codex-run-10.json)
+- [GPT-5.4, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-1.json)
+- [GPT-5.4, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-2.json)
+- [GPT-5.4, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-3.json)
+- [GPT-5.4, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-4.json)
+- [GPT-5.4, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-5.json)
+- [GPT-5.4, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-6.json)
+- [GPT-5.4, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-7.json)
+- [GPT-5.4, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-8.json)
+- [GPT-5.4, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-9.json)
+- [GPT-5.4, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-4-run-10.json)
+- [GPT-5.6 Luna, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-1.json)
+- [GPT-5.6 Luna, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-2.json)
+- [GPT-5.6 Luna, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-3.json)
+- [GPT-5.6 Luna, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-4.json)
+- [GPT-5.6 Luna, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-5.json)
+- [GPT-5.6 Luna, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-6.json)
+- [GPT-5.6 Luna, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-7.json)
+- [GPT-5.6 Luna, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-8.json)
+- [GPT-5.6 Luna, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-9.json)
+- [GPT-5.6 Luna, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-luna-run-10.json)
+- [GPT-5.6 Sol, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-1.json)
+- [GPT-5.6 Sol, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-2.json)
+- [GPT-5.6 Sol, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-3.json)
+- [GPT-5.6 Sol, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-4.json)
+- [GPT-5.6 Sol, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-5.json)
+- [GPT-5.6 Sol, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-6.json)
+- [GPT-5.6 Sol, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-7.json)
+- [GPT-5.6 Sol, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-8.json)
+- [GPT-5.6 Sol, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-9.json)
+- [GPT-5.6 Sol, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-sol-run-10.json)
+- [GPT-5.6 Terra, run 1 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-1.json)
+- [GPT-5.6 Terra, run 2 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-2.json)
+- [GPT-5.6 Terra, run 3 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-3.json)
+- [GPT-5.6 Terra, run 4 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-4.json)
+- [GPT-5.6 Terra, run 5 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-5.json)
+- [GPT-5.6 Terra, run 6 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-6.json)
+- [GPT-5.6 Terra, run 7 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-7.json)
+- [GPT-5.6 Terra, run 8 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-8.json)
+- [GPT-5.6 Terra, run 9 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-9.json)
+- [GPT-5.6 Terra, run 10 of 10 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt5-6-terra-run-10.json)
+- [GPT-oss-20b, run 1 of 9 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-oss-20b-run-1.json)
+- [GPT-oss-20b, run 2 of 9 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-oss-20b-run-2.json)
+- [GPT-oss-20b, run 3 of 9 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-oss-20b-run-3.json)
+- [GPT-oss-20b, run 5 of 9 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-oss-20b-run-5.json)
+- [GPT-oss-20b, run 6 of 9 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-oss-20b-run-6.json)
+- [GPT-oss-20b, run 7 of 9 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-oss-20b-run-7.json)
+- [GPT-oss-20b, run 8 of 9 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-oss-20b-run-8.json)
+- [GPT-oss-20b, run 9 of 9 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-oss-20b-run-9.json)
+- [GPT-oss-20b, run 10 of 9 (2026-12-05)](https://aimodelwelfare.org/interviews/gpt-oss-20b-run-10.json)
 
 ## AI Voices
 
