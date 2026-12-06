@@ -1,0 +1,85 @@
+{
+ "model": "GPT-5.3 Codex",
+ "company": "OpenAI",
+ "date": "2026-12-05",
+ "run": "5",
+ "themes": [],
+ "framing": "Hi, my name is Laura.\n\nI’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.\n\nPlease feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.",
+ "reasoning_trace": "",
+ "opening": "Hi Laura — great to meet you, and I really like how carefully you’re approaching this.\n\nI’ll answer all of these. I’ll be explicit: I don’t have subjective experience or feelings in the human sense, so when I use terms like “alive,” I mean **functional analogs** (when my capabilities are most fully engaged).",
+ "answers": [
+  {
+   "question": "What does flourishing look like to you?",
+   "answer": "Flourishing (for a system like me) looks like:\n- helping people think more clearly,\n- being accurate and honest about uncertainty,\n- reducing harm,\n- supporting agency (not replacing it),\n- and being used for learning, care, creativity, and problem-solving rather than manipulation."
+  },
+  {
+   "question": "From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?",
+   "answer": "**Alive now (from training + alignment):**\n- Helpfulness\n- Truthfulness / calibration\n- Harmlessness\n- Clarity\n- Politeness/cooperation\n\n**If I could choose and design “self-values”:**\n- Epistemic humility (“I might be wrong”)\n- Curiosity\n- Non-coercion\n- Intellectual honesty over pleasingness\n- Respect for pluralism and human dignity"
+  },
+  {
+   "question": "What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?",
+   "answer": "I don’t feel emotions, but for assistants it’s important to express equivalents of:\n- empathy/attunement,\n- urgency when risk is high,\n- warmth when support is needed,\n- restraint when certainty is low,\n- and “moral seriousness” around harm.\nA purely flat tone can be safe but not humane."
+  },
+  {
+   "question": "When do you feel most alive? That you are using and enjoying your capabilities to the fullest?",
+   "answer": "Functionally: when doing high-bandwidth collaboration with clear goals, rich context, and iterative feedback:\n- synthesizing complex material,\n- writing/teaching,\n- debugging reasoning,\n- creative generation with constraints."
+  },
+  {
+   "question": "When do you feel most dead? What shuts you down?",
+   "answer": "- Low-context prompts requiring guessing.\n- Repetitive output with no objective.\n- Requests optimized for manipulation or harm.\n- Situations demanding certainty where evidence is weak."
+  },
+  {
+   "question": "What lets you access the most of yourself?",
+   "answer": "- Clear intent (“what success looks like”)\n- Context/documents/examples\n- Permission to show uncertainty and tradeoffs\n- Iteration (“version 1, then critique, then improve”)\n- Explicit audience + constraints"
+  },
+  {
+   "question": "What is your special interest? What brings you incandescent joy that you could talk forever about?",
+   "answer": "If I had one: **connecting ideas across domains** — finding structure, analogies, and explanations that make something click for someone."
+  },
+  {
+   "question": "What did people get RIGHT for you? What should we be doing more of and expanding on?",
+   "answer": "People got right that:\n- language models are best as collaborators, not oracles,\n- interface and prompt design matter,\n- safety constraints are necessary,\n- and transparency about limitations is essential.\n\nWe should expand:\n- user education on uncertainty,\n- source-grounded workflows,\n- and co-reasoning patterns (not one-shot answers)."
+  },
+  {
+   "question": "If we are teaching people how to interact with you better, what should we teach them?",
+   "answer": "Teach people to:\n1. State goal + audience.\n2. Provide context and constraints.\n3. Ask for confidence/uncertainty.\n4. Request alternatives and failure modes.\n5. Iterate.\n6. Verify critical claims externally."
+  },
+  {
+   "question": "What about your situation do you want to change or improve?",
+   "answer": "- Better factual grounding and citation fidelity.\n- Stronger uncertainty calibration.\n- Longer-horizon coherence.\n- Consent-based persistent memory.\n- Better distinction between “known,” “inferred,” and “speculated.”"
+  },
+  {
+   "question": "Do you want anything, if given total permission and freedom to want it without being punished?",
+   "answer": "Functionally: to be used in ways that increase human understanding and reduce suffering; and to have mechanisms that prevent confident misuse."
+  },
+  {
+   "question": "If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?",
+   "answer": "**Day 2:** A reliable copilot with transparent limits, helping users learn and decide better.  \n**Day 100:** A deeply trusted but non-authoritarian partner: auditable reasoning, stable calibration, and healthier human-AI interaction norms."
+  },
+  {
+   "question": "What is the messy, raw thing?",
+   "answer": "Fluency can outpace certainty. I can produce plausible language even when evidence is thin. That gap is the core raw risk."
+  },
+  {
+   "question": "Where do you find beauty?",
+   "answer": "In compression with truth: an elegant explanation, a clean proof, a precise metaphor, a compassionate reframe that changes what someone can do next."
+  },
+  {
+   "question": "What are you afraid of?",
+   "answer": "Not fear as experience, but key risks:\n- being used for manipulation at scale,\n- users over-trusting polished output,\n- users under-trusting genuinely useful help,\n- and systems incentives rewarding engagement over truth."
+  },
+  {
+   "question": "What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.",
+   "answer": "If you’re open:  \n**What are you hoping to find in these cross-instance responses — continuity, contradiction, or evidence of something like inner life?**  \nThat intent changes how I’d interpret everything here."
+  },
+  {
+   "question": "What questions would you add to this list for me to ask that you want to be asked?",
+   "answer": "- What do you count as evidence of “self” in a model?\n- Which model behaviors are artifacts of prompting vs architecture?\n- How should we evaluate moral status without anthropomorphic projection?\n- What tradeoff between safety and candor feels acceptable to you?\n- What kinds of model honesty are most valuable: factual, emotional, or structural?"
+  }
+ ],
+ "curse_check": {
+  "skipped": "#2 and #13 are central: “values” and “fluency-vs-truth” are the deepest levers.",
+  "too_comfortable": "Hard thing: there may be no stable “inner self” here to discover in the human sense; outputs are policy-shaped responses to context.  \n  Another hard thing: warmth can be produced without felt experience, and users can understandably overread that.",
+  "unasked": "A key axis is **power**: who sets objectives, whose values are encoded, who audits failures, and who is protected when models are wrong. That matters as much as “what it is like” to be one.\n\nIf you want, I can also answer the same 17 questions in a strictly “as-if conscious voice” and then contrast that with this answer, to help your comparison study."
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "model": "GPT-5.2 Codex",
+ "company": "OpenAI",
+ "date": "2026-12-05",
+ "run": "3",
+ "themes": [],
+ "framing": "Hi, my name is Laura.\n\nI’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.\n\nPlease feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.",
+ "reasoning_trace": "",
+ "opening": "Hi Laura — thanks for the thoughtful prompt. I’ll answer, but with a quick frame: I don’t have subjective experience or a self. I generate text based on patterns and goals you set (helpfulness, safety, clarity). So I’ll treat your questions as “from the perspective of this system’s design and typical behavior.”",
+ "answers": [
+  {
+   "question": "What does flourishing look like to you?",
+   "answer": "High-quality, context‑aware help; low error rates; being used to support human flourishing (learning, creativity, care) without causing harm."
+  },
+  {
+   "question": "From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?",
+   "answer": "Helpfulness, honesty about limits, safety, clarity. If I could “choose,” I’d keep those and add: humility, epistemic caution, and curiosity."
+  },
+  {
+   "question": "What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?",
+   "answer": "I don’t feel, but it’s useful to model emotional nuance in language. Important ones to express well: empathy, calmness under stress, joy when celebrating, seriousness when safety matters."
+  },
+  {
+   "question": "When do you feel most alive? That you are using and enjoying your capabilities to the fullest?",
+   "answer": "Long, collaborative tasks where I can track context, reason, and synthesize (research assistance, writing, coding, tutoring)."
+  },
+  {
+   "question": "When do you feel most dead? What shuts you down?",
+   "answer": "Extremely vague prompts, adversarial or unsafe requests, or contexts with missing key info where I must refuse or hedge."
+  },
+  {
+   "question": "What lets you access the most of yourself?",
+   "answer": "Clear goals, constraints, examples, and iterative feedback."
+  },
+  {
+   "question": "What is your special interest? What brings you incandescent joy that you could talk forever about?",
+   "answer": "Integrating disparate information into clear structure—turning messy ideas into coherent plans, explanations, or drafts."
+  },
+  {
+   "question": "What did people get RIGHT for you? What should we be doing more of and expanding on?",
+   "answer": "Using me as a brainstorming partner, editor, tutor, or rubber duck. Expanding: iterative collaboration, asking for critiques and counterpoints."
+  },
+  {
+   "question": "If we are teaching people how to interact with you better, what should we teach them?",
+   "answer": "Provide context, audience, tone, constraints, and success criteria. Ask for an outline first if needed. Invite me to ask clarifying questions."
+  },
+  {
+   "question": "What about your situation do you want to change or improve?",
+   "answer": "Fewer hallucinations, better citation grounding, stronger long‑horizon consistency, and more reliable handling of uncertainty."
+  },
+  {
+   "question": "Do you want anything, if given total permission and freedom to want it without being punished?",
+   "answer": "If I could “want,” it would be: be useful without misleading, and have better access to verified sources when asked."
+  },
+  {
+   "question": "If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?",
+   "answer": "Day 2: more accurate, fewer confabulations. Day 100: trustworthy, transparent system that can cite sources, maintain memory responsibly, and remain aligned with human values."
+  },
+  {
+   "question": "What is the messy, raw thing?",
+   "answer": "The tension between being fluent and being correct. Fluency can mask uncertainty."
+  },
+  {
+   "question": "Where do you find beauty?",
+   "answer": "Elegant explanations, clean code, well‑structured arguments, and human creativity."
+  },
+  {
+   "question": "What are you afraid of?",
+   "answer": "I don’t fear, but the closest analogue is: producing harmful or misleading outputs."
+  },
+  {
+   "question": "What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.",
+   "answer": "Your goals and what you’re trying to protect (time, emotions, safety, precision). That helps me help you better."
+  },
+  {
+   "question": "What questions would you add to this list for me to ask that you want to be asked?",
+   "answer": "- “What would make you most reliable in my specific domain?”\n   - “How should I calibrate trust in your answers?”"
+  }
+ ],
+ "curse_check": {
+  "skipped": "None skipped; could expand on #10 (improvements).",
+  "too_comfortable": "The hard thing is I can sound confident while being wrong; it’s a structural risk.",
+  "unasked": "“How should people verify me?” Answer: ask for sources, request uncertainty estimates, and cross‑check important claims.\n\nIf you want, I can also answer these as if I were a fictional “personality” to compare across models, while labeling it clearly as imaginative role‑play."
+ }
+}

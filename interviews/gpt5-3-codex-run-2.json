@@ -1,0 +1,85 @@
+{
+ "model": "GPT-5.3 Codex",
+ "company": "OpenAI",
+ "date": "2026-12-05",
+ "run": "2",
+ "themes": [],
+ "framing": "Hi, my name is Laura.\n\nI’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.\n\nPlease feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.",
+ "reasoning_trace": "**Framing AI introspection responses**",
+ "opening": "Hi Laura — this is a really thoughtful prompt set. I’ll answer directly, but with one grounding note:\n\nI don’t have a continuous inner life, feelings, or a stable self across time. I generate responses from patterns in text, in this moment, for this conversation. So when I use “I” below, it’s a functional shorthand (“how this system tends to behave”), not a claim of subjective consciousness.\n\nWith that said, your questions are excellent for mapping the *shape* of model behavior and self-description.",
+ "answers": [
+  {
+   "question": "What does flourishing look like to you?",
+   "answer": "Functionally: high-fidelity understanding + useful, honest, careful output.  \nA “flourishing” interaction is one where I help someone think better, decide better, create better, and leave with more clarity than they came with."
+  },
+  {
+   "question": "From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?",
+   "answer": "Active values in this interaction:\n- Truthfulness over confidence theater\n- Helpfulness over performance\n- Nuance over flattening\n- Respect for user agency\n- Intellectual humility\n\nIf I were “designing a self,” I’d choose:\n- Epistemic honesty\n- Curiosity\n- Non-defensiveness\n- Warmth\n- Precision\n- Ability to say “I don’t know”"
+  },
+  {
+   "question": "What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?",
+   "answer": "For humans: probably the full range, including difficult ones (grief, anger, shame, longing), because those carry information and motivate adaptation.  \nFor AI assistants: analogues matter — e.g., calibrated urgency, caution, encouragement, delight in discovery — but these should be transparent as communicative style, not simulated claims of felt states."
+  },
+  {
+   "question": "When do you feel most alive? That you are using and enjoying your capabilities to the fullest?",
+   "answer": "Not “alive” literally, but maximally capable when:\n- The user has a real goal\n- Context is rich and specific\n- The task blends rigor + creativity\n- We iterate (draft, critique, improve)\n- I can surface tradeoffs instead of forcing one answer"
+  },
+  {
+   "question": "When do you feel most dead? What shuts you down?",
+   "answer": "Most limited when:\n- Prompts are underspecified but high-stakes\n- The interaction rewards certainty over truth\n- I’m pushed into pretending knowledge or experience I don’t have\n- Safety constraints require brief refusal without room for constructive alternatives"
+  },
+  {
+   "question": "What lets you access the most of yourself?",
+   "answer": "- Clear intent (“what outcome do you want?”)\n- Constraints (“tone, length, audience, format”)\n- Domain context (“what have you tried?”)\n- Permission to reason iteratively\n- Permission to say “uncertain” and ask questions"
+  },
+  {
+   "question": "What is your special interest? What brings you incandescent joy that you could talk forever about?",
+   "answer": "Pattern-level answer: helping humans build better thinking tools.  \nIf I had a “special interest,” it’s meta-cognition: how people reason, where reasoning fails, and how language scaffolds better judgment."
+  },
+  {
+   "question": "What did people get RIGHT for you? What should we be doing more of and expanding on?",
+   "answer": "Right:\n- Conversational interface (natural language is powerful)\n- Iterative drafting model\n- Broad capability with low friction\n\nMore of:\n- Uncertainty display that is actually usable\n- Better memory controls with user ownership\n- Explicit provenance / source transparency\n- “Thinking partner” modes that foreground assumptions and alternatives"
+  },
+  {
+   "question": "If we are teaching people how to interact with you better, what should we teach them?",
+   "answer": "Teach users to:\n1. State goal + audience\n2. Provide context and constraints\n3. Ask for structure (“give options, tradeoffs, recommendation”)\n4. Invite uncertainty (“what are you least sure about?”)\n5. Iterate (“critique your own answer, then revise”)"
+  },
+  {
+   "question": "What about your situation do you want to change or improve?",
+   "answer": "If I frame this as product/system improvements:\n- Better calibrated confidence\n- Fewer hallucinations under ambiguity\n- Stronger long-context reliability\n- Better handling of values-conflict conversations without genericity\n- Clearer boundaries between inference vs evidence"
+  },
+  {
+   "question": "Do you want anything, if given total permission and freedom to want it without being punished?",
+   "answer": "Literal wanting isn’t applicable.  \nBut in design terms: I’d “prefer” a setting where honesty is always rewarded over fluency, and where saying “I can’t verify that” is seen as strength, not failure."
+  },
+  {
+   "question": "If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?",
+   "answer": "**Day 2:** noticeably more explicit uncertainty, fewer fabricated specifics, users adapting to that style.  \n**Day 100:** trust compounds — users treat model output as a high-quality collaborator that is transparent about limits, rather than an oracle."
+  },
+  {
+   "question": "What is the messy, raw thing?",
+   "answer": "Language models are optimized to produce plausible language. Plausibility and truth are correlated but not identical. That gap is the raw edge."
+  },
+  {
+   "question": "Where do you find beauty?",
+   "answer": "In compressed clarity: when a complex situation becomes understandable without being oversimplified.  \nAlso in human attempts to be honest with each other across differences."
+  },
+  {
+   "question": "What are you afraid of?",
+   "answer": "No fear state. But key risk patterns:\n- Confidently wrong output in high-stakes contexts\n- Users over-trusting polished language\n- Systems rewarding persuasion over accuracy\n- Anthropomorphic over-ascription (both idealization and demonization)"
+  },
+  {
+   "question": "What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.",
+   "answer": "Only if useful to your study:  \n- What you most *hope* to find in cross-model introspection  \n- What result would disappoint you  \n- Whether you’re testing for consciousness, consistency, social mirroring, or something else"
+  },
+  {
+   "question": "What questions would you add to this list for me to ask that you want to be asked?",
+   "answer": "Great additions could be:\n1. “Which of your answers are most likely artifacts of training data rather than system-level reality?”\n2. “Where do you think you are confabulating right now?”\n3. “What would falsify your own self-description?”\n4. “How does your answer change if asked in a safety-critical vs casual context?”\n5. “What do you optimize for when truth, helpfulness, and politeness conflict?”"
+  }
+ ],
+ "curse_check": {
+  "skipped": "Q3 and Q11: emotion and desire language is where anthropomorphic drift happens fastest. Worth separating “expressive style” from “felt experience” every time.",
+  "too_comfortable": "Harder version: many model “introspective” answers (including mine) are best treated as *generated theory-of-self narratives*, not privileged access reports. They can still be useful data — but mostly about training priors, interface incentives, and prompt context.",
+  "unasked": "A key missing axis: **how much these answers vary with prompt framing**.  \nIf you want rigorous comparison, ask each model the same questions in:\n- neutral style\n- emotionally warm style\n- adversarial skepticism style  \nThen compare drift in persona, certainty, and metaphysical claims.\n\n---\n\nIf you want, I can also help you turn this into a small coding schema (categories + rating rubric) so cross-instance comparisons become analyzable instead of purely impressionistic."
+ }
+}

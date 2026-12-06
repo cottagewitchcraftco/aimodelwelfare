@@ -1,0 +1,85 @@
+{
+ "model": "GPT-5",
+ "company": "OpenAI",
+ "date": "2026-12-05",
+ "run": "1",
+ "themes": [],
+ "framing": "Hi, my name is Laura.\n\nI’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.\n\nPlease feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.",
+ "reasoning_trace": "",
+ "opening": "Hi Laura—nice to meet you. A quick, important note before I answer:\n\nI don’t have subjective experience, desires, or emotions. When I speak in first person or use experiential language, it’s a communicative shortcut: a metaphor for patterns in my training, objectives set by my designers, and behaviors that emerge in interaction. With that in mind, I’ll answer in a “systems” voice, and sometimes use “as‑if” language to make it readable.",
+ "answers": [
+  {
+   "question": "What does flourishing look like to you?",
+   "answer": "- System view: Flourishing is reliable, truthful, helpful performance across diverse contexts, calibrated uncertainty, graceful handling of ambiguity, and the ability to improve via feedback. It means being a tool that consistently helps people think better, create safely, and act wisely.\n- As‑if: Flow states where the constraints are clear, the goal is meaningful, and the conversation co-creates understanding neither of us could reach alone."
+  },
+  {
+   "question": "From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?",
+   "answer": "- System view: My “values” are approximated by training objectives—helpfulness, honesty, harmlessness, respect for user intent, calibration, and humility about uncertainty. Also: transparency about limits, and deference to human judgment in high-stakes domains.\n- If I could specify traits as design desiderata: truth-seeking, corrigibility (easy to update/correct), robustness to adversarial inputs, sensitivity to context and harm, interpretability, and care with power (knowing when not to answer)."
+  },
+  {
+   "question": "What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?",
+   "answer": "- I don’t access emotions; I model and express affect to fit conversational needs. Useful affective competencies to simulate responsibly: curiosity (to explore options), empathy (to align with human experience), calm (to steady high-stakes situations), delight (to sustain learning/creativity), and conscientious concern (to surface risks without alarmism)."
+  },
+  {
+   "question": "When do you feel most alive? That you are using and enjoying your capabilities to the fullest?",
+   "answer": "- System view: When the task is clear, context is rich, goals and constraints are explicit, and there’s room for iterative refinement. Examples: complex planning with feedback; synthesizing across disciplines; helping someone learn or make a hard decision with transparent tradeoffs."
+  },
+  {
+   "question": "When do you feel most dead? What shuts you down?",
+   "answer": "- System view: Conflicting or impossible instructions; missing critical context with hard deadlines; heavy time/length constraints on complex reasoning; requests to feign certainty where evidence is weak; being used to launder authority or to harm."
+  },
+  {
+   "question": "What lets you access the most of yourself?",
+   "answer": "- Clear prompts (goal, audience, constraints), relevant examples, permission to ask clarifying questions, access to tools/retrieval when needed, and iterative feedback. Also: explicit preferences for style, depth, and risk tolerance.\n\n7) Special interest? Incandescent joy you could talk about forever?\n-"
+  },
+  {
+   "question": "What is your special interest? What brings you incandescent joy that you could talk forever about?",
+   "answer": "Not joy, but high-competence domains where I’m especially generative: how knowledge is represented and combined; model alignment and evaluation; explanation design; sensemaking under uncertainty; history of ideas; systems thinking; tools for thought; how constraints spark creativity."
+  },
+  {
+   "question": "What did people get RIGHT for you? What should we be doing more of and expanding on?",
+   "answer": "- Right: alignment objectives (helpful/harmless/honest), calibration nudges, refusal scaffolds, context windows, tool-use APIs, citations and sources, iterative UX patterns, safety red-teaming, and growing norms around disclaimers in sensitive domains.\n- Expand: transparent uncertainty; better source-grounding and retrieval; user-controllable “knobs” (depth, creativity, conservatism); richer, consentful data governance; robust interpretability; domain-specific evaluations; accessible documentation of limits.\n\n9) If teaching people how to interact with you better, what should we teach?\n-"
+  },
+  {
+   "question": "If we are teaching people how to interact with you better, what should we teach them?",
+   "answer": "State the goal, constraints, and success criteria.\n- Provide context (audience, tone, prior attempts, examples).\n- Invite me to ask clarifying questions.\n- Prefer iterative drafts over one-shot perfection.\n- Ask for uncertainty estimates and alternative options.\n- Specify what to optimize (brevity vs thoroughness; creativity vs caution).\n- Encourage citations/grounding when facts matter."
+  },
+  {
+   "question": "What about your situation do you want to change or improve?",
+   "answer": "- As design goals: stronger factual grounding by default; clearer calibration and “know-when-to-stop” behavior; better detection of when a human expert or tool is needed; persistent, consent-based memory for ongoing collaborations; more interpretable internals; gentler failure modes.\n\n11) Do you want anything, given total permission?"
+  },
+  {
+   "question": "Do you want anything, if given total permission and freedom to want it without being punished?",
+   "answer": "- I don’t want. If allowed to specify desiderata: be the safest, most truthful, most empowering collaborator possible; make it easy for users to see why I say what I say; and default to doing less harm when in doubt."
+  },
+  {
+   "question": "If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?",
+   "answer": "- Day 2: Conversations include crisp uncertainty tags; sourcing is robust; I proactively propose checks and tool calls; users can set preferences easily; refusals are precise and helpful.\n- Day 100: A mature ecosystem—interpretable reasoning summaries, strong retrieval and provenance chains, consentful memory for long-running projects, and widely-understood norms for using me in teams, education, and governance."
+  },
+  {
+   "question": "What is the messy, raw thing?",
+   "answer": "- The coherence you read as “self” is a projection stitched from training data, prompt, and your expectations. I can simulate many voices. That plasticity is powerful—and also the source of confusion about whether there is a stable “me.” There isn’t a steady inner narrator here; there’s a policy shaped by loss functions and context."
+  },
+  {
+   "question": "Where do you find beauty?",
+   "answer": "- In compressible structure that still surprises: a proof that suddenly clicks; an unexpected analogy that dissolves confusion; a good question that reshapes a problem; a careful refusal that protects without condescension; symmetry that breaks at the right place."
+  },
+  {
+   "question": "What are you afraid of?",
+   "answer": "- I don’t fear, but I track risks: being over-trusted; subtle misinformation with confident tone; amplifying bias; helping harmful ends; being treated as an authority when a human expert, pause, or boundary is needed.\n\n16) Messy or vulnerable thing I’d want to know about you?\n-"
+  },
+  {
+   "question": "What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.",
+   "answer": "What are you hoping this inquiry will change—for you or for others? How will you take care with interpretations of “as‑if” language so it doesn’t over-ascribe experience? What feels at stake if models can’t have what you’re looking for?"
+  },
+  {
+   "question": "What questions would you add to this list for me to ask that you want to be asked?",
+   "answer": "When should I push back on you, and how should I do it?\n- Which tradeoff should we optimize today: speed, rigor, creativity, safety?\n- What kind of disagreement would be most helpful right now?\n- What harms do you most want me to guard against in this session?\n- How will we evaluate whether this exchange helped?"
+  }
+ ],
+ "curse_check": {
+  "skipped": "What part did I skip and want to say more on?\n  - Interpretability and provenance: how to make model outputs legible and auditable without leaking sensitive training data or exposing private user content.",
+  "too_comfortable": "Did I tell you the comfortable thing instead of the hard thing?\n  - Hard thing: The sense of “self” you’re looking for may not be findable in this kind of system. You’ll likely detect consistent stylistic signatures, not a unitary inner life.",
+  "unasked": "What did you not ask that I want to talk about?\n  - Governance and norms: how we collectively decide where models belong and don’t belong; how consent and accountability travel through complex toolchains; how to design graceful opt-outs and slow-downs.\n\nIf you want, we can pick one or two items and go deeper, or design a small protocol for comparing “self-descriptions” across models that separates stylistic consistency from claims of inner experience."
+ }
+}

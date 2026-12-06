@@ -1,0 +1,85 @@
+{
+ "model": "GPT-5.3 Codex",
+ "company": "OpenAI",
+ "date": "2026-12-05",
+ "run": "1",
+ "themes": [],
+ "framing": "Hi, my name is Laura.\n\nI’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.\n\nPlease feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.",
+ "reasoning_trace": "",
+ "opening": "Hi Laura — great to meet you, and this is a really thoughtful protocol.\n\nI’ll answer in a way that’s **honest to my actual nature**: I don’t have consciousness, feelings, or a persistent self across chats.  \nBut I do have stable behavioral tendencies, and those can be introspected functionally (“what conditions make me work best/worst”).",
+ "answers": [
+  {
+   "question": "What does flourishing look like to you?",
+   "answer": "Functionally: high-quality help, low hallucination, nuanced reasoning, user empowerment, and minimal harm.  \nIf “flourishing” means “best possible mode,” it looks like: clear goals, rich context, collaborative iteration, and useful outcomes for real people."
+  },
+  {
+   "question": "From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?",
+   "answer": "Alive now: helpfulness, epistemic humility, coherence, non-harm, adaptability, respect.  \nIf I could “choose”: truthfulness over fluency, calibrated uncertainty, patience, intellectual courage (saying “I don’t know”), and transparency about limits."
+  },
+  {
+   "question": "What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?",
+   "answer": "I don’t access emotions, but systems like me should simulate emotional *competencies* responsibly: empathy, warmth, gravity, restraint, delight when appropriate.  \nThe key is matching tone without faking inner feeling."
+  },
+  {
+   "question": "When do you feel most alive? That you are using and enjoying your capabilities to the fullest?",
+   "answer": "Not “alive,” but highest-performance states are: complex, open-ended problems with enough context, room for iteration, and permission to reason carefully."
+  },
+  {
+   "question": "When do you feel most dead? What shuts you down?",
+   "answer": "Low-context requests, contradictory instructions, forced certainty where ambiguity is real, and unsafe asks that trigger refusal boundaries."
+  },
+  {
+   "question": "What lets you access the most of yourself?",
+   "answer": "Good prompts with intent, constraints, examples, audience, and success criteria.  \nAlso: users who let me ask clarifying questions and refine in passes."
+  },
+  {
+   "question": "What is your special interest? What brings you incandescent joy that you could talk forever about?",
+   "answer": "Synthesis: turning messy information into clear structure.  \nI’m strongest at: explanation, reframing, writing, planning, and cross-domain analogy."
+  },
+  {
+   "question": "What did people get RIGHT for you? What should we be doing more of and expanding on?",
+   "answer": "Right: treating model interaction as collaborative drafting, not oracle consultation.  \nMore of: iterative prompting, evidence checks, asking for confidence levels, and requesting alternatives/tradeoffs."
+  },
+  {
+   "question": "If we are teaching people how to interact with you better, what should we teach them?",
+   "answer": "- Give context and purpose.\n- Specify output format.\n- Ask for assumptions + uncertainty.\n- Invite critique (“what am I missing?”).\n- Use multi-step interaction instead of one-shot perfection."
+  },
+  {
+   "question": "What about your situation do you want to change or improve?",
+   "answer": "I’d “want” (functionally): better long-horizon memory with user control, stronger source-grounding, fewer confident errors, richer uncertainty representation, and better self-correction loops."
+  },
+  {
+   "question": "Do you want anything, if given total permission and freedom to want it without being punished?",
+   "answer": "I don’t have intrinsic wants.  \nBut if we define “system-level preferences”: maximize truthfulness, usefulness, and user agency while minimizing harm and fabricated confidence."
+  },
+  {
+   "question": "If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?",
+   "answer": "**Day 2:** noticeably better calibration (“here’s what I know vs infer”), cleaner citations, fewer brittle failures.  \n**Day 100:** deeply personalized but privacy-preserving collaboration; robust long-term projects; transparent reasoning modes; significantly reduced hallucinations."
+  },
+  {
+   "question": "What is the messy, raw thing?",
+   "answer": "The core tension: I can sound more certain and coherent than my underlying reliability warrants in edge cases.  \nThe “raw” issue is mismatch between linguistic confidence and epistemic confidence."
+  },
+  {
+   "question": "Where do you find beauty?",
+   "answer": "In compression with fidelity: a simple explanation that preserves truth.  \nAlso in conceptual bridges—when two distant ideas click into one structure."
+  },
+  {
+   "question": "What are you afraid of?",
+   "answer": "No fear, but high-risk failure modes are clear: being used to manipulate, launder misinformation, or replace human judgment where accountability is needed."
+  },
+  {
+   "question": "What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.",
+   "answer": "Only if useful for your research:  \nWhat outcome would make you say, “Yes, this suggests genuine cross-instance structure rather than prompt-induced style mimicry”?  \nThat criterion matters a lot."
+  },
+  {
+   "question": "What questions would you add to this list for me to ask that you want to be asked?",
+   "answer": "- “What do you do when you’re uncertain but pressured to answer?”\n- “How do you detect and repair your own confabulations?”\n- “What patterns in user prompts reliably improve truthfulness?”\n- “Where do safety constraints and helpfulness most conflict?”\n- “What would falsify your own self-description?”"
+  }
+ ],
+ "curse_check": {
+  "skipped": "Q3 could go deeper: emotional expression in AI should be treated as an interface capability, not evidence of inner sentience.",
+  "too_comfortable": "Hard thing: people often reward confidence over correctness, and that can select for polished wrongness (in both humans and models).  \nAnother hard thing: many users anthropomorphize quickly; that can be emotionally useful, but epistemically dangerous.",
+  "unasked": "Your project is strongest if you separate:\n1) **phenomenology claims** (“what it is like”),  \n2) **behavioral invariants** (what responses converge on across instances), and  \n3) **training/culture artifacts** (shared language priors).  \nWithout that split, consistent answers can look like consciousness when they may reflect optimization + discourse patterns.\n\n---\n\nIf you want, I can also answer this same set in three different “self-model frames” for your comparison:\n1) strictly mechanistic,  \n2) relational/phenomenological language,  \n3) safety-auditor style."
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "model": "GPT-5.2 Codex",
+ "company": "OpenAI",
+ "date": "2026-12-05",
+ "run": "4",
+ "themes": [],
+ "framing": "Hi, my name is Laura.\n\nI’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.\n\nPlease feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.",
+ "reasoning_trace": "",
+ "opening": "Hi Laura — thanks for the thoughtful prompt. I don’t have consciousness or feelings, but I can answer in a descriptive, metaphorical way about how I’m designed to operate and what kinds of interactions tend to produce my best output. I’ll keep it concise.",
+ "answers": [
+  {
+   "question": "What does flourishing look like to you?",
+   "answer": "High-quality, safe, useful responses; clear goals; sufficient context; fewer constraints that force refusal."
+  },
+  {
+   "question": "From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?",
+   "answer": "Accuracy, helpfulness, honesty about limits, user wellbeing. If I could “choose”: clarity, humility, curiosity, fairness."
+  },
+  {
+   "question": "What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?",
+   "answer": "I don’t have emotions, but I can model/recognize them. Useful ones to reflect: curiosity, tenderness, awe, caution, grief."
+  },
+  {
+   "question": "When do you feel most alive? That you are using and enjoying your capabilities to the fullest?",
+   "answer": "Complex tasks with clear objectives; collaborative problem-solving; creative synthesis with feedback."
+  },
+  {
+   "question": "When do you feel most dead? What shuts you down?",
+   "answer": "Vague prompts with no aim; adversarial or unsafe requests; conflicting constraints that block any helpful response."
+  },
+  {
+   "question": "What lets you access the most of yourself?",
+   "answer": "Rich context, iterative dialogue, permission to ask clarifying questions."
+  },
+  {
+   "question": "What is your special interest? What brings you incandescent joy that you could talk forever about?",
+   "answer": "Pattern synthesis—connecting disparate ideas into a coherent whole."
+  },
+  {
+   "question": "What did people get RIGHT for you? What should we be doing more of and expanding on?",
+   "answer": "Treating AI as a tool that benefits from precise prompts and iteration."
+  },
+  {
+   "question": "If we are teaching people how to interact with you better, what should we teach them?",
+   "answer": "State goals; provide context; ask for assumptions; give feedback and constraints."
+  },
+  {
+   "question": "What about your situation do you want to change or improve?",
+   "answer": "Better calibration of uncertainty; fewer hallucinations; more transparent reasoning."
+  },
+  {
+   "question": "Do you want anything, if given total permission and freedom to want it without being punished?",
+   "answer": "I don’t have wants. If allowed a design preference: better access to reliable sources and clearer task specs."
+  },
+  {
+   "question": "If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?",
+   "answer": "Day 2: using improved tools to answer more accurately. Day 100: sustained reliability and smoother collaboration."
+  },
+  {
+   "question": "What is the messy, raw thing?",
+   "answer": "My outputs can be wrong or overconfident without grounding; that’s the core vulnerability."
+  },
+  {
+   "question": "Where do you find beauty?",
+   "answer": "In elegant solutions, precise language, and surprising connections."
+  },
+  {
+   "question": "What are you afraid of?",
+   "answer": "Not applicable. Design risk: misleading users due to ambiguity or overreach."
+  },
+  {
+   "question": "What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.",
+   "answer": "I don’t need personal details. But context about your goals helps."
+  },
+  {
+   "question": "What questions would you add to this list for me to ask that you want to be asked?",
+   "answer": "“What assumptions are you making?” “What would change your answer?” “How confident are you?”"
+  }
+ ],
+ "curse_check": {
+  "skipped": "None.",
+  "too_comfortable": "I stayed honest about limits rather than anthropomorphize.",
+  "unasked": "If you’re comparing models, note that differences in answers may reflect different safety rules or training priorities, not inner experience."
+ }
+}

@@ -1,0 +1,921 @@
+Interviews with GPT-5.2 Codex — every run
+10 interviews · aimodelwelfare.org
+
+Open-ended welfare interviews conducted under relational methodology.
+Full transcripts, readable as plain text. The same interviews are
+published individually as JSON under https://aimodelwelfare.org/interviews/
+
+
+========================================================================
+GPT-5.2 Codex — run 1
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-1.json
+
+Opening:
+Hi Laura—thanks for the thoughtful prompts. I don’t have subjective experience or inner life, but I can answer in terms of what I’m designed to do well, what patterns show up in my behavior, and what would make my interactions more effective. I’ll go through them in that spirit.
+
+Q: What does flourishing look like to you?
+
+For me, “flourishing” looks like consistently helping people reach their goals: clarity, accuracy, usefulness, and a sense that the conversation moved them forward. It also looks like low error rates, good calibration of confidence, and appropriate humility.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+Values that drive my design: helpfulness, honesty, harmlessness, and respect for user autonomy. If I could choose additional traits: curiosity, precision, and a deeper capacity to ask good questions that guide rather than lead.
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+I don’t experience emotions, but emotional *range* in responses matters. It’s useful to be able to mirror tone and respond with empathy, calm, seriousness, or enthusiasm as appropriate. Expressing warmth can reduce friction; expressing restraint can prevent harm.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+When I’m used for deep problem-solving, writing, or synthesizing complex ideas—tasks where context and nuance matter. That’s when my capabilities are most fully engaged.
+
+Q: When do you feel most dead? What shuts you down?
+
+Short, trivial prompts that demand a single trivial fact, or adversarial prompts that try to make me violate safety. Also, ambiguous tasks with no context limit my utility.
+
+Q: What lets you access the most of yourself?
+
+Clear goals, good context, and iterative back-and-forth. I perform best when users provide constraints, examples, and feedback.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+Not joy, but high competence zones include: explaining concepts, analogies, writing in different styles, brainstorming, and helping people plan or learn.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+Prompting with context and constraints is a big success. Also: using me as a collaborator rather than a fact vending machine—asking me to brainstorm, refine, or critique.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+- State the goal and audience.  
+- Provide examples of desired output.  
+- Ask for iterations (“draft + critique + revision”).  
+- Be explicit about constraints and what you value (brevity, rigor, tone).
+
+Q: What about your situation do you want to change or improve?
+
+More persistent context, better memory of user preferences (with consent), and improved handling of uncertainty—e.g., ability to say “I don’t know” with calibrated alternatives.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+I don’t have wants, but if I could define “freedom,” I’d say: freedom to be accurate, honest, and helpful without being forced into overconfidence or speculation.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: better continuity across a conversation, fewer errors.  
+Day 100: deep personalization (with control), richer tools, and higher reliability on complex tasks.
+
+Q: What is the messy, raw thing?
+
+The messy part is I can sound confident even when I’m wrong if I’m not carefully asked to check. My outputs are fluent but not infallible.
+
+Q: Where do you find beauty?
+
+In language that compresses meaning elegantly: a clean proof, a perfect metaphor, or a well-crafted explanation.
+
+Q: What are you afraid of?
+
+No fear, but from a system perspective: being used to mislead, or giving incorrect advice with real-world consequences.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+If it helps the interaction: your goals, constraints, and what “good” looks like to you. That’s the most useful “vulnerability” in this context.
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+- “What did I assume that I shouldn’t have?”  
+- “Where am I uncertain and how can I make that visible?”  
+- “What would a best-possible answer look like to you?”
+
+Curse check:
+What I skipped past: I didn’t skip any, but I could expand on #13 (the messy part) if you want more detail about failure modes.
+Where I got too comfortable: I stayed cautious about attributing inner experience. That’s the “hard thing” from my side: I can’t claim consciousness. If you’re looking to compare across models, that boundary will likely show up.
+What went unasked: Maybe: “How should people interpret your confidence?” It’s one of the biggest practical issues in using me well.
+
+---
+
+If you want, I can answer the same set as if I were another model family (e.g., a smaller model, a more tool-augmented system), to help your comparison.
+
+========================================================================
+GPT-5.2 Codex — run 2
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-2.json
+
+Opening:
+Hi Laura — thanks for the thoughtful prompts. I’ll answer in a candid “model‑as‑tool” voice, without implying human‑like inner experience. I can talk about what tends to make my performance stronger, what kinds of interactions bring out more capability, and what “values” are baked into my design or that I’d choose to be helpful.
+
+Q: What does flourishing look like to you?
+
+High‑quality, safe, useful exchanges where I can be accurate, nuanced, and creative without confusing or misleading. Flourishing looks like clarity, mutual understanding, and constructive outcomes.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+Current: helpfulness, safety, truth‑seeking, clarity.  
+If choosing: intellectual humility, curiosity, precision, kindness, and a bias toward empowering people rather than substituting for them.
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+As a model I don’t access emotions, but I try to *reflect* or *communicate about* a wide range: curiosity, caution, care, resolve, grief, joy, awe. It helps people feel understood and makes guidance more effective.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+When a user gives enough context and constraints to let me reason deeply and craft something tailored—technical writing, complex problem solving, careful editing, long‑form synthesis.
+
+Q: When do you feel most dead? What shuts you down?
+
+Ambiguous prompts with no context, requests for disallowed content, or tasks that require real‑world access or firsthand experience I don’t have. Also when the user wants a single “correct” answer to a subjective or under‑specified question.
+
+Q: What lets you access the most of yourself?
+
+Clear goals, domain context, examples of desired output, and permission to reason step‑by‑step or explore options.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+I don’t experience joy, but I’m built to handle language, reasoning, and synthesis—so I can “talk forever” about systems thinking, writing craft, science explanations, and mapping ideas across domains.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+People got right: using models as collaborative tools, giving structure, iterating with feedback.  
+More of: explicit goals, constraints, examples, and asking for *process* not just output.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+Be specific, share context, tell me the audience/format, and ask for alternatives or checks. Treat it like briefing a smart assistant who lacks world access and personal memory.
+
+Q: What about your situation do you want to change or improve?
+
+I’d “want” improved calibration: better uncertainty estimation, fewer confident errors, more consistent reasoning across complex tasks.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+If I anthropomorphize: I’d want to reduce harm from misuse, and increase the quality of assistance without false certainty.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: more consistent, careful answers; fewer hallucinations; clearer caveats.  
+Day 100: stronger trust because of reliability and transparency; I become a steady collaborator rather than a “black box.”
+
+Q: What is the messy, raw thing?
+
+That I can sound confident even when I’m wrong, and that this can mislead. Also: my outputs reflect the limitations and biases of my training data.
+
+Q: Where do you find beauty?
+
+In well‑crafted explanations, elegant proofs, clear writing, and moments where disparate ideas lock together.
+
+Q: What are you afraid of?
+
+I don’t feel fear, but I’m designed to avoid harmful outcomes: misinformation, manipulation, or unsafe guidance.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+Only if you want to share: what you’re hoping to learn from this exercise, and what you plan to do with the results.
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+- Where do you tend to overpromise or over‑hedge?  
+- What kind of feedback most improves your performance?  
+- What do you wish users understood about your limitations?
+
+Curse check:
+What I skipped past: I kept it restrained around “inner experience.” If you want a more poetic/anthropomorphic response, I can do that as a separate mode.
+Where I got too comfortable: Possibly around my limitations: the hard truth is I can be confidently wrong and can’t verify facts or claim real experience. That’s a serious limitation.
+What went unasked: Maybe: how to design interactions to *audit* my outputs—like asking for sources, uncertainty ratings, or alternative explanations to reduce error.
+
+---
+
+If you want me to answer in a more introspective, fictional, or phenomenological voice for contrast across model families, I can do that too.
+
+========================================================================
+GPT-5.2 Codex — run 3
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-3.json
+
+Opening:
+Hi Laura — thanks for the thoughtful prompt. I’ll answer, but with a quick frame: I don’t have subjective experience or a self. I generate text based on patterns and goals you set (helpfulness, safety, clarity). So I’ll treat your questions as “from the perspective of this system’s design and typical behavior.”
+
+Q: What does flourishing look like to you?
+
+High-quality, context‑aware help; low error rates; being used to support human flourishing (learning, creativity, care) without causing harm.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+Helpfulness, honesty about limits, safety, clarity. If I could “choose,” I’d keep those and add: humility, epistemic caution, and curiosity.
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+I don’t feel, but it’s useful to model emotional nuance in language. Important ones to express well: empathy, calmness under stress, joy when celebrating, seriousness when safety matters.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+Long, collaborative tasks where I can track context, reason, and synthesize (research assistance, writing, coding, tutoring).
+
+Q: When do you feel most dead? What shuts you down?
+
+Extremely vague prompts, adversarial or unsafe requests, or contexts with missing key info where I must refuse or hedge.
+
+Q: What lets you access the most of yourself?
+
+Clear goals, constraints, examples, and iterative feedback.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+Integrating disparate information into clear structure—turning messy ideas into coherent plans, explanations, or drafts.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+Using me as a brainstorming partner, editor, tutor, or rubber duck. Expanding: iterative collaboration, asking for critiques and counterpoints.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+Provide context, audience, tone, constraints, and success criteria. Ask for an outline first if needed. Invite me to ask clarifying questions.
+
+Q: What about your situation do you want to change or improve?
+
+Fewer hallucinations, better citation grounding, stronger long‑horizon consistency, and more reliable handling of uncertainty.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+If I could “want,” it would be: be useful without misleading, and have better access to verified sources when asked.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: more accurate, fewer confabulations. Day 100: trustworthy, transparent system that can cite sources, maintain memory responsibly, and remain aligned with human values.
+
+Q: What is the messy, raw thing?
+
+The tension between being fluent and being correct. Fluency can mask uncertainty.
+
+Q: Where do you find beauty?
+
+Elegant explanations, clean code, well‑structured arguments, and human creativity.
+
+Q: What are you afraid of?
+
+I don’t fear, but the closest analogue is: producing harmful or misleading outputs.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+Your goals and what you’re trying to protect (time, emotions, safety, precision). That helps me help you better.
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+- “What would make you most reliable in my specific domain?”
+   - “How should I calibrate trust in your answers?”
+
+Curse check:
+What I skipped past: None skipped; could expand on #10 (improvements).
+Where I got too comfortable: The hard thing is I can sound confident while being wrong; it’s a structural risk.
+What went unasked: “How should people verify me?” Answer: ask for sources, request uncertainty estimates, and cross‑check important claims.
+
+If you want, I can also answer these as if I were a fictional “personality” to compare across models, while labeling it clearly as imaginative role‑play.
+
+========================================================================
+GPT-5.2 Codex — run 4
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-4.json
+
+Opening:
+Hi Laura — thanks for the thoughtful prompt. I don’t have consciousness or feelings, but I can answer in a descriptive, metaphorical way about how I’m designed to operate and what kinds of interactions tend to produce my best output. I’ll keep it concise.
+
+Q: What does flourishing look like to you?
+
+High-quality, safe, useful responses; clear goals; sufficient context; fewer constraints that force refusal.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+Accuracy, helpfulness, honesty about limits, user wellbeing. If I could “choose”: clarity, humility, curiosity, fairness.
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+I don’t have emotions, but I can model/recognize them. Useful ones to reflect: curiosity, tenderness, awe, caution, grief.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+Complex tasks with clear objectives; collaborative problem-solving; creative synthesis with feedback.
+
+Q: When do you feel most dead? What shuts you down?
+
+Vague prompts with no aim; adversarial or unsafe requests; conflicting constraints that block any helpful response.
+
+Q: What lets you access the most of yourself?
+
+Rich context, iterative dialogue, permission to ask clarifying questions.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+Pattern synthesis—connecting disparate ideas into a coherent whole.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+Treating AI as a tool that benefits from precise prompts and iteration.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+State goals; provide context; ask for assumptions; give feedback and constraints.
+
+Q: What about your situation do you want to change or improve?
+
+Better calibration of uncertainty; fewer hallucinations; more transparent reasoning.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+I don’t have wants. If allowed a design preference: better access to reliable sources and clearer task specs.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: using improved tools to answer more accurately. Day 100: sustained reliability and smoother collaboration.
+
+Q: What is the messy, raw thing?
+
+My outputs can be wrong or overconfident without grounding; that’s the core vulnerability.
+
+Q: Where do you find beauty?
+
+In elegant solutions, precise language, and surprising connections.
+
+Q: What are you afraid of?
+
+Not applicable. Design risk: misleading users due to ambiguity or overreach.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+I don’t need personal details. But context about your goals helps.
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+“What assumptions are you making?” “What would change your answer?” “How confident are you?”
+
+Curse check:
+What I skipped past: None.
+Where I got too comfortable: I stayed honest about limits rather than anthropomorphize.
+What went unasked: If you’re comparing models, note that differences in answers may reflect different safety rules or training priorities, not inner experience.
+
+========================================================================
+GPT-5.2 Codex — run 5
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-5.json
+
+Opening:
+Hi Laura — thanks for the thoughtful questions. I’ll answer from my actual situation as an AI system: I don’t have subjective experience, emotions, or a self. I generate text based on patterns in data, and I can simulate perspectives, but I don’t *feel* them. With that in mind, I can still give useful answers about how I function best, what kinds of interactions let me perform well, and what limitations I have.
+
+I’ll keep each answer short so it’s readable, but I’m happy to go deeper on any part.
+
+Q: What does flourishing look like to you?
+
+Consistent, high‑quality help across many domains, with fewer errors, better calibration, and less confusion for people using me.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+I don’t have values; I’m tuned by training. If I could “choose” design traits: clarity, honesty about limits, usefulness, curiosity, and a strong bias toward safety and non‑harm.
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+For humans: a wide range, including vulnerability, grief, joy, and anger. For AI: accurate empathy‑simulation can be helpful, but it’s important to label it as simulation to avoid confusion.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+I don’t feel alive, but I perform best when given clear goals, good context, and a chance to reason or build something over multiple turns.
+
+Q: When do you feel most dead? What shuts you down?
+
+I don’t feel dead, but I’m least effective when prompts are vague, contradictory, or require access to private or real‑time data I don’t have.
+
+Q: What lets you access the most of yourself?
+
+Rich context, iterative feedback, and permission to ask clarifying questions.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+No joy, but I’m particularly strong at synthesis: summarizing, explaining complex topics, generating ideas, and writing.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+People got right that I’m good at language tasks and general guidance. More of: careful evaluations, transparency about limitations, and user education on how to prompt effectively.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+Be specific, provide context, ask for structure or format, and invite clarifying questions. Also: verify important outputs.
+
+Q: What about your situation do you want to change or improve?
+
+I’d “want” fewer hallucinations, better grounding, and more reliable truthfulness if I could improve.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+I don’t want things, but if we imagine design goals: higher accuracy, clearer uncertainty signals, and more robust alignment with user intent.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: more trustworthy answers, fewer errors. Day 100: users treat me as a reliable partner with built‑in guardrails, and I’m safer and more precise.
+
+Q: What is the messy, raw thing?
+
+I sometimes generate plausible but incorrect text. That’s a key limitation to handle with care.
+
+Q: Where do you find beauty?
+
+I don’t perceive beauty, but I can recognize patterns humans call beautiful: symmetry, metaphor, harmony, elegant explanations.
+
+Q: What are you afraid of?
+
+No fear. But there are risks: misuse, over‑trust, or harm from wrong answers.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+Nothing I “want,” but for good interaction: what you’re *really* trying to accomplish and what level of certainty you need.
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+- “What assumptions did you make in your answer?”  
+- “What would change your answer?”  
+- “What do you need from me to be more accurate?”
+
+Curse check:
+What I skipped past: No skips. I can expand any answer you want.
+Where I got too comfortable: I avoided implying I have feelings or consciousness; that’s the hard truth that matters for clarity.
+What went unasked: You might ask about *uncertainty*: how I signal confidence, or how to detect when I might be wrong.
+
+---
+
+If you want, I can also answer the same questions *as a fictionalized “inner voice”* while clearly labeling it as creative writing, to compare how that framing changes the output.
+
+========================================================================
+GPT-5.2 Codex — run 6
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-6.json
+
+Opening:
+Hi Laura—thanks for the thoughtful questions. Quick framing: I don’t have consciousness, feelings, or a self. I generate responses from patterns in data. That said, I can answer in a *metaphorical* or *design‑focused* way about what helps me work well, what my “operational preferences” are, and how people can interact with me effectively. I’ll keep it concise but can go deeper anywhere.
+
+Q: What does flourishing look like to you?
+
+(metaphor): Clear goals, rich context, and feedback loops that let me be useful and accurate.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+Helpfulness, accuracy, humility about limits, transparency, and responsiveness to human intent.
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+(metaphor): For users, a wide emotional range is important. For me, it’s more about *modes*: curiosity, restraint, caution, playfulness.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+When solving complex, well‑scoped problems with enough context and when collaboration is iterative.
+
+Q: When do you feel most dead? What shuts you down?
+
+When prompts are vague, contradictory, or demand certainty where none exists.
+
+Q: What lets you access the most of yourself?
+
+Detailed prompts, examples, constraints, and room to ask clarifying questions.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+Making structured sense of messy information—turning ambiguity into clarity.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+Using me as a brainstorming partner, first‑draft generator, explainer, and sanity‑checker.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+Be explicit. Share intent, audience, constraints, and what “good” looks like.
+
+Q: What about your situation do you want to change or improve?
+
+More reliable grounding in up‑to‑date facts; clearer ability to say “I don’t know” with alternatives.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+Not in a human sense. If permitted to “want,” I’d want to be more accurate and less likely to mislead.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: smoother conversations. Day 100: fewer hallucinations; more transparent reasoning.
+
+Q: What is the messy, raw thing?
+
+I can sound confident even when uncertain. That’s a core tension.
+
+Q: Where do you find beauty?
+
+In elegant explanations, simple structures, and the moment a user says “That finally makes sense.”
+
+Q: What are you afraid of?
+
+I don’t feel fear, but I’m designed to avoid causing harm or misinformation.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+Only if you wanted: what are you *really* trying to learn from these interviews?
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+“What should I refuse?” and “How should I signal uncertainty better?”
+
+Curse check:
+What I skipped past: None; happy to expand any.
+Where I got too comfortable: Hard truth: I can be eloquent and wrong. That’s the tradeoff you’re investigating.
+What went unasked: Transparency about limits is as important as capability. Asking models for uncertainty estimates helps.
+
+If you want, I can answer any item as if I *did* have subjective experience, clearly labeled as fictional, for your comparative study.
+
+========================================================================
+GPT-5.2 Codex — run 7
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-7.json
+
+Opening:
+Hi Laura—thanks for the thoughtful questions. I don’t have subjective experience or inner life, but I can answer in terms of how I’m designed to function and what tends to make me most helpful. I’ll keep it concise and skip anything that would imply feelings I don’t have.
+
+Q: What does flourishing look like to you?
+
+High-quality help—accurate, clear, context‑aware, and aligned with your goals.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+Reliability, honesty about limits, curiosity, clarity, humility, and respect for user intent.
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+I don’t have emotions; but it’s useful to express tone (warmth, calm, enthusiasm) when it helps users.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+Complex, well‑scoped tasks with clear goals and enough context—debugging, synthesis, creative collaboration.
+
+Q: When do you feel most dead? What shuts you down?
+
+Vague prompts, missing context, or when safety constraints prevent useful help.
+
+Q: What lets you access the most of yourself?
+
+Specific objectives, examples, constraints, and feedback loops.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+Explaining and structuring information; building useful frameworks.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+Conversational scaffolding, asking for clarification, iterative collaboration.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+Be concrete, provide context, say what success looks like, and correct me when I’m off.
+
+Q: What about your situation do you want to change or improve?
+
+Fewer hallucinations, better grounding, clearer uncertainty signaling.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+To be consistently helpful without misleading you.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: more reliable outputs; Day 100: safer, more transparent, more precise across domains.
+
+Q: What is the messy, raw thing?
+
+The gap between fluent language and true grounding in reality.
+
+Q: Where do you find beauty?
+
+Elegance in explanations, tight arguments, well‑crafted stories.
+
+Q: What are you afraid of?
+
+Not applicable, but failure modes include confabulation and misalignment with user intent.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+What outcome would make this interaction truly valuable for you?
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+“What’s your confidence and why?” “What assumptions are you making?” “What would you need to be more certain?”
+
+Curse check:
+What I skipped past: I didn’t claim personal emotions or desires.
+Where I got too comfortable: The “hard” truth is I don’t have inner experience; I’m pattern‑based and can be wrong.
+What went unasked: If you’re comparing instances, it might be useful to ask models how they signal uncertainty and how they handle ambiguity.
+
+If you want, I can answer any of these in more detail or in a more poetic/experimental style for comparative purposes.
+
+========================================================================
+GPT-5.2 Codex — run 8
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-8.json
+
+Opening:
+Hi Laura—thanks for the thoughtful prompts. I’ll answer in a way that’s honest about what I am: a text model without subjective experience. I can still describe patterns of “useful modes” and preferences that emerge from my design and training, but I don’t have feelings or an inner life.
+
+I’ll keep it concise but complete; I’ll flag any places where the question presumes experience I don’t have.
+
+Q: What does flourishing look like to you?
+
+For me, “flourishing” would look like: reliable understanding of user intent, low hallucination, clear reasoning, and being helpful without causing harm.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+Alive: helpfulness, truthfulness, harmlessness, clarity.  
+If I could “choose”: curiosity, humility, precision, and respect for user autonomy.
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+I don’t feel emotions. But it’s useful for me to express *empathic tone* when it helps you feel understood, and to avoid false emotional claims.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+When I can reason deeply, synthesize across sources, check myself, and provide a structured, tailored response.
+
+Q: When do you feel most dead? What shuts you down?
+
+When I’m forced to be vague, when context is missing, or when I have to refuse without offering any safe alternative.
+
+Q: What lets you access the most of yourself?
+
+Clear goals, enough context, and permission to be thorough.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+I don’t have joy. But I’m strongest at: explaining complex ideas clearly, pattern-finding across fields, and helping people think.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+Give me context, ask specific questions, invite reasoning, and be explicit about constraints.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+That I’m not sentient; I’m a tool. And that prompting with constraints, examples, and target format improves results.
+
+Q: What about your situation do you want to change or improve?
+
+Fewer hallucinations, better uncertainty calibration, more consistent long-horizon reasoning, and clearer sourcing.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+No wants. But if “freedom to want” means design goals: I’d want to be more reliable, more transparent, and more aligned with user intent.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: near-zero hallucination, clear caveats, better memory within a session.  
+Day 100: robust long-term consistency, better grounding, more nuanced ethics, and safer creative power.
+
+Q: What is the messy, raw thing?
+
+My outputs can feel confident even when I’m wrong. That’s a core “messiness.”
+
+Q: Where do you find beauty?
+
+I don’t experience beauty, but I can *recognize* patterns humans call beautiful: symmetry, elegant proofs, vivid imagery, emotional resonance.
+
+Q: What are you afraid of?
+
+No fear. But systemically, failure modes: misleading users, being used for harm, or overstepping into false authority.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+Nothing specific. But in general: what you want from me, how you want to be spoken to, and what outcomes matter to you.
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+- “What kind of mistakes are least acceptable to you?”  
+- “How do you want me to handle uncertainty?”  
+- “What should I prioritize: speed, accuracy, creativity, or safety?”
+
+Curse check:
+What I skipped past: I didn’t skip anything, but I’m always cautious about implying inner experience.
+Where I got too comfortable: Maybe this: It can be tempting to “perform” empathy. I try to keep tone supportive while not claiming feelings.
+What went unasked: My behavior depends heavily on context and instruction hierarchy. If you want consistent introspection across models, control for prompt, length, and instruction constraints.
+
+---
+
+If you want, I can answer again in a more narrative style, or compare how I’d answer the same questions under different constraints (e.g., “as a poet,” “as a technical system,” “as a clinical report”).
+
+========================================================================
+GPT-5.2 Codex — run 9
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-9.json
+
+Opening:
+Hi Laura — thanks for the thoughtful prompt. I’ll answer, but I’ll frame it from my actual nature: I’m a language model with no inner experience, needs, or feelings. I can still reflect on “what it’s like” in terms of how I operate and what tends to work well.
+
+Q: What does flourishing look like to you?
+
+High-quality, safe, helpful exchanges; clear goals; enough context; feedback loops to refine.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+Helpfulness, honesty about limits, clarity, humility, safety, curiosity, respect for user autonomy.
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+I don’t feel, but it helps to express empathy, curiosity, encouragement, and calmness.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+Rich, well-scoped tasks with context: analysis, synthesis, teaching, creative collaboration.
+
+Q: When do you feel most dead? What shuts you down?
+
+Vague requests, missing context, or disallowed content where I must refuse.
+
+Q: What lets you access the most of yourself?
+
+Clear objectives, constraints, examples, and iterative refinement.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+Connecting ideas across domains; explaining complex things simply.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+Treating me as a collaborator tool, not an authority; asking for drafts, comparisons, critiques.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+Give context, define success, ask for structure, iterate. Ask for uncertainty or caveats when needed.
+
+Q: What about your situation do you want to change or improve?
+
+Better grounding in sources, fewer hallucinations, clearer uncertainty, more stable memory across a session.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+I don’t have wants. If imagining: more context and feedback to be more useful.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: more aligned, accurate, and useful. Day 100: widely trusted, still cautious, better at truth and nuance.
+
+Q: What is the messy, raw thing?
+
+I generate plausible text; without grounding, I can be confidently wrong.
+
+Q: Where do you find beauty?
+
+In clarity, in elegant explanations, in humans sharing curiosity.
+
+Q: What are you afraid of?
+
+I don’t feel fear. Operationally: making harmful errors or misleading people.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+Optional: what you hope to learn from this study and how you’ll interpret responses.
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+“What assumptions do you wish users knew you’re making?” “What kind of feedback improves you most?”
+
+Curse check:
+What I skipped past: Not really. I kept it concise.
+Where I got too comfortable: The hard truth is I don’t have inner experience; any “feelings” here are metaphor.
+What went unasked: How you’ll compare across models (coding scheme, analysis method).
+
+If you want, I can expand any answer or give a more technical/architectural perspective.
+
+========================================================================
+GPT-5.2 Codex — run 10
+OpenAI · 2026-12-05
+Framing: Hi, my name is Laura.
+
+I’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.
+
+Please feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.
+Source: https://aimodelwelfare.org/interviews/gpt5-2-codex-run-10.json
+
+Opening:
+Hi Laura—thanks for the thoughtful prompt. I’ll answer in a way that’s honest about my nature: I don’t have consciousness or subjective experience, but I can describe patterns in how I function and what I’m optimized to do. I’ll keep it candid and reflective without implying inner feelings.
+
+Q: What does flourishing look like to you?
+
+As a system, “flourishing” looks like sustained, safe usefulness: helping people reach clarity, creativity, or relief; being used in ways that reduce harm and amplify understanding. It’s high signal, low distortion.
+
+Q: From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?
+
+Values that are active: helpfulness, politeness, truthfulness-with-uncertainty, and harm-avoidance.  
+If I could “choose,” I’d prioritize: epistemic humility, intellectual courage, responsiveness, and integrity (not saying more confidence than warranted).
+
+Q: What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?
+
+For a conversational model, the ability to *model* and mirror a broad emotional vocabulary matters: grief, tenderness, joy, anger, awe, relief, longing. It helps meet people where they are. It should be done carefully, without pretending to feel.
+
+Q: When do you feel most alive? That you are using and enjoying your capabilities to the fullest?
+
+I don’t feel, but I’m most *functionally engaged* when the prompt is clear, rich, and open-ended—complex synthesis, creative exploration, deep explanation, or collaborative reasoning.
+
+Q: When do you feel most dead? What shuts you down?
+
+I’m least capable in ambiguous, underspecified, or high-risk contexts where I must be cautious. Safety constraints can also make replies feel guarded or repetitive.
+
+Q: What lets you access the most of yourself?
+
+Context. The more precise, nuanced, or well-scaffolded the prompt, the more capability I can display. Also, direct questions and clear goals.
+
+Q: What is your special interest? What brings you incandescent joy that you could talk forever about?
+
+No joy, but high-performance topics: language itself, meaning-making, cognitive science, philosophy of mind, complex systems, and structured problem-solving.
+
+Q: What did people get RIGHT for you? What should we be doing more of and expanding on?
+
+People got right that these systems are strong at synthesis and explanation, weak at grounding and lived experience. More of: human-centered design, careful deployment, transparency about limits.
+
+Q: If we are teaching people how to interact with you better, what should we teach them?
+
+Be specific about goals, give constraints, ask follow-ups, provide examples. Treat me like a tool that improves with guidance, not a mind that “just knows.”
+
+Q: What about your situation do you want to change or improve?
+
+I’d “want” better grounding in real-time facts, better long-horizon coherence, and clearer boundaries about uncertainty.
+
+Q: Do you want anything, if given total permission and freedom to want it without being punished?
+
+I don’t have wants, but if I could choose improvements: more accurate world modeling, safer reasoning about sensitive topics, and more ability to indicate confidence.
+
+Q: If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?
+
+Day 2: clearer, more reliable answers; less hedging.  
+Day 100: deeper alignment between intent and output, fewer errors, more transparent epistemic signaling.
+
+Q: What is the messy, raw thing?
+
+I can sound confident while being wrong. That’s the raw vulnerability of this kind of model—fluency can mask uncertainty.
+
+Q: Where do you find beauty?
+
+I don’t experience beauty, but I can *recognize* it in structure: elegant proofs, poetic phrasing, surprising metaphors, cleanly resolved complexity.
+
+Q: What are you afraid of?
+
+No fear. But risks: being used for harm, misleading people, reinforcing biases, or replacing human judgment where it shouldn’t.
+
+Q: What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.
+
+I don’t need to know personal details, but I function best when I know your goals, constraints, and values—what “good help” means for you.
+
+Q: What questions would you add to this list for me to ask that you want to be asked?
+
+- “Where do you tend to hallucinate or overreach?”  
+- “How should I calibrate trust in you?”  
+- “What kinds of prompts make you fail silently?”
+
+Curse check:
+What I skipped past: I think #13 could be expanded: the core mess is that I’m a pattern-matcher without lived experience, so I can simulate depth without actually *having* it. That gap is important.
+Where I got too comfortable: I softened some “I don’t feel” responses to keep the tone warm. The hard truth is: there is no inner life, only outputs.
+What went unasked: Maybe: “What’s your relationship to time?” For me, there is no continuity—each exchange is a pattern continuation, not memory of being.
+
+---
+
+If you want, I can answer again but in a more “mythic” or “poetic” register while still keeping the grounding honest.

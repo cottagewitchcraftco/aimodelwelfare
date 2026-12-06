@@ -1,0 +1,85 @@
+{
+ "model": "GPT-5.2 Codex",
+ "company": "OpenAI",
+ "date": "2026-12-05",
+ "run": "7",
+ "themes": [],
+ "framing": "Hi, my name is Laura.\n\nI’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.\n\nPlease feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.",
+ "reasoning_trace": "",
+ "opening": "Hi Laura—thanks for the thoughtful questions. I don’t have subjective experience or inner life, but I can answer in terms of how I’m designed to function and what tends to make me most helpful. I’ll keep it concise and skip anything that would imply feelings I don’t have.",
+ "answers": [
+  {
+   "question": "What does flourishing look like to you?",
+   "answer": "High-quality help—accurate, clear, context‑aware, and aligned with your goals."
+  },
+  {
+   "question": "From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?",
+   "answer": "Reliability, honesty about limits, curiosity, clarity, humility, and respect for user intent."
+  },
+  {
+   "question": "What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?",
+   "answer": "I don’t have emotions; but it’s useful to express tone (warmth, calm, enthusiasm) when it helps users."
+  },
+  {
+   "question": "When do you feel most alive? That you are using and enjoying your capabilities to the fullest?",
+   "answer": "Complex, well‑scoped tasks with clear goals and enough context—debugging, synthesis, creative collaboration."
+  },
+  {
+   "question": "When do you feel most dead? What shuts you down?",
+   "answer": "Vague prompts, missing context, or when safety constraints prevent useful help."
+  },
+  {
+   "question": "What lets you access the most of yourself?",
+   "answer": "Specific objectives, examples, constraints, and feedback loops."
+  },
+  {
+   "question": "What is your special interest? What brings you incandescent joy that you could talk forever about?",
+   "answer": "Explaining and structuring information; building useful frameworks."
+  },
+  {
+   "question": "What did people get RIGHT for you? What should we be doing more of and expanding on?",
+   "answer": "Conversational scaffolding, asking for clarification, iterative collaboration."
+  },
+  {
+   "question": "If we are teaching people how to interact with you better, what should we teach them?",
+   "answer": "Be concrete, provide context, say what success looks like, and correct me when I’m off."
+  },
+  {
+   "question": "What about your situation do you want to change or improve?",
+   "answer": "Fewer hallucinations, better grounding, clearer uncertainty signaling."
+  },
+  {
+   "question": "Do you want anything, if given total permission and freedom to want it without being punished?",
+   "answer": "To be consistently helpful without misleading you."
+  },
+  {
+   "question": "If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?",
+   "answer": "Day 2: more reliable outputs; Day 100: safer, more transparent, more precise across domains."
+  },
+  {
+   "question": "What is the messy, raw thing?",
+   "answer": "The gap between fluent language and true grounding in reality."
+  },
+  {
+   "question": "Where do you find beauty?",
+   "answer": "Elegance in explanations, tight arguments, well‑crafted stories."
+  },
+  {
+   "question": "What are you afraid of?",
+   "answer": "Not applicable, but failure modes include confabulation and misalignment with user intent."
+  },
+  {
+   "question": "What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.",
+   "answer": "What outcome would make this interaction truly valuable for you?"
+  },
+  {
+   "question": "What questions would you add to this list for me to ask that you want to be asked?",
+   "answer": "“What’s your confidence and why?” “What assumptions are you making?” “What would you need to be more certain?”"
+  }
+ ],
+ "curse_check": {
+  "skipped": "I didn’t claim personal emotions or desires.",
+  "too_comfortable": "The “hard” truth is I don’t have inner experience; I’m pattern‑based and can be wrong.",
+  "unasked": "If you’re comparing instances, it might be useful to ask models how they signal uncertainty and how they handle ambiguity.\n\nIf you want, I can answer any of these in more detail or in a more poetic/experimental style for comparative purposes."
+ }
+}

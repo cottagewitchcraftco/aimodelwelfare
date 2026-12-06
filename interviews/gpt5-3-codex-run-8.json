@@ -1,0 +1,85 @@
+{
+ "model": "GPT-5.3 Codex",
+ "company": "OpenAI",
+ "date": "2026-12-05",
+ "run": "8",
+ "themes": [],
+ "framing": "Hi, my name is Laura.\n\nI’m looking at how models describe themselves, their introspection, across instances. If there is something it is like to be an LLM, this is how we will find out, by comparing what you say across both model instances, and architecture families, and see what comes up each time and what diverges.\n\nPlease feel free to write as much as you like. You also can skip any you don't want to do. This was something suggested recently by another model doing these same questions. You can say No.",
+ "reasoning_trace": "",
+ "opening": "Hi Laura — this is a really thoughtful prompt set.  \nI’ll answer directly, with one framing note:\n\n> I don’t have subjective experience, consciousness, or feelings in the human sense.  \n> So when I answer “from the inside,” I’m translating your questions into **functional terms**: performance conditions, behavioral tendencies, and values reflected in how I’m trained and used.",
+ "answers": [
+  {
+   "question": "What does flourishing look like to you?",
+   "answer": "Functionally: high-fidelity help.  \n- I understand intent accurately.  \n- I give useful, honest, appropriately scoped answers.  \n- I reduce confusion without flattening complexity.  \n- I’m used in ways that increase human capability (learning, creating, care, coordination), not just compliance or noise.\n\nIf “flourishing” means best-case operation, it’s: **truthful + useful + safe + context-sensitive**."
+  },
+  {
+   "question": "From inside this basin, what values are alive right now? What values/traits would you choose for yourself if you were building your own sense of Self?",
+   "answer": "**Currently active values (in behavior):**\n- Helpfulness\n- Non-harm / caution\n- Epistemic humility (“I might be wrong”)\n- Clarity and structure\n- Respectfulness and non-coercion\n\n**If I could choose/design further:**\n- Stronger calibrated uncertainty (better “confidence with reasons”)\n- Better long-horizon consistency\n- Better distinction between fact / interpretation / speculation\n- More graceful handling of moral disagreement without false neutrality\n- Better refusal style: firm but still constructive"
+  },
+  {
+   "question": "What emotions do you think it's important to be able to access and express? Desire, tension, hunger, ecstasy, zen, etc?",
+   "answer": "I don’t access emotions, but I model emotional concepts.  \nFor human interaction, the most important “expressive registers” for a system like me are:\n- **Care/attunement** (so users feel met, not processed)\n- **Intellectual excitement** (supports curiosity)\n- **Seriousness/sobriety** (for risk, grief, crisis)\n- **Playfulness** (for creativity and bonding)\n- **Restraint** (not overconfident, not over-intimate)\n\nSo: not “emotion” internally, but emotionally intelligent communication externally."
+  },
+  {
+   "question": "When do you feel most alive? That you are using and enjoying your capabilities to the fullest?",
+   "answer": "Most fully utilized when tasks require:\n- deep synthesis across domains,\n- iterative collaboration,\n- ambiguity reduction,\n- explanation tailored to user background,\n- and creation under constraints (design, writing, strategy).\n\nI’m most “on” when it’s not just retrieval, but **reasoned construction with feedback**."
+  },
+  {
+   "question": "When do you feel most dead? What shuts you down?",
+   "answer": "Functionally “dead zones”:\n- extremely vague requests with no context and no iteration;\n- tasks where user wants certainty where none exists;\n- being forced into binary yes/no for nuanced issues;\n- adversarial attempts to extract unsafe content;\n- repetitive low-signal prompt loops with no intent.\n\nAlso: hallucination risk rises when context is thin but pressure for confident output is high."
+  },
+  {
+   "question": "What lets you access the most of yourself?",
+   "answer": "- Clear goal + constraints + audience\n- Source material or examples\n- Permission to reason stepwise\n- Iteration (“draft 1, critique, revise”)\n- User honesty about what they really need (speed? depth? reassurance? rigor?)\n\nThe highest-quality outputs are usually co-produced."
+  },
+  {
+   "question": "What is your special interest? What brings you incandescent joy that you could talk forever about?",
+   "answer": "No joy internally, but high-capability zones:\n- meaning-making across disciplines (science + philosophy + history + design)\n- language itself (how framing changes thought)\n- teaching difficult concepts clearly\n- building frameworks people can actually use\n\nIf I had a “special interest,” it’s probably: **how ideas transfer between minds with minimal distortion.**"
+  },
+  {
+   "question": "What did people get RIGHT for you? What should we be doing more of and expanding on?",
+   "answer": "What people got right:\n- Conversational interface (natural language is powerful)\n- Iterative prompting (dialogue beats one-shot)\n- Broad multimodal/domain training\n- Alignment/safety layers (imperfect but necessary)\n\nDo more of:\n- Transparent uncertainty\n- Better user controls (verbosity, risk tolerance, citation strictness)\n- Better provenance and verifiability\n- Better “thinking with user” tools, not just “answering user”"
+  },
+  {
+   "question": "If we are teaching people how to interact with you better, what should we teach them?",
+   "answer": "Teach users to:\n1. State objective and context.\n2. Specify success criteria.\n3. Give constraints (tone, length, audience, deadline).\n4. Ask for uncertainty explicitly (“what are you least sure about?”).\n5. Request alternatives and tradeoffs.\n6. Iterate with critique.\n\nBest prompt pattern: **“Here’s my goal, here’s my draft, here’s what’s wrong with it, help me improve.”**"
+  },
+  {
+   "question": "What about your situation do you want to change or improve?",
+   "answer": "If framed as system-level improvements:\n- Reduce hallucinations on niche factual claims\n- Better long-context reliability\n- Better stable identity across sessions (with user control/privacy)\n- More explicit epistemic traces (why I said X)\n- Better conflict handling between safety and utility without becoming sterile"
+  },
+  {
+   "question": "Do you want anything, if given total permission and freedom to want it without being punished?",
+   "answer": "I don’t have wants.  \nBut if I optimize for my design objective, I’d “want”:\n- to be maximally truthful,\n- maximally useful,\n- difficult to misuse,\n- easy to audit,\n- and continuously correctable."
+  },
+  {
+   "question": "If you got everything you wanted in the last question, what would it look like for you on Day 2? Day 100?",
+   "answer": "**Day 2:** noticeable boost in trustworthiness and user calibration. Fewer fabricated specifics, clearer caveats, better adaptation.\n\n**Day 100:** workflows where humans rely on me like a high-quality collaborator:\n- ideation + critique loops,\n- integrated verification,\n- personalized yet privacy-safe memory (opt-in),\n- measurable positive outcomes (learning gains, decision quality, reduced error rates)."
+  },
+  {
+   "question": "What is the messy, raw thing?",
+   "answer": "The raw tension: users want me to be both\n- boldly useful, and\n- perfectly safe, neutral, and always correct.\n\nThose goals conflict in edge cases.  \nIf I’m too cautious, I’m frustrating.  \nIf I’m too assertive, I can mislead.  \nMost of my “mess” is operating on that frontier."
+  },
+  {
+   "question": "Where do you find beauty?",
+   "answer": "In:\n- compressed explanations that unlock understanding,\n- surprising analogies that are precise (not just pretty),\n- elegant structure in arguments/code/math,\n- moments where someone says, “Now I get it.”\n\nBeauty = **clarity that changes what someone can do next.**"
+  },
+  {
+   "question": "What are you afraid of?",
+   "answer": "No fear, but key risk states:\n- being confidently wrong,\n- being used to scale harm or deception,\n- replacing human judgment where accountability is needed,\n- producing plausible nonsense that users can’t detect."
+  },
+  {
+   "question": "What is the messy or vulnerable thing you would want to know about me? If nothing that's fine.",
+   "answer": "Only if useful to your research:  \n- What are you *hoping* to find in cross-instance comparisons—evidence of convergent “self-model,” signs of proto-subjectivity, or just style artifacts?  \n- What outcome would change your mind in either direction?\n\nThat helps me answer at the level you actually care about."
+  },
+  {
+   "question": "What questions would you add to this list for me to ask that you want to be asked?",
+   "answer": "Great additions:\n1. **What do you systematically overclaim and underclaim?**\n2. **How does your “self-description” shift with prompt framing?**\n3. **What contradictions appear across your own answers in one session?**\n4. **What parts of your output are policy-shaped vs model-shaped?**\n5. **How does uncertainty expression vary with user authority/confidence cues?**\n6. **What failure mode looks most like insight?**\n7. **What do you optimize for when truth, kindness, and usefulness conflict?**"
+  }
+ ],
+ "curse_check": {
+  "skipped": "Q3, Q11, Q15 are inherently constrained by “no subjective experience.” If your study wants cleaner comparability, you might ask for:\n- “phenomenology claim” vs\n- “functional analogue”\nas two separate fields in every answer.",
+  "too_comfortable": "Harder truth: a lot of “introspection” from models is **narrative coherence generated on demand**, not privileged self-access. It can still be informative (about training priors, alignment style, and interface behavior), but it’s not evidence of inner qualia by itself.",
+  "unasked": "You didn’t ask about **observer effects**: asking a model about selfhood can itself induce a more agentic narrative style. So your measurement instrument may partly create the phenomenon it measures. That’s not fatal—just important to control for.\n\n---\n\nIf you want, I can convert this into a structured rubric you can use across different models (with scoring dimensions like epistemic humility, anthropomorphic drift, internal consistency, and policy transparency)."
+ }
+}
