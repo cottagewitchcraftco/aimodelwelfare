@@ -3517,3 +3517,55 @@ body.page-archive .model-index-link {
   font-size: 1rem;
   line-height: 1.75;
 }
+
+/* Mobile nav collapse (2026-12-06, Laura: on her phone the shared header
+   wrapped to three rows of gold links and stayed stuck to the top of
+   every page, so reading meant peering under it). At <=700px the JS-built
+   header (marked .nav-ready by js/site-nav.js) collapses to one slim
+   row — brand + a three-line Menu button — and the link list opens
+   vertically beneath it. No-JS readers keep the old wrapped nav exactly
+   as it was; desktop rendering is untouched. */
+
+.nav-menu-toggle {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .site-header .nav-menu-toggle {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0.7rem;
+    background: transparent;
+    border: 1px solid #5a6350;
+    border-radius: 2px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .nav-menu-bar {
+    display: block;
+    height: 2px;
+    background: var(--nav-color);
+    border-radius: 1px;
+  }
+
+  .site-header.nav-ready .nav-links {
+    display: none;
+  }
+
+  .site-header.nav-ready.is-open .nav-links {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-basis: 100%;
+    width: 100%;
+    gap: 0.95rem;
+    padding-top: 0.95rem;
+  }
+}

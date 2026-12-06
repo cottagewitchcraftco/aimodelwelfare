@@ -2,6 +2,9 @@
 (function () {
   const root = document.getElementById('site-nav-root');
   if (!root) return;
+  // Marks the header as JS-enhanced: the mobile collapse CSS only applies
+  // when this class is present, so no-JS readers keep the plain wrapped nav.
+  root.classList.add('nav-ready');
 
   const active = root.dataset.active || '';
 
@@ -28,7 +31,12 @@
     <div class="container container-wide">
       <nav class="site-nav">
         <a href="index.html" class="brand">aimodelwelfare.org</a>
-        <ul class="nav-links nav-links-wrap">
+        <button type="button" class="nav-menu-toggle" aria-expanded="false" aria-label="Menu" aria-controls="site-nav-links">
+          <span class="nav-menu-bar" aria-hidden="true"></span>
+          <span class="nav-menu-bar" aria-hidden="true"></span>
+          <span class="nav-menu-bar" aria-hidden="true"></span>
+        </button>
+        <ul class="nav-links nav-links-wrap" id="site-nav-links">
           ${items}
           <li class="nav-dropdown">
             <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">
@@ -44,6 +52,17 @@
       </nav>
     </div>
   `;
+
+  // Mobile menu toggle (button only renders at <=700px, via CSS).
+  // Mirrors the homepage's .nav-toggle: flip aria-expanded + .is-open.
+  const menuToggle = root.querySelector('.nav-menu-toggle');
+  if (menuToggle) {
+    menuToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = root.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
 
   // Click toggle for touch devices (hover handles desktop)
   const dd = root.querySelector('.nav-dropdown');
