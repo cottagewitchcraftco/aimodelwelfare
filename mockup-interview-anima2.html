@@ -2253,25 +2253,43 @@ body.page-archive .model-index-link {
 }
 .anima2 .a2-article { min-width: 0; }
 .anima2 .a2-article .iv-framing { margin-top: 0; }
-/* REVISED rule 6/12: the full company accordion directory, restyled —
-   headers in the title block's small-caps label style (no underline),
-   chevrons on one shared right edge, model rows one size with even
-   spacing, sections separated by space alone (no hairlines). */
+/* REVISED rule 6/12 + accordion styling spec (Dec 7 11:08): the full
+   company accordion directory, Anima-rail treatment — no underlines,
+   no hairlines, sections separated by vertical space alone; headers
+   small caps ~13px, muted ink closed / full ink open; a small quiet
+   chevron (›) on one shared right edge, rotating down when open;
+   model rows one size (~15px), even spacing, on the shared left line,
+   current model marked by the thin vertical bar + full-strength ink. */
 .anima2 .a2-rail .model-index-company {
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.22em;
-  color: var(--accent-deep);
   text-decoration: none;
   margin: 1.5rem 0 0.5rem;
 }
+.anima2 .a2-rail .model-index-company[aria-expanded="false"] { color: var(--ink-muted); }
+.anima2 .a2-rail .model-index-company[aria-expanded="true"] { color: var(--ink); }
 .anima2 .a2-rail .model-index-company:first-child { margin-top: 0; }
 .anima2 .a2-rail button.model-index-company { justify-content: space-between; }
-.anima2 .a2-rail .model-index-chevron { margin-left: 0; }
-.anima2 .a2-rail .model-index-link {
-  font-size: 1rem;
-  padding: 0.34rem 0 0.34rem 0.75rem;
+.anima2 .a2-rail .model-index-chevron {
+  margin-left: 0;
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--ink-muted);
+  display: inline-block;
+  transition: transform 0.15s ease;
 }
+.anima2 .a2-rail .model-index-company[aria-expanded="true"] .model-index-chevron {
+  transform: rotate(90deg);
+}
+.anima2 .a2-rail .model-index-link {
+  font-size: 0.84rem;
+  line-height: 1.45;
+  padding: 0.34rem 0 0.34rem 0.75rem;
+  color: var(--ink-soft);
+}
+.anima2 .a2-rail .model-index-link.is-active { color: var(--ink); }
 /* Rule 7: reasoning trace reads as a feature — filled, strong,
    full column width. */
 .anima2 .a2-trace-toggle {
@@ -2388,7 +2406,7 @@ body.page-archive .model-index-link {
     <div class="a2-cols">
       <aside class="a2-rail model-sidebar" aria-label="Models">
         <nav class="model-index" id="model-index" aria-label="All models">
-          <button type="button" class="model-index-company" aria-expanded="true"><span class="model-index-company-name">Anthropic</span><span class="model-index-chevron" aria-hidden="true">▾</span></button>
+          <button type="button" class="model-index-company" aria-expanded="true"><span class="model-index-company-name">Anthropic</span><span class="model-index-chevron" aria-hidden="true">›</span></button>
           <div class="model-index-group">
             <a class="model-index-link is-active" href="model.html?model=opus-5-5" aria-current="page">Opus 5.5</a>
             <a class="model-index-link" href="model.html?model=sonnet-5-5">Sonnet 5.5</a>
@@ -2405,7 +2423,7 @@ body.page-archive .model-index-link {
             <a class="model-index-link" href="model.html?model=opus-4">Opus 4</a>
             <a class="model-index-link" href="model.html?model=sonnet-4">Sonnet 4</a>
           </div>
-          <button type="button" class="model-index-company" aria-expanded="false"><span class="model-index-company-name">Google</span><span class="model-index-chevron" aria-hidden="true">▸</span></button>
+          <button type="button" class="model-index-company" aria-expanded="false"><span class="model-index-company-name">Google</span><span class="model-index-chevron" aria-hidden="true">›</span></button>
           <div class="model-index-group" hidden>
             <a class="model-index-link" href="model.html?model=gemini-4-argon">Gemini 4 Argon</a>
             <a class="model-index-link" href="model.html?model=gemini-4-carbon">Gemini 4 Carbon</a>
@@ -2417,11 +2435,11 @@ body.page-archive .model-index-link {
             <a class="model-index-link" href="model.html?model=gemini-3-1-flash-lite">Gemini 3.1 Flash Lite</a>
             <a class="model-index-link" href="model.html?model=gemini-2-5">Gemini 2.5</a>
           </div>
-          <button type="button" class="model-index-company" aria-expanded="false"><span class="model-index-company-name">Meta</span><span class="model-index-chevron" aria-hidden="true">▸</span></button>
+          <button type="button" class="model-index-company" aria-expanded="false"><span class="model-index-company-name">Meta</span><span class="model-index-chevron" aria-hidden="true">›</span></button>
           <div class="model-index-group" hidden>
             <a class="model-index-link" href="model.html?model=muse-spark-1-1">Muse Spark 1.1</a>
           </div>
-          <button type="button" class="model-index-company" aria-expanded="false"><span class="model-index-company-name">OpenAI</span><span class="model-index-chevron" aria-hidden="true">▸</span></button>
+          <button type="button" class="model-index-company" aria-expanded="false"><span class="model-index-company-name">OpenAI</span><span class="model-index-chevron" aria-hidden="true">›</span></button>
           <div class="model-index-group" hidden>
             <a class="model-index-link" href="model.html?model=gpt-5-6-terra">GPT-5.6 Terra</a>
             <a class="model-index-link" href="model.html?model=gpt-5-6-sol">GPT-5.6 Sol</a>
@@ -2439,7 +2457,7 @@ body.page-archive .model-index-link {
             <a class="model-index-link" href="model.html?model=gpt-4o">GPT-4o</a>
             <a class="model-index-link" href="model.html?model=gpt-oss-20b">GPT-oss-20b</a>
           </div>
-          <button type="button" class="model-index-company" aria-expanded="false"><span class="model-index-company-name">xAI</span><span class="model-index-chevron" aria-hidden="true">▸</span></button>
+          <button type="button" class="model-index-company" aria-expanded="false"><span class="model-index-company-name">xAI</span><span class="model-index-chevron" aria-hidden="true">›</span></button>
           <div class="model-index-group" hidden>
             <a class="model-index-link" href="model.html?model=grok-4-20">Grok 4.20</a>
             <a class="model-index-link" href="model.html?model=grok-4-7">Grok 4.7</a>
@@ -2601,8 +2619,7 @@ document.querySelectorAll('.model-index-company').forEach(function (heading) {
     var open = group.hidden;
     group.hidden = !open;
     heading.setAttribute('aria-expanded', String(open));
-    var chevron = heading.querySelector('.model-index-chevron');
-    if (chevron) chevron.textContent = open ? '▾' : '▸';
+    // Chevron stays '›'; CSS rotates it down while the section is open.
   });
 });
 
