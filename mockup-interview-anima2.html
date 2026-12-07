@@ -2304,6 +2304,47 @@ body.page-archive .model-index-link {
 .anima2 .a2-trace-toggle:hover { background: #2f4a2d; }
 .anima2 .a2-trace-toggle #trace-icon { font-size: 0.75rem; }
 .anima2 .reasoning-trace { margin: 0 0 2rem; }
+/* Rule 9: no drop cap — the opening starts as a plain paragraph. */
+.anima2 .iv-opening > p:first-child::first-letter {
+  font-size: inherit;
+  float: none;
+  line-height: inherit;
+  padding: 0;
+  color: inherit;
+  font-weight: inherit;
+}
+/* Rules 10+11+13: questions in crisp Inter semibold (~1.05rem), the
+   number inline with the question text instead of hanging in a 2.4rem
+   gutter, the giant space above each question tightened, and answers
+   on the same single left edge as the questions. */
+.anima2 .a2-article .qa-head {
+  display: block;
+  padding: 0.65rem 0 0.1rem;
+}
+.anima2 .a2-article .qa-head .qa-num {
+  display: inline;
+  flex: none;
+  margin-right: 0.45em;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.anima2 .a2-article .qa-head .qa-question {
+  display: inline;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.anima2 .a2-article .curse-check .qa-head .qa-num {
+  display: inline-block;
+  margin-right: 0.6em;
+}
+.anima2 .a2-article .qa-panel .qa-answer {
+  margin: 0 0 1.1rem;
+}
 @media (max-width: 900px) {
   .anima2 .a2-unit { width: 100%; }
   .anima2 .a2-cols { grid-template-columns: 1fr; gap: 1.5rem; }
