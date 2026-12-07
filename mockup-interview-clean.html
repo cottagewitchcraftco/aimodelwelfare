@@ -22,18 +22,27 @@
      Vertical rhythm on a 1.5rem unit (3rem between major sections).
      Number, question and answer all start from the same left edge. */
   .model-reader .interview-page-embedded { max-width: 38rem; }
+  /* Laura, Dec 6: rail + reading column centred as one unit, like Anima's —
+     the outer page narrows to the unit's own width (rail + gap + 38rem). */
+  .model-page { max-width: 52.5rem; }
+  /* Archive lede at the top, on the unit's left edge, at reading width. */
+  .mockup-lede { font-family: var(--serif); font-size: 1.18rem; line-height: 1.6; color: var(--ink-soft); max-width: 38rem; margin: 0 0 2rem; }
   .iv-framing p { max-width: none; }
   .qa-head { padding-left: 0; padding-right: 0; padding-top: 1.5rem; padding-bottom: 0; }
   .qa-panel .qa-answer { margin-left: 0; margin-right: 0; padding-top: 0.5rem; margin-bottom: 1.5rem; }
   .curse-check .qa-panel .qa-answer { margin-left: 0; margin-right: 0; padding-top: 0.5rem; margin-bottom: 1.5rem; }
-  .iv-framing { margin-top: 1.5rem; }
+  /* Laura, Dec 6: everything below the title card drops as one block —
+     a deliberate 3.75rem pause before FRAMING OFFERED, like Anima's. */
+  .iv-framing { margin-top: 3.75rem; }
   .iv-framing p { margin: 0 0 0.75rem; }
   .iv-opening { margin-top: 1.5rem; }
   .qa-list { margin-top: 1.5rem; }
   .curse-check { margin-top: 3rem; }
   .reasoning-trace-toggle { margin-top: 1.5rem; }
   /* Rail: even rows, and clearance so it never slides under the sticky header */
-  .model-sidebar { top: 6rem; padding-top: 0; }
+  /* Laura, Dec 6: the rail comes down the same +2.25rem as the body block,
+     so the whole field below the title card moves together. */
+  .model-sidebar { top: 6rem; padding-top: 2.25rem; }
   .model-index-company { margin: 1.5rem 0 0.5rem; }
   .model-index-company:first-child { margin-top: 0; }
   .model-index-link { padding-top: 0.45rem; padding-bottom: 0.45rem; }
@@ -79,7 +88,7 @@
 </head>
 <body class="page-archive">
 
-<div class="mockup-banner"><strong>Mockup B — clean.</strong> The same spacing as Mockup A, with the colouring reworked: white ground, near-black text, one blue accent, a light header. Words, fonts and layout are Mockup A’s.</div>
+<div class="mockup-banner"><strong>Mockup B — clean.</strong> The same spacing as Mockup A, with the colouring reworked: white ground, near-black text, one blue accent, a light header. Words, fonts and layout are Mockup A’s. Follow-up, Dec 6: body and rail dropped together under the title card, the layout centred as one unit, and an archive lede added at the top.</div>
 
 <header class="site-header nav-ready" id="site-nav-root" data-active="archive">
     <div class="container container-wide">
@@ -114,6 +123,7 @@
       <h1 class="interview-title" id="model-title">Sonnet 5.5</h1>
       <p class="interview-subtitle" id="model-subtitle">Anthropic</p>
     </header>
+    <p class="mockup-lede">Open-ended interviews with AI models across company architectures that invite introspection, opinions, and treat self-report as valid primary data on model interiority.</p>
 
     <div class="model-split">
       <aside class="model-sidebar" aria-label="Models">
