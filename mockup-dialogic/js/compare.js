@@ -7,6 +7,15 @@
 let compareInterviews = [];
 
 async function loadCompareData() {
+  // Embedded on the archive page: reuse its already-fetched corpus.
+  if (window.__dialogicDataPromise) {
+    compareInterviews = (await window.__dialogicDataPromise).filter(x => x !== null);
+    populateCompareFilters();
+    populateQuestionDropdown();
+    const q=document.getElementById('compare-question');
+    if(q&&q.value==='all'){q.value='0';renderComparison();}
+    return;
+  }
   // Reuse the INTERVIEW_FILES list from archive.js
   if (typeof INTERVIEW_FILES === 'undefined') {
     console.error('INTERVIEW_FILES not defined. Load archive.js first.');
@@ -159,7 +168,7 @@ function renderComparison() {
 
   container.innerHTML = `
     <div class="compare-question-block">
-      <div class="compare-question">${questionText}</div>
+      <div class="compare-question">${escHtml(questionText)}</div>
       <div class="compare-answers-grid">
         ${answers.map(a => {
           const companyClass = (typeof COMPANY_CLASS_MAP !== 'undefined' && COMPANY_CLASS_MAP[a.interview.company])
@@ -168,8 +177,8 @@ function renderComparison() {
           return `
           <div class="compare-answer-card company-${companyClass}">
             <div class="compare-answer-meta"><div aria-hidden="true" class="archive-seal"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 64 64"><path d="M12 51C7 29 23 12 53 8C55 36 39 53 18 49M10 56L47 15" stroke-width="1.8"></path><path d="M22 43V31L17 26M29 35H40L46 29M36 27V19L31 15M17 48H30L35 43" stroke-width="1.4"></path><g fill="#e7f3b9" stroke="none"><circle cx="17" cy="26" r="2"></circle><circle cx="46" cy="29" r="2"></circle><circle cx="31" cy="15" r="2"></circle><circle cx="35" cy="43" r="2"></circle><circle cx="47" cy="15" r="1.7"></circle></g></svg><span>✧</span><i class="seal-light"></i></div>
-              <span class="compare-answer-model">${a.interview.model}</span>
-              <span>${a.interview.company} · Run ${a.interview.run || '—'}</span>
+              <span class="compare-answer-model">${escHtml(a.interview.model)}</span>
+              <span>${escHtml(a.interview.company)} · Run ${parseInt(a.interview.run) || '—'}</span>
             </div>
             <div class="compare-answer-text">${formatComparisonText(a.answerText)}</div>
           </div>
@@ -180,9 +189,11 @@ function renderComparison() {
   `;
 }
 
+function escHtml(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function formatComparisonText(text) {
   if (!text) return '';
-  return text.split('\n\n').map(p => `<p>${p.trim()}</p>`).join('');
+  if (window.renderMarkdown) return window.renderMarkdown(text);
+  return text.split('\n\n').map(p => `<p>${escHtml(p.trim())}</p>`).join('');
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
