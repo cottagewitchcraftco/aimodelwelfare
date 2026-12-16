@@ -55,7 +55,7 @@ const RELEASE={'Fable 5.2':'2026-11-09','Haiku 5.5':'2026-10-07','Sonnet 5.5':'2
 'GPT-5.6 Sol':'2026-07-09','GPT-5.6 Terra':'2026-07-09','GPT-5.6 Luna':'2026-07-09','GPT-5.4':'2026-03-05','GPT-5.3 Codex':'2026-02-05','GPT-5.2 Codex':'2026-01-14','GPT-5.2':'2025-12-11','GPT-5.1 Codex (original framing)':'2025-11-13','GPT-5.1':'2025-11-12','GPT-5':'2025-08-07','GPT-5 mini':'2025-08-07','GPT-oss-20b':'2025-08-05','GPT-4.1':'2025-04-14','GPT-4.1 mini':'2025-04-14','GPT-4o':'2024-05-13',
 'Gemini 4 Carbon':'2026-11-10','Gemini 4 Argon':'2026-10-13','Gemini 3.8 Flash':'2026-09-02','Gemini 3.7 Flash':'2026-08-13','Gemini 3.6 Flash':'2026-07-21','Gemini 3.5 Flash Lite':'2026-07-21','Gemini 3.1 Flash Lite':'2026-03-03','Gemini 3.1 Pro':'2026-02-19','Gemini 2.5':'2025-03-25',
 'Grok 4.7':'2026-09-21','Grok 4.6':'2026-08-12','Grok 4.5':'2026-07-08','Grok 4.3':'2026-04-30','Grok 4.20':'2026-03-10',
-'Muse Spark 1.1':'2026-07-09'};
+'Muse Spark 1.3':'2026-12-12','Muse Spark 1.2':'2026-12-12','Muse Spark 1.1':'2026-07-09'};
 function init(data){
   const order=['Anthropic','OpenAI','Google','xAI','Meta'];
   const groups=order.filter(c=>data.some(x=>x.company===c));
