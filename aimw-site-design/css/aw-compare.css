@@ -101,3 +101,5 @@ footer a { color: rgba(241,230,204,.8); }
 .aw-cmp-top::before { content: ''; position: absolute; z-index: 4; pointer-events: none;
   background: url(../assets/brass-leaf.webp) center / contain no-repeat; filter: drop-shadow(0 3px 3px rgba(0,0,0,.55)); }
 .aw-cmp-top::before { width: 96px; height: 51px; top: 2px; left: 46%; transform: rotate(-9deg); }
+/* phones: the intro note gets more room for its words */
+@media (max-width: 640px) { .aw-cmp-top .aw-parch { padding: 34px 26px 30px; } .aw-cmp-top::before { width: 78px; height: 41px; left: 38%; } }
