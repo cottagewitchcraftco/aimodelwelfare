@@ -44,3 +44,17 @@
 footer a { color: rgba(241,230,204,.8); }
 @media (max-width: 640px) { .aw-cmp-controls { grid-template-columns: 1fr; } .aw-cmp-q { font-size: 24px; } }
 .aw-cmp-top { margin-left: -22px; margin-right: -22px; }
+
+/* notes on the cards: the slip sits right under its passage, inside the card */
+.aw-cmp-notebar { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; justify-content: space-between; margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(110,85,50,.3); }
+.aw-ccard .aw-note.aw-inline { margin: 12px 0 4px; max-width: none; }
+.aw-ccard mark.aw-hl { cursor: pointer; }
+/* Save PDF prints this question's annotated cards only */
+@media print {
+  .aw-cmp-controls, .aw-cmp-plain, .aw-cmp-status, .aw-cmp-notebar, .aw-cmp-top .aw-kicker { display: none !important; }
+  .aw-cmp-top { margin: 0 0 14px !important; }
+  .aw-cmp-top .aw-parch { border: 0 !important; border-image: none !important; padding: 0 !important; }
+  .aw-cmp-grid { display: block; }
+  .aw-printing .aw-ccard:not([data-marked]) { display: none !important; }
+  .aw-ccard { break-inside: avoid; margin: 0 0 16px; box-shadow: none !important; background: #fffdf4 !important; border: 1px solid #ccc; border-top: 6px solid var(--cc, #8a7347); }
+}
