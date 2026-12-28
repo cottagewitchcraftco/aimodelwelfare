@@ -28,7 +28,7 @@
         if (next >= jobs.length) { if (done >= jobs.length) resolve(results); return; }
         var i = next++, j = jobs[i];
         fetch('../interviews/' + j.file).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-          .then(function (d) { results[i] = { company: j.company, model: j.model, run: j.run, d: d }; })
+          .then(function (d) { results[i] = { company: j.company, model: j.model, run: j.run, file: j.file, d: d }; })
           .catch(function (e) { console.error('Failed:', j.file, e); })
           .then(function () { done++; status.textContent = 'Gathering the interviews… ' + done + ' of ' + jobs.length; if (done >= jobs.length) resolve(results); else pump(); });
       }
@@ -67,6 +67,12 @@
     if (key.indexOf('curse-') === 0) { var c = CURSE.filter(function (k) { return k[0] === key; })[0]; return (x.d.curse_check && x.d.curse_check[c[1]]) || ''; }
     var a = (x.d.answers || [])[parseInt(key, 10)]; return a ? a.answer : '';
   }
+  function buildCard(x, key, text) {
+    var card = document.createElement('article'); card.className = 'aw-ccard aw-cc-' + (CLASS[x.company] || 'default');
+    card.setAttribute('data-file', x.file); card.setAttribute('data-q', key);
+    card.innerHTML = '<header class="aw-ccard-head"><div class="aw-ccard-model">' + esc(x.model) + '</div><div class="aw-ccard-meta">' + esc(x.company) + ' \u00b7 Run ' + esc(x.run) + '</div></header>' + paras(text);
+    return card;
+  }
   function render() {
     var key = selQ.value, grid = $('cmp-grid'), chosen = $('cmp-chosen');
     grid.innerHTML = '';
@@ -82,12 +88,201 @@
     status.textContent = rows.length ? '' : 'No responses for the selected filters.';
     var frag = document.createDocumentFragment();
     rows.forEach(function (r) {
-      var card = document.createElement('article'); card.className = 'aw-ccard aw-cc-' + (CLASS[r.x.company] || 'default');
-      card.innerHTML = '<header class="aw-ccard-head"><div class="aw-ccard-model">' + esc(r.x.model) + '</div><div class="aw-ccard-meta">' + esc(r.x.company) + ' \u00b7 Run ' + esc(r.x.run) + '</div></header>' + paras(r.text);
+      var card = buildCard(r.x, key, r.text);
       frag.appendChild(card);
     });
     grid.appendChild(frag);
+    refreshCards();
   }
+
+  /* ===================== annotations on the answer cards ===================== */
+  var NKEY = 'aw-notes:v1:compare';
+  var items = [];                 /* {id, file, q, block, start, end, text, note} */
+  var editing = null, tool = null, printing = false;
+  function nload() { try { return JSON.parse(localStorage.getItem(NKEY) || '[]'); } catch (e) { return []; } }
+  function nsave() { try { localStorage.setItem(NKEY, JSON.stringify(items)); } catch (e) { /* private mode */ } }
+  function uid() { return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+  function byId(id) { for (var i = 0; i < items.length; i++) if (items[i].id === id) return items[i]; return null; }
+  function itemsFor(file, q) { return items.filter(function (it) { return it.file === file && it.q === q; }); }
+  function grid() { return $('cmp-grid'); }
+
+  function wrapRange(block, start, end, id) {
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null), pos = 0, n, todo = [];
+    while ((n = walker.nextNode())) {
+      var len = n.nodeValue.length, s = Math.max(start, pos), e = Math.min(end, pos + len);
+      if (s < e) todo.push([n, s - pos, e - pos]);
+      pos += len; if (pos >= end) break;
+    }
+    todo.forEach(function (t) {
+      var r = document.createRange(); r.setStart(t[0], t[1]); r.setEnd(t[0], t[2]);
+      var m = document.createElement('mark'); m.className = 'aw-hl'; m.setAttribute('data-id', id); r.surroundContents(m);
+    });
+  }
+  /* put marks (and, if asked, note slips) onto one card */
+  function markCard(card, withNotes) {
+    var file = card.getAttribute('data-file'), q = card.getAttribute('data-q'), ps = card.querySelectorAll('p');
+    card.querySelectorAll('.aw-note').forEach(function (n) { n.remove(); });
+    card.querySelectorAll('mark.aw-hl').forEach(function (m) { var p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+    card.normalize();
+    var mine = itemsFor(file, q).sort(function (a, b) { return a.block - b.block || a.start - b.start; });
+    mine.forEach(function (it) {
+      var b = ps[it.block]; if (!b) return;
+      var txt = b.textContent;
+      if (txt.slice(it.start, it.end) !== it.text) { var at = txt.indexOf(it.text); if (at < 0) return; it.start = at; it.end = at + it.text.length; }
+      wrapRange(b, it.start, it.end, it.id);
+    });
+    if (mine.length) card.setAttribute('data-marked', '1'); else card.removeAttribute('data-marked');
+    if (withNotes) mine.forEach(function (it) {
+      if (!(it.note || editing === it.id)) return;
+      var b = ps[it.block]; if (!b) return;
+      var el = buildNote(it); b.insertAdjacentElement('afterend', el);
+    });
+  }
+  function refreshCards() { grid().querySelectorAll('.aw-ccard').forEach(function (c) { markCard(c, true); }); updateCount(); }
+
+  function buildNote(it) {
+    var el = document.createElement('div'); el.className = 'aw-note aw-inline'; el.setAttribute('data-for', it.id);
+    el.innerHTML = '<i></i><b>MY NOTE</b>';
+    if (editing === it.id) {
+      var ta = document.createElement('textarea'); ta.className = 'aw-note-edit'; ta.value = it.note || ''; ta.setAttribute('aria-label', 'Your note');
+      el.appendChild(ta);
+      var hint = document.createElement('div'); hint.className = 'aw-note-hint'; hint.textContent = 'Click away to save'; el.appendChild(hint);
+      var done = false;
+      var fit = function () { ta.style.height = 'auto'; ta.style.height = Math.max(64, ta.scrollHeight + 2) + 'px'; };
+      function finish(saveIt) { if (done) return; done = true; editing = null; if (saveIt) { it.note = ta.value.trim(); nsave(); } refreshCards(); }
+      ta.addEventListener('input', function () { it.note = ta.value; nsave(); fit(); updateCount(); });
+      ta.addEventListener('blur', function () { finish(true); });
+      ta.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { e.preventDefault(); finish(false); }
+        else if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); finish(true); }
+      });
+      setTimeout(function () { ta.focus(); fit(); }, 0);
+    } else {
+      var t = document.createElement('div'); t.className = 'aw-note-text'; t.textContent = it.note;
+      t.addEventListener('click', function () { editing = it.id; refreshCards(); });
+      el.appendChild(t);
+      var x = document.createElement('button'); x.type = 'button'; x.className = 'aw-note-x'; x.textContent = '\u00d7'; x.title = 'Delete this note'; x.setAttribute('aria-label', 'Delete this note');
+      x.addEventListener('click', function () { if (!window.confirm('Delete this note? (The yellow highlight stays.)')) return; it.note = ''; nsave(); refreshCards(); });
+      el.appendChild(x);
+    }
+    return el;
+  }
+
+  /* ----- selecting ----- */
+  function blockOf(node) { var el = node && (node.nodeType === 1 ? node : node.parentNode); var p = el && el.closest ? el.closest('.aw-ccard p') : null; return p && grid().contains(p) ? p : null; }
+  function offsetIn(block, container, offset) { var r = document.createRange(); r.setStart(block, 0); r.setEnd(container, offset); return r.cloneContents().textContent.length; }
+  function currentSelection() {
+    var s = window.getSelection(); if (!s || s.rangeCount === 0 || s.isCollapsed) return null;
+    var r = s.getRangeAt(0), a = blockOf(r.startContainer); if (!a) return null;
+    var b = blockOf(r.endContainer);
+    var start = offsetIn(a, r.startContainer, r.startOffset), end = (b === a) ? offsetIn(a, r.endContainer, r.endOffset) : a.textContent.length, txt = a.textContent;
+    while (start < end && /\s/.test(txt.charAt(start))) start++;
+    while (end > start && /\s/.test(txt.charAt(end - 1))) end--;
+    if (end <= start) return null;
+    var card = a.closest('.aw-ccard');
+    return { card: card, file: card.getAttribute('data-file'), q: card.getAttribute('data-q'), block: Array.prototype.indexOf.call(card.querySelectorAll('p'), a), start: start, end: end, rect: r.getBoundingClientRect(), txt: txt };
+  }
+  function addHighlight(sel, wantNote) {
+    var start = sel.start, end = sel.end, notes = [];
+    items = items.filter(function (it) {
+      if (it.file === sel.file && it.q === sel.q && it.block === sel.block && it.start < end && it.end > start) { start = Math.min(start, it.start); end = Math.max(end, it.end); if (it.note) notes.push(it.note); return false; }
+      return true;
+    });
+    var it = { id: uid(), file: sel.file, q: sel.q, block: sel.block, start: start, end: end, text: sel.txt.slice(start, end), note: notes.join('\n') };
+    items.push(it); nsave(); if (wantNote) editing = it.id; refreshCards();
+  }
+  function removeHighlight(id) {
+    var it = byId(id); if (!it) return;
+    if (it.note && !window.confirm('Remove this highlight and its note?')) return;
+    items = items.filter(function (x) { return x.id !== id; }); nsave(); refreshCards();
+  }
+  function hideTool() { if (tool) { tool.remove(); tool = null; } }
+  function showTool(rect, buttons) {
+    hideTool(); tool = document.createElement('div'); tool.className = 'aw-seltool'; tool.setAttribute('role', 'toolbar');
+    buttons.forEach(function (b) {
+      var el = document.createElement('button'); el.type = 'button'; el.textContent = b[0];
+      el.addEventListener('mousedown', function (e) { e.preventDefault(); });
+      el.addEventListener('click', function (e) { e.preventDefault(); b[1](); hideTool(); });
+      tool.appendChild(el);
+    });
+    document.body.appendChild(tool);
+    var w = tool.offsetWidth, left = rect.left + rect.width / 2 - w / 2 + window.pageXOffset;
+    left = Math.max(8, Math.min(left, document.documentElement.clientWidth - w - 8));
+    tool.style.left = left + 'px'; tool.style.top = (rect.top + window.pageYOffset - 46) + 'px';
+  }
+  function onSelect() {
+    var sel = currentSelection(); if (!sel) return;
+    showTool(sel.rect, [
+      ['Highlight', function () { addHighlight(sel, false); window.getSelection().removeAllRanges(); }],
+      ['Add note', function () { addHighlight(sel, true); window.getSelection().removeAllRanges(); }]
+    ]);
+  }
+  document.addEventListener('mouseup', function (e) { if (e.target.closest && e.target.closest('.aw-seltool')) return; setTimeout(onSelect, 10); });
+  var selTimer = null;
+  document.addEventListener('selectionchange', function () { clearTimeout(selTimer); selTimer = setTimeout(function () { var s = window.getSelection(); if (s && !s.isCollapsed && !tool) onSelect(); }, 450); });
+  document.addEventListener('keyup', function (e) { if (e.shiftKey) setTimeout(onSelect, 10); });
+  document.addEventListener('touchend', function () { setTimeout(onSelect, 350); });
+  document.addEventListener('mousedown', function (e) { if (tool && !(e.target.closest && e.target.closest('.aw-seltool'))) hideTool(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideTool(); });
+  document.addEventListener('click', function (e) {
+    var m = e.target.closest && e.target.closest('mark.aw-hl'); if (!m || !grid().contains(m)) return;
+    var s = window.getSelection(); if (s && !s.isCollapsed) return;
+    var id = m.getAttribute('data-id'), it = byId(id); if (!it) return;
+    showTool(m.getBoundingClientRect(), [
+      [it.note ? 'Edit note' : 'Add note', function () { editing = id; refreshCards(); }],
+      ['Remove highlight', function () { removeHighlight(id); }]
+    ]);
+  });
+
+  /* ----- count + export ----- */
+  function updateCount() {
+    var c = $('cmp-ncount'); if (!c) return;
+    var n = items.filter(function (i) { return i.note; }).length;
+    c.textContent = items.length ? (items.length + (items.length === 1 ? ' highlight' : ' highlights') + ' \u00b7 ' + n + (n === 1 ? ' note' : ' notes') + ' (all questions)') : '';
+  }
+  function questionTitle(q) {
+    if (q.indexOf('curse-') === 0) { var c = CURSE.filter(function (k) { return k[0] === q; })[0]; return 'LLM Fairytale Curse Check \u2014 ' + c[2]; }
+    return 'Q' + (parseInt(q, 10) + 1) + ': ' + qText[parseInt(q, 10)];
+  }
+  var SAVED_CSS = 'body{margin:0;background:#efe6cf;color:#2a2013;font:18px/1.6 "EB Garamond",Georgia,serif}.page{max-width:900px;margin:0 auto;padding:36px 24px 70px;background:#f8f1de;min-height:100vh;box-shadow:0 0 30px rgba(60,40,15,.25)}' +
+    'h1{font:600 32px "EB Garamond",serif;color:#1f2f5c;margin:0}.sub{color:#5a4a34;margin:2px 0 18px}h2{font:600 24px/1.3 "EB Garamond",serif;color:#1f2f5c;margin:36px 0 10px;border-top:1px solid rgba(110,85,50,.3);padding-top:16px}' +
+    '.aw-ccard{border-top:6px solid #8a7347;background:#fffdf4;padding:16px 22px 18px;margin:0 0 20px;box-shadow:0 2px 6px rgba(60,40,15,.25)}.aw-cc-anthropic{border-top-color:#3d68a8}.aw-cc-openai{border-top-color:#2f6b45}.aw-cc-google{border-top-color:#a4472f}.aw-cc-xai{border-top-color:#6e4585}.aw-cc-meta{border-top-color:#2a8188}.aw-cc-alibaba{border-top-color:#5e6f88}.aw-cc-deepseek,.aw-cc-moonshot{border-top-color:#8a2f4f}' +
+    '.aw-ccard-model{font:600 16px "EB Garamond",serif;letter-spacing:.1em;text-transform:uppercase;color:#1f2f5c}.aw-ccard-meta{font:500 13px "EB Garamond",serif;letter-spacing:.1em;text-transform:uppercase;color:#8c3b2e;margin-bottom:6px}.aw-ccard p{font:400 16px/1.7 Literata,Georgia,serif;margin:8px 0}' +
+    'mark.aw-hl{background:linear-gradient(transparent 6%,rgba(236,196,84,.55) 6%,rgba(236,196,84,.55) 94%,transparent 94%);border-radius:3px 6px 4px 7px;padding:0 2px;margin:0 -2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;color:inherit}' +
+    '.aw-note{position:relative;margin:12px 0 6px;max-width:420px;padding:14px 12px 10px;transform:rotate(-.6deg);background:#fffef7;border:1px solid rgba(110,85,50,.34);box-shadow:0 2px 4px rgba(60,40,15,.28);color:#1f2f5c}.aw-note i{position:absolute;left:50%;top:-9px;width:46px;height:17px;margin-left:-23px;background:rgba(228,208,154,.7);transform:rotate(-3deg)}.aw-note b{display:block;font:600 11px "EB Garamond",serif;letter-spacing:.16em;color:#8c3b2e;margin-bottom:3px}.aw-note-text{font:600 20px/1.15 Caveat,"Segoe Script",cursive;white-space:pre-wrap;overflow-wrap:anywhere}.foot{margin-top:40px;color:#7a6a52;font-size:15px}' +
+    '@media print{body{background:#fff}.page{box-shadow:none;padding:0}mark.aw-hl,.aw-note{-webkit-print-color-adjust:exact;print-color-adjust:exact}.aw-ccard{box-shadow:none;border:1px solid #ccc;break-inside:avoid}}';
+  function exportHtml(download) {
+    var groups = {}, order = [];
+    items.forEach(function (it) { if (!groups[it.q]) { groups[it.q] = {}; order.push(it.q); } groups[it.q][it.file] = true; });
+    order.sort(function (a, b) { var A = isNaN(a) ? 1000 : +a, B = isNaN(b) ? 1000 : +b; return A - B; });
+    var body = '';
+    order.forEach(function (q) {
+      body += '<h2>' + esc(questionTitle(q)) + '</h2>';
+      DATA.forEach(function (x) {
+        if (!groups[q][x.file]) return;
+        var card = buildCard(x, q, answerFor(x, q)); var wrap = document.createElement('div'); wrap.appendChild(card);
+        document.body.appendChild(wrap); wrap.style.display = 'none'; markCard(card, true); wrap.remove();
+        card.querySelectorAll('.aw-note-x, .aw-note-hint').forEach(function (n) { n.remove(); });
+        body += card.outerHTML;
+      });
+    });
+    if (!body) body = '<p>No highlights or notes yet.</p>';
+    var html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My Compare notes</title>' +
+      '<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600&family=Caveat:wght@600&family=Literata:wght@400;500&display=swap" rel="stylesheet"><style>' + SAVED_CSS + '</style></head><body><div class="page"><h1>My Compare notes</h1><p class="sub">Model Welfare Interview Archive \u00b7 aimodelwelfare.org \u00b7 saved ' + new Date().toLocaleDateString() + '</p>' + body +
+      '<p class="foot">Highlights and notes are the reader\u2019s own. Source: https://aimodelwelfare.org</p></div></body></html>';
+    if (download !== false) {
+      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([html], { type: 'text/html' })); a.download = 'compare-my-notes.html';
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+    }
+    return html;
+  }
+  var pdfBtn = $('cmp-pdf'), htmlBtn = $('cmp-html');
+  if (pdfBtn) pdfBtn.addEventListener('click', function () { window.print(); });
+  if (htmlBtn) htmlBtn.addEventListener('click', function () { exportHtml(true); });
+  window.addEventListener('beforeprint', function () { document.body.classList.add('aw-printing'); });
+  window.addEventListener('afterprint', function () { document.body.classList.remove('aw-printing'); });
+  window.__awCompare = { items: function () { return items; }, exportHtml: function () { return exportHtml(false); } };
+  items = nload();
 
   selQ.addEventListener('change', render);
   selC.addEventListener('change', function () { fillModels(selC.value, 'all'); render(); });
