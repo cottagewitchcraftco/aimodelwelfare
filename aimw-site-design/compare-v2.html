@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@600&family=Literata:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/aw-archive.css">
 <link rel="stylesheet" href="css/aw-notes.css?v=20261228d">
-<link rel="stylesheet" href="css/aw-compare.css?v=2">
+<link rel="stylesheet" href="css/aw-compare.css?v=4">
 </head>
 <body>
 
@@ -23,11 +23,19 @@
 <main class="aw-desk">
  <div class="aw-blotter">
 
+  <div class="aw-top aw-cmp-row">
   <div class="aw-piece aw-cmp-top"><div class="aw-parch">
     <div class="aw-kicker">Cross-model tool</div>
     <h1>Compare</h1>
     <p>How different AI models answer the same standardized welfare questions. Select a question to see responses side by side. Filter by company or by model to focus the view.</p>
+  </div></div>
+  <div class="aw-piece aw-cite aw-cmp-annotate"><div class="aw-slip">
+    <img src="assets/quill-inkwell.webp" alt="" width="300" height="310">
+    <div class="aw-ann-text"><div class="aw-sect aw-ann-title">Annotate</div><p class="aw-notes-intro">Select the model’s words to highlight them and make notes.</p><div class="aw-notes-actions"><span class="aw-notes-count" id="cmp-ncount"></span><button type="button" class="aw-btn" id="cmp-pdf">Save PDF</button><button type="button" class="aw-btn" id="cmp-html">Save web page</button></div></div>
+  </div></div>
+  </div>
 
+  <section class="aw-cmp-folder" aria-label="Choose what to compare">
     <div class="aw-cmp-controls">
       <label class="aw-cmp-field aw-cmp-wide"><span class="aw-cmp-label">Question</span>
         <select id="cmp-question" class="aw-cmp-select" disabled><option value="">Loading the questions…</option></select></label>
@@ -43,8 +51,7 @@
       <div class="aw-cmp-count" id="cmp-count"></div>
     </div>
     <p class="aw-cmp-status" id="cmp-status" aria-live="polite"></p>
-    <div class="aw-cmp-notebar"><p class="aw-notes-intro">Select words in any answer to highlight them or add a note.</p><div class="aw-notes-actions"><span class="aw-notes-count" id="cmp-ncount"></span><button type="button" class="aw-btn" id="cmp-pdf">Save PDF</button><button type="button" class="aw-btn" id="cmp-html">Save web page</button></div></div>
-  </div></div>
+  </section>
 
   <section class="aw-cmp-grid" id="cmp-grid" aria-live="polite"></section>
 
