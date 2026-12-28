@@ -57,7 +57,7 @@
   }
   function renderModels() {
     var c = companyData(state.company); if (!c) return;
-    slot('model-picker-current').textContent = state.model;
+    /* v2: the brass plate always says 'Model List'; the current model is shown in the blue card and marked in the list */
     slot('model-list').innerHTML = c.models.map(function (m) {
       var on = m.name === state.model;
       return '<li role="option" aria-selected="' + on + '"' + (on ? ' class="aw-on"' : '') +
