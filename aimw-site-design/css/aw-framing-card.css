@@ -92,3 +92,10 @@
     background: linear-gradient(rgba(60,38,12,.16), rgba(60,38,12,.16)), url(../assets/manila-tile.jpg) center top / 1320px auto;
     box-shadow: inset 0 2px 0 rgba(255,245,215,.5); }
 }
+
+/* --- the model picker is now a scrapbook sticker (made by Laura): "Model List ↓" --- */
+.aw-pick.aw-sticker-btn { display: block; width: auto; height: auto; padding: 0; margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; min-width: 0; }
+.aw-sticker-btn img { display: block; width: clamp(172px, 19cqw, 225px); height: auto; transform: rotate(-1deg); filter: drop-shadow(0 3px 4px rgba(40,25,8,.45)); }
+.aw-sticker-btn:hover img { filter: drop-shadow(0 3px 4px rgba(40,25,8,.45)) brightness(1.1); }
+.aw-sticker-btn:focus-visible { outline: 2px solid #8c3b2e; outline-offset: 4px; }
+.aw-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
