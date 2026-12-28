@@ -299,7 +299,9 @@
     buildBar(); fillPrintHead(); applyAll(); layoutNotes(); updateBar();
   }
   document.addEventListener('aw:interview', onInterview);
-  document.addEventListener('mouseup', function (e) { if (e.target.closest && e.target.closest('.aw-seltool')) return; setTimeout(function () { if (col && col.contains(e.target)) { onSelect(); } }, 10); });
+  document.addEventListener('mouseup', function (e) { if (e.target.closest && e.target.closest('.aw-seltool')) return; setTimeout(function () { if (col) onSelect(); }, 10); });
+  var selTimer = null;
+  document.addEventListener('selectionchange', function () { if (!col) return; clearTimeout(selTimer); selTimer = setTimeout(function () { var s = window.getSelection(); if (s && !s.isCollapsed && !tool) onSelect(); }, 450); });
   document.addEventListener('keyup', function (e) { if (e.shiftKey && col) setTimeout(onSelect, 10); });
   document.addEventListener('touchend', function () { if (col) setTimeout(onSelect, 350); });
   document.addEventListener('click', function (e) { if (col && col.contains(e.target)) onMarkClick(e); });
