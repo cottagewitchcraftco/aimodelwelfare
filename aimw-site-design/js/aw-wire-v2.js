@@ -122,6 +122,20 @@
         esc(q[1]) + '</span></div>' + paras(cc[q[0]]) + '</div>';
     }).join('');
   }
+
+  /* Keep the framing card one size: shrink the type for unusually long framings. */
+  function fitFraming() {
+    var card = document.querySelector('.aw-framing-card'); if (!card) return;
+    var real = card.querySelector('[data-slot="framing"]'), ghost = card.querySelector('.aw-ghost');
+    if (!real || !ghost) return;
+    var size = 17.5; card.style.setProperty('--aw-fit', size + 'px');
+    while (size > 13 && real.getBoundingClientRect().height > ghost.getBoundingClientRect().height + 1) {
+      size -= 0.5; card.style.setProperty('--aw-fit', size + 'px');
+    }
+  }
+  window.addEventListener('resize', fitFraming);
+  window.addEventListener('load', fitFraming);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitFraming);
   function load() {
     var m = modelData(); if (!m) return;
     var entry = null;
@@ -130,7 +144,7 @@
     renderTabs(); renderModels(); renderRuns();
     fetch('../interviews/' + entry.file)
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(renderInterview)
+      .then(function (d) { renderInterview(d); fitFraming(); })
       .catch(function (e) { console.error('Interview failed to load:', entry.file, e); });
   }
   function selectCompany(name) {
