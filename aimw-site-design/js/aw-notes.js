@@ -293,6 +293,8 @@
 
   /* ---------- wiring ---------- */
   function onInterview(e) {
+    var st = $('[data-slot="run-stamp"]');
+    if (st) { var n = parseInt(e.detail.run, 10); if (n >= 1 && n <= 14) { st.hidden = false; st.style.setProperty('--c', (n - 1) % 7); st.style.setProperty('--r', Math.floor((n - 1) / 7)); st.setAttribute('aria-label', 'Run ' + n); } else { st.hidden = true; } }
     col = $('.aw-reading .aw-column'); reading = $('.aw-reading'); if (!col) return;
     cur = { file: e.detail.file, data: e.detail.data, model: e.detail.model, run: e.detail.run };
     hideTool(); editing = null; items = load();
