@@ -23,7 +23,7 @@
 
 /* the answer cards: the same paper as the interview answers, lying straight on the green */
 .aw-cmp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 28px 26px; align-items: start; }
-.aw-ccard { position: relative; border-radius: 3px; padding: 20px 24px 26px; color: var(--aw-ink, #2a2013); border-top: 6px solid var(--cc, #8a7347);
+.aw-ccard { position: relative; border-radius: 3px; padding: 20px 24px 26px; color: var(--aw-ink, #2a2013); border-left: 7px solid var(--cc, #8a7347);
   background: linear-gradient(rgba(255,246,222,.16), rgba(255,246,222,.16)), url(../assets/parchment-tile.jpg) center top / 1200px auto repeat;
   box-shadow: 0 -1px 0 rgba(60,40,15,.45), 0 7px 14px rgba(0,0,0,.5), inset 0 2px 0 rgba(255,255,255,.5), inset 0 0 46px rgba(120,85,40,.38), inset 0 0 0 1px rgba(110,80,40,.3); }
 .aw-ccard-head { margin: 0 0 12px; }
@@ -56,7 +56,7 @@ footer a { color: rgba(241,230,204,.8); }
   .aw-cmp-top .aw-parch { border: 0 !important; border-image: none !important; padding: 0 !important; }
   .aw-cmp-grid { display: block; }
   .aw-printing .aw-ccard:not([data-marked]) { display: none !important; }
-  .aw-ccard { break-inside: avoid; margin: 0 0 16px; box-shadow: none !important; background: #fffdf4 !important; border: 1px solid #ccc; border-top: 6px solid var(--cc, #8a7347); }
+  .aw-ccard { break-inside: avoid; margin: 0 0 16px; box-shadow: none !important; background: #fffdf4 !important; border: 1px solid #ccc; border-left: 7px solid var(--cc, #8a7347); }
 }
 
 /* --- v3 layout: a small roomy note on top; the choosing happens on a manila folder below --- */
