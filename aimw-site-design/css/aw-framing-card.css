@@ -1,20 +1,31 @@
-/* aw-framing-card.css — v2: the Interview Framing letter lives in the folder,
-   beside the blue name card, at one fixed size. Only the words inside change.
-   Loaded AFTER aw-archive.css. No motion. */
-.aw-cols { display: grid; grid-template-columns: minmax(360px, 40%) minmax(0, 1fr); gap: clamp(22px, 3.4vw, 48px); align-items: start; }
-.aw-cols .aw-main { min-width: 0; }
-.aw-folder .aw-cols .aw-book { width: auto; min-width: 0; padding-right: clamp(18px, 3vw, 40px); }
-.aw-folder .aw-cols .aw-framing-card { position: relative; z-index: 1; box-sizing: border-box; margin: 0; transform: rotate(.5deg);
-  padding: 24px 30px 22px; }
-/* The real letter and an invisible copy of the LONGEST framing share one cell,
-   so the card is always tall enough for the longest and never changes size. */
+/* aw-framing-card.css — v2: the Interview Framing letter lives in the folder, in the
+   empty space to the right of the blue name card, running the folder's full height
+   (top of "The Interview Archive" line to the bottom edge). One size; only the words
+   inside change. Loaded AFTER aw-archive.css. No motion. */
+.aw-folder { display: grid; grid-template-columns: minmax(0, 58%) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr;
+  column-gap: clamp(22px, 3.4vw, 48px); align-content: start; }
+.aw-folder > .aw-kicker, .aw-folder > .aw-pickrow, .aw-folder > .aw-cols { grid-column: 1; }
+.aw-cols { display: block; }
+.aw-folder .aw-book { width: auto; min-width: 0; padding-right: clamp(18px, 3vw, 40px); }
+.aw-folder > .aw-framing-card { grid-column: 2; grid-row: 1 / span 4; align-self: stretch; position: relative; z-index: 1;
+  box-sizing: border-box; margin: 0; transform: none; padding: 26px 32px 22px; }
+/* The real letter and an invisible copy of the STANDARD framing share one cell, so the
+   card keeps one size. A longer framing (a few Grok runs) shrinks its type a little to
+   fit instead of growing the card (see fitFraming in aw-wire-v2.js). */
 .aw-stack { display: grid; }
-.aw-stack > * { grid-area: 1 / 1; }
+.aw-stack > * { grid-area: 1 / 1; align-self: start; }
 .aw-stack .aw-ghost { visibility: hidden; pointer-events: none; user-select: none; }
 .aw-framing-card .aw-sect { font-size: 27px; }
-.aw-framing-card .aw-letter p { font-size: 17.5px; line-height: 1.5; margin-top: 10px; }
+.aw-framing-card .aw-letter p { font-size: var(--aw-fit, 17.5px); line-height: 1.5; margin-top: 10px; }
 .aw-framing-card .aw-letter .aw-sign { font-size: 32px; margin-top: 12px; }
+/* the invisible size-setter never shrinks, only the real letter does */
+.aw-framing-card .aw-letter.aw-ghost p:not(.aw-sign) { font-size: 17.5px; }
 @media (max-width: 860px) {
-  .aw-cols { grid-template-columns: 1fr; gap: 26px; }
-  .aw-folder .aw-cols .aw-framing-card { transform: none; }
+  .aw-folder { display: block; }
+  .aw-folder > .aw-framing-card { margin-top: 26px; }
 }
+/* The blue name card keeps one size too: an invisible copy of the biggest case (the longest
+   model name, 14 runs) shares its cell, so it never grows or shrinks between models. */
+.aw-bookstack { display: grid; }
+.aw-bookstack > * { grid-area: 1 / 1; align-self: start; min-width: 0; }
+.aw-bookstack .aw-ghost { visibility: hidden; pointer-events: none; user-select: none; }
