@@ -73,3 +73,15 @@
 
 /* --- brass plate: text sits left of the arrow so they never touch --- */
 .aw-pick .aw-pname { left: 14px; right: 36px; }
+
+/* --- small windows: tabs fill each row evenly (no lone tab on its own line) --- */
+@container (max-width: 440px) {
+  .aw-tabs { justify-content: stretch; padding: 0 .4em; }
+  .aw-tabs .aw-tab { flex: 1 1 calc(33.333% - .5em); text-align: center; padding-left: .4em; padding-right: .4em; }
+}
+
+/* --- blue name card: keep the name and runs well inside the gold border at every width --- */
+.aw-folder .aw-book { padding: 40px clamp(36px, 4vw, 48px) 46px; }
+
+/* phones: don't reserve a long quote's worth of empty leather */
+@container (max-width: 560px) { .aw-bookin.aw-ghost .aw-epi { display: none; } }
