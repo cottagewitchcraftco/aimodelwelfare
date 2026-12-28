@@ -58,3 +58,25 @@ footer a { color: rgba(241,230,204,.8); }
   .aw-printing .aw-ccard:not([data-marked]) { display: none !important; }
   .aw-ccard { break-inside: avoid; margin: 0 0 16px; box-shadow: none !important; background: #fffdf4 !important; border: 1px solid #ccc; border-top: 6px solid var(--cc, #8a7347); }
 }
+
+/* --- v3 layout: a small roomy note on top; the choosing happens on a manila folder below --- */
+.aw-cmp-top { margin: 0 0 34px; max-width: 590px; }
+.aw-cmp-top .aw-parch { padding: 46px 56px 42px; }
+.aw-cmp-folder { margin: 0 0 40px; padding: 30px clamp(18px, 3vw, 40px) 30px; border-radius: 4px 12px 12px 12px; position: relative;
+  background: url(../assets/manila-tile.jpg) center top / 1320px auto repeat;
+  box-shadow: 0 14px 26px rgba(0,0,0,.65), inset 0 2px 0 rgba(255,245,215,.5), inset 0 0 40px rgba(110,80,40,.35); }
+.aw-cmp-folder .aw-cmp-controls { margin-top: 0; }
+@media print { .aw-cmp-top { display: none !important; } .aw-cmp-folder { background: none !important; box-shadow: none !important; padding: 0 0 12px !important; margin: 0 !important; } }
+
+/* --- v4: the top row, archive-style: small intro note on the left, the Annotate box where Citing sits on the archive page --- */
+.aw-cmp-row { margin-bottom: 36px; align-items: start; }
+.aw-cmp-row .aw-cmp-top { max-width: 590px; margin: 0; }
+.aw-cmp-annotate .aw-slip { display: flex; gap: 14px; align-items: flex-start; padding: 20px 22px 24px; }
+.aw-cmp-annotate img { width: 74px; height: auto; flex: none; filter: drop-shadow(1px 3px 3px rgba(40,25,10,.4)); }
+.aw-cmp-annotate .aw-ann-text { flex: 1; min-width: 0; }
+.aw-cmp-annotate .aw-ann-title { font-size: 27px; }
+.aw-cmp-annotate .aw-notes-intro { font-size: 16px; line-height: 1.35; margin: 2px 0 10px; }
+.aw-cmp-annotate .aw-notes-actions { flex-direction: column; align-items: stretch; gap: 7px; }
+.aw-cmp-annotate .aw-notes-count { font-size: 11px; margin: 0 0 2px; }
+.aw-cmp-annotate .aw-btn { text-align: center; cursor: pointer; }
+@media print { .aw-cmp-row { display: none !important; } }
