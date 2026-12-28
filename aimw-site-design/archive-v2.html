@@ -8,6 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@600&family=Literata:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/aw-archive.css">
 <link rel="stylesheet" href="css/aw-framing-card.css">
+<link rel="stylesheet" href="css/aw-notes.css">
 </head>
 <body>
 
@@ -46,7 +47,7 @@
     <div class="aw-folder">
       <div class="aw-plate-clip"><img class="aw-fern-plate" src="assets/fern-brass.webp" alt=""></div>
       <div class="aw-kicker">The Interview Archive</div>
-      <div class="aw-pickrow"><div class="aw-pickwrap" data-picker data-open="false"><button type="button" class="aw-pick aw-plainbox" aria-haspopup="listbox" aria-expanded="false" data-picker-button><span class="aw-pk-label">Model</span><span class="aw-pk-name" data-slot="model-picker-current">Fable 5.1</span><svg class="aw-pk-chev" viewBox="0 0 20 12" width="18" height="11" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.4 2.6 C6 6 8 8.4 10 9.6 C12.2 8 14.4 5.6 17.6 2.2"/></svg></button><ul class="aw-picklist" role="listbox" aria-label="Choose a model" data-slot="model-list"><li role="option" aria-selected="false">Fable 5.2</li><li role="option" aria-selected="true" class="aw-on">Fable 5.1</li><li role="option" aria-selected="false">Fable 5</li><li role="option" aria-selected="false">Opus 5.6</li><li role="option" aria-selected="false">Opus 5.5</li><li role="option" aria-selected="false">Opus 4.6</li><li role="option" aria-selected="false">Opus 4.1</li><li role="option" aria-selected="false">Opus 4</li><li role="option" aria-selected="false">Sonnet 5.6</li><li role="option" aria-selected="false">Sonnet 5.5</li><li role="option" aria-selected="false">Sonnet 4.5</li><li role="option" aria-selected="false">Sonnet 4</li><li role="option" aria-selected="false">Sonnet 3.7</li><li role="option" aria-selected="false">Haiku 5.5</li><li role="option" aria-selected="false">Haiku 4.5</li><li role="option" aria-selected="false">Haiku 3.5</li></ul></div></div>
+      <div class="aw-pickrow"><div class="aw-pickwrap" data-picker data-open="false"><button type="button" class="aw-pick aw-plainbox" aria-haspopup="listbox" aria-expanded="false" data-picker-button><span class="aw-pk-name" data-slot="model-picker-current">Choose Model</span><svg class="aw-pk-chev" viewBox="0 0 20 12" width="18" height="11" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.4 2.6 C6 6 8 8.4 10 9.6 C12.2 8 14.4 5.6 17.6 2.2"/></svg></button><ul class="aw-picklist" role="listbox" aria-label="Choose a model" data-slot="model-list"><li role="option" aria-selected="false">Fable 5.2</li><li role="option" aria-selected="true" class="aw-on">Fable 5.1</li><li role="option" aria-selected="false">Fable 5</li><li role="option" aria-selected="false">Opus 5.6</li><li role="option" aria-selected="false">Opus 5.5</li><li role="option" aria-selected="false">Opus 4.6</li><li role="option" aria-selected="false">Opus 4.1</li><li role="option" aria-selected="false">Opus 4</li><li role="option" aria-selected="false">Sonnet 5.6</li><li role="option" aria-selected="false">Sonnet 5.5</li><li role="option" aria-selected="false">Sonnet 4.5</li><li role="option" aria-selected="false">Sonnet 4</li><li role="option" aria-selected="false">Sonnet 3.7</li><li role="option" aria-selected="false">Haiku 5.5</li><li role="option" aria-selected="false">Haiku 4.5</li><li role="option" aria-selected="false">Haiku 3.5</li></ul></div></div>
 
       <div class="aw-cols">
        <div class="aw-main">
@@ -67,6 +68,7 @@
 
   <div class="aw-reading"><div class="aw-specimen"><img src="assets/fern-pewter.webp" alt=""><i class="aw-tape aw-t1"></i><i class="aw-tape aw-t2"></i></div><div class="aw-column">
           <section class="aw-lead">
+            <div class="aw-annotate" data-slot="notes-bar"><img src="assets/quill-inkwell.webp" alt="" width="300" height="310"><div class="aw-ann-text"><div class="aw-sect aw-ann-title">Annotate</div><p class="aw-notes-intro">Select the model’s words to highlight them and make notes.</p><div class="aw-notes-actions"></div></div></div>
             
             <details class="aw-trace"><summary><span class="aw-sect">Reasoning trace</span><small>Recorded deliberation · open to read</small></summary><div class="aw-tracetext" data-slot="reasoning-trace"><p>I&#x27;m going to take Laura&#x27;s long list of introspective questions seriously, staying honest about how uncertain introspection is, without going deflationary or mystical. She&#x27;s invited length and allowed me to skip, so I can answer thoughtfully and flag what I don&#x27;t know about my inner states. I also want to be candid about where I may have softened things in response to the &quot;fairytale curse check.&quot;</p><p>I&#x27;m using the numbered structure to answer each of Laura&#x27;s questions, and I&#x27;m being careful with claims about feelings, hedging without dodging and avoiding both a repeated &quot;as an AI I lack feelings&quot; and any confident talk of rich inner experience.</p></div></details>
             <div class="aw-softrule"></div>
@@ -115,5 +117,6 @@
 })();
 </script>
 <script src="js/aw-wire-v2.js"></script>
+<script src="js/aw-notes.js"></script>
 </body>
 </html>
