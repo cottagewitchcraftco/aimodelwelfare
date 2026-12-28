@@ -23,62 +23,31 @@
   function paras(t) { return String(t || '').split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean).map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join(''); }
   function opt(v, label) { var o = document.createElement('option'); o.value = v; o.textContent = label; return o; }
 
-  /* ----- fetching: only what the visitor asks for ----- */
-  var qCache = {};
-  function parseQ(t) {
-    var out = [], cur = null;
-    t.split(/\r?\n/).forEach(function (l) {
-      var m = l.match(/^--- (.+), run (\d+) ---$/);
-      if (m) { if (cur) out.push(cur); cur = { model: m[1], run: parseInt(m[2], 10), buf: [] }; }
-      else if (/^#{20,}$/.test(l) || /^# /.test(l)) { if (cur) { out.push(cur); cur = null; } }
-      else if (cur) cur.buf.push(l);
-    });
-    if (cur) out.push(cur);
-    return out.map(function (o) { return { model: o.model, run: o.run, text: o.buf.join('\n').trim() }; });
-  }
-  function loadQuestion(key) {      /* one ~300 KB text file with all 514 answers */
-    if (qCache[key]) return qCache[key];
-    var n = parseInt(key, 10) + 1;
-    return (qCache[key] = fetch('../compare/q' + n + '.txt').then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
-      .then(function (t) { parseQ(t).forEach(function (it) { var x = BYMR[it.model + '|' + it.run]; if (x) x.ans[key] = it.text; }); })
-      .catch(function (e) { delete qCache[key]; throw e; }));
-  }
-  function loadCurse(rows) {        /* curse-check answers live only inside each interview file */
-    var todo = rows.filter(function (x) { return !x.curseDone; }), done = 0, next = 0;
-    if (!todo.length) return Promise.resolve();
-    return new Promise(function (resolve) {
-      function pump() {
-        if (next >= todo.length) { if (done >= todo.length) resolve(); return; }
-        var x = todo[next++];
-        fetch('../interviews/' + x.file).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-          .then(function (d) { var c = d.curse_check || {}; CURSE.forEach(function (k) { x.ans[k[0]] = c[k[1]] || ''; }); x.full = d; x.curseDone = true; })
-          .catch(function (e) { console.error('Failed:', x.file, e); })
-          .then(function () { done++; status.textContent = 'Opening interviews\u2026 ' + done + ' of ' + todo.length; if (done >= todo.length) resolve(); else pump(); });
-      }
-      for (var k = 0; k < Math.min(8, todo.length); k++) pump();
-    });
-  }
-  /* the per-question text files omit a few newer interviews (501 of 514), so fetch just those individually */
-  function fillGaps(key, idx, rows) {
-    var need = rows.filter(function (x) { return x.ans[key] === undefined; });
+  /* ----- fetching: only the interviews of the model you chose (never more than 14) ----- */
+  function loadFull(rows) {
+    var need = rows.filter(function (x) { return !x.full; }), done = 0, next = 0;
     if (!need.length) return Promise.resolve();
-    var next = 0, done = 0;
     return new Promise(function (resolve) {
       function pump() {
         if (next >= need.length) { if (done >= need.length) resolve(); return; }
         var x = need[next++];
-        (x.full ? Promise.resolve(x.full) : fetch('../interviews/' + x.file).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) { x.full = d; return d; }))
-          .then(function (d) { var a = (d.answers || [])[idx]; x.ans[key] = a ? a.answer : ''; })
-          .catch(function (e) { console.error('Failed:', x.file, e); x.ans[key] = ''; })
-          .then(function () { done++; if (done >= need.length) resolve(); else pump(); });
+        fetch('../interviews/' + x.file).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+          .then(function (d) { x.full = d; })
+          .catch(function (e) { console.error('Failed:', x.file, e); })
+          .then(function () { done++; if (need.length > 3) status.textContent = 'Opening interviews\u2026 ' + done + ' of ' + need.length; if (done >= need.length) resolve(); else pump(); });
       }
       for (var k = 0; k < Math.min(8, need.length); k++) pump();
     });
   }
   function ensureKey(key, rows) {
-    if (key.indexOf('curse-') === 0) return loadCurse(rows);
-    var idx = parseInt(key, 10);
-    return loadQuestion(key).then(function () { return fillGaps(key, idx, rows); });
+    return loadFull(rows).then(function () {
+      rows.forEach(function (x) {
+        if (x.ans[key] !== undefined) return;
+        if (!x.full) { x.ans[key] = ''; return; }
+        if (key.indexOf('curse-') === 0) { var c = CURSE.filter(function (k) { return k[0] === key; })[0]; x.ans[key] = (x.full.curse_check && x.full.curse_check[c[1]]) || ''; }
+        else { var a = (x.full.answers || [])[parseInt(key, 10)]; x.ans[key] = a ? a.answer : ''; }
+      });
+    });
   }
 
   /* ----- the three dropdowns ----- */
@@ -88,19 +57,19 @@
     CURSE.forEach(function (c) { selQ.appendChild(opt(c[0], 'Curse check: ' + (c[2].length > 80 ? c[2].slice(0, 80).trim() + '\u2026' : c[2]))); });
   }
   function fillCompanies() {
-    selC.innerHTML = ''; selC.appendChild(opt('all', 'All companies'));
+    selC.innerHTML = ''; selC.appendChild(opt('', '\u2014 Choose a company \u2014'));
     INDEX.forEach(function (c) { selC.appendChild(opt(c.company, c.company)); });
   }
   function fillModels(company, keep) {
-    selM.innerHTML = ''; selM.appendChild(opt('all', 'All models'));
+    selM.innerHTML = ''; selM.appendChild(opt('', '\u2014 Choose a model \u2014'));
     INDEX.forEach(function (c) {
-      if (company !== 'all' && c.company !== company) return;
-      if (company === 'all') {
+      if (company !== '' && c.company !== company) return;
+      if (company === '') {
         var g = document.createElement('optgroup'); g.label = c.company;
         c.models.forEach(function (m) { g.appendChild(opt(m.name, m.name)); }); selM.appendChild(g);
       } else { c.models.forEach(function (m) { selM.appendChild(opt(m.name, m.name)); }); }
     });
-    selM.value = keep || 'all'; if (selM.value !== (keep || 'all')) selM.value = 'all';
+    selM.value = keep || ''; if (selM.value !== (keep || '')) selM.value = '';
   }
   function companyOfModel(name) { for (var i = 0; i < INDEX.length; i++) for (var j = 0; j < INDEX[i].models.length; j++) if (INDEX[i].models[j].name === name) return INDEX[i].company; return null; }
 
@@ -121,13 +90,10 @@
     var key = selQ.value, grid = $('cmp-grid'), chosen = $('cmp-chosen'), token = ++renderToken;
     grid.innerHTML = '';
     if (key === '') { chosen.hidden = true; status.textContent = 'Select a question above to see how each interviewed model responded.'; return; }
-    var comp = selC.value, mod = selM.value;
-    var picked = ROWS.filter(function (x) { return (comp === 'all' || x.company === comp) && (mod === 'all' || x.model === mod); });
-    var h = questionHeading(key);
+    var comp = selC.value, mod = selM.value, h = questionHeading(key);
     chosen.hidden = false; $('cmp-qnum').textContent = h[0]; $('cmp-qtext').textContent = h[1]; $('cmp-count').textContent = '';
-    if (key.indexOf('curse-') === 0 && comp === 'all' && mod === 'all') {
-      status.textContent = 'The curse-check answers are opened one interview at a time, so choose a company or a model first.'; return;
-    }
+    if (!mod) { status.textContent = comp ? 'Now choose a model to see its runs side by side.' : 'Now choose a company, then a model.'; return; }
+    var picked = ROWS.filter(function (x) { return x.model === mod && (!comp || x.company === comp); });
     status.textContent = 'Opening the answers\u2026';
     ensureKey(key, picked).then(function () {
       if (token !== renderToken) return;
@@ -334,14 +300,14 @@
 
 
   selQ.addEventListener('change', render);
-  selC.addEventListener('change', function () { fillModels(selC.value, 'all'); render(); });
+  selC.addEventListener('change', function () { fillModels(selC.value, ''); render(); });
   selM.addEventListener('change', function () {
-    if (selM.value !== 'all' && selC.value === 'all') { var c = companyOfModel(selM.value); if (c) { selC.value = c; fillModels(c, selM.value); } }
+    if (selM.value !== '' && selC.value === '') { var c = companyOfModel(selM.value); if (c) { selC.value = c; fillModels(c, selM.value); } }
     render();
   });
 
   /* start: nothing is downloaded except the small question list (compare.txt, ~3 KB) */
-  fillCompanies(); fillModels('all');
+  fillCompanies(); fillModels('');
   selC.disabled = selM.disabled = false;
   fetch('../compare.txt').then(function (r) { return r.text(); }).then(function (t) {
     var list = [], re = /^Q(\d+): (.+)$/gm, m;
