@@ -78,8 +78,6 @@
   function buildCard(x, key, text) {
     var card = document.createElement('article'); card.className = 'aw-ccard aw-cc-' + (CLASS[x.company] || 'default');
     card.setAttribute('data-file', x.file); card.setAttribute('data-q', key);
-    var hsh = 0; for (var i = 0; i < x.file.length; i++) hsh = (hsh * 31 + x.file.charCodeAt(i)) >>> 0;
-    card.style.setProperty('--lr', (((hsh % 17) - 8) * 1.4).toFixed(1) + 'deg'); card.style.setProperty('--lx', (40 + (hsh >> 5) % 24) + '%');
     card.innerHTML = '<header class="aw-ccard-head"><div class="aw-ccard-model">' + esc(x.model) + '</div><div class="aw-ccard-meta">' + esc(x.company) + ' \u00b7 Run ' + esc(x.run) + '</div></header>' + paras(text);
     return card;
   }
