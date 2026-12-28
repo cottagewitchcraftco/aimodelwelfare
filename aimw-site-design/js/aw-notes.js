@@ -249,7 +249,7 @@
     'h1{font:600 34px "EB Garamond",serif;color:#1f2f5c;margin:0}.sub{color:#5a4a34;margin:2px 0 16px}' +
     '.frame{border:1px solid rgba(110,85,50,.35);background:#fffef7;padding:6px 24px 14px;margin:0 0 30px;max-width:640px}.frame h2{font:italic 600 26px "EB Garamond",serif;color:#1f2f5c}.frame p{color:#1f2f5c;margin:8px 0}' +
     '.aw-qa{padding:26px 0 8px}.aw-q{font-weight:600;font-size:24px;line-height:1.3;color:#1f2f5c}.aw-n{color:#8c3b2e;margin-right:8px}.aw-qa p{font-family:Literata,Georgia,serif;font-size:18px;line-height:1.7;margin:10px 0}' +
-    '.aw-sect{font:italic 600 28px "EB Garamond",serif;color:#33200f}.aw-label{font:600 12px "EB Garamond",serif;letter-spacing:.2em;text-transform:uppercase;color:#5a4a34}.aw-tracetext{font-style:italic;border-left:2px solid #8c3b2e;padding-left:16px}' +
+    '.aw-sect{font:italic 600 28px "EB Garamond",serif;color:#33200f}.aw-label{font:600 12px "EB Garamond",serif;letter-spacing:.2em;text-transform:uppercase;color:#5a4a34}.aw-tracetext{font-style:normal;border-left:2px solid #8c3b2e;padding-left:16px}' +
     'summary{cursor:default;list-style:none}small{display:none}' +
     '.row{display:grid;grid-template-columns:minmax(0,640px) 210px;gap:30px;align-items:start}.row .side{padding-top:4px}' +
     'mark.aw-hl{background:linear-gradient(transparent 6%,rgba(236,196,84,.55) 6%,rgba(236,196,84,.55) 94%,transparent 94%);border-radius:3px 6px 4px 7px;padding:0 2px;margin:0 -2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;color:inherit}' +
