@@ -127,3 +127,6 @@
 .aw-pickwrap .aw-picklist li:hover { background: rgba(140,59,46,.12); }
 .aw-pickwrap .aw-picklist li.aw-on { background: rgba(140,59,46,.18); }
 .aw-pickwrap .aw-picklist li.aw-on::before { background: #8c3b2e; }
+
+/* reasoning trace: upright, not italic (some are very long) */
+.aw-tracetext { font-style: normal; }
