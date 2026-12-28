@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Compare — Model Welfare Interview Archive (mockup)</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@600&family=Literata:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/aw-archive.css">
+<link rel="stylesheet" href="css/aw-compare.css?v=1">
+</head>
+<body>
+
+<div class="aw-nav" id="aw-top"><b class="aw-gold">aimodelwelfare.org</b><span class="aw-gold">HOME</span></div>
+<img class="aw-banner" src="assets/banner.jpg" alt="A desk under a forest window: field notes, a magnifying glass, a pressed fern, a compass, ink and quill, a mug, and a Field Guide to LLMs.">
+<nav class="aw-band" aria-label="Sections">
+  <a class="aw-sec" href="archive-v2.html"><span class="aw-gold">The Interviews</span></a><i class="aw-dia"></i>
+  <a class="aw-sec aw-on" href="compare-v2.html"><span class="aw-gold">Compare</span></a><i class="aw-dia"></i>
+  <a class="aw-sec" href="../methodology.html"><span class="aw-gold">Methodology</span></a>
+</nav>
+
+<main class="aw-desk">
+ <div class="aw-blotter">
+
+  <div class="aw-piece aw-cmp-top"><div class="aw-parch">
+    <div class="aw-kicker">Cross-model tool</div>
+    <h1>Compare</h1>
+    <p>How different AI models answer the same standardized welfare questions. Select a question to see responses side by side. Filter by company or by model to focus the view.</p>
+
+    <div class="aw-cmp-controls">
+      <label class="aw-cmp-field aw-cmp-wide"><span class="aw-cmp-label">Question</span>
+        <select id="cmp-question" class="aw-cmp-select" disabled><option value="">Gathering the interviews…</option></select></label>
+      <label class="aw-cmp-field"><span class="aw-cmp-label">Company</span>
+        <select id="cmp-company" class="aw-cmp-select" disabled><option value="all">All companies</option></select></label>
+      <label class="aw-cmp-field"><span class="aw-cmp-label">Model</span>
+        <select id="cmp-model" class="aw-cmp-select" disabled><option value="all">All models</option></select></label>
+    </div>
+
+    <div class="aw-cmp-chosen" id="cmp-chosen" hidden>
+      <div class="aw-cmp-qnum" id="cmp-qnum"></div>
+      <div class="aw-cmp-q" id="cmp-qtext"></div>
+      <div class="aw-cmp-count" id="cmp-count"></div>
+    </div>
+    <p class="aw-cmp-status" id="cmp-status" aria-live="polite">Gathering the interviews…</p>
+  </div></div>
+
+  <section class="aw-cmp-grid" id="cmp-grid" aria-live="polite"></section>
+
+  <section class="aw-cmp-plain" id="compare-plain-access" aria-label="Plain access to the interviews behind this tool">
+    <h2>Reading the interviews without the tool</h2>
+    <p>The side-by-side comparison above is interactive and needs JavaScript. The interviews themselves do not: every one is a plain JSON transcript that any reader — including AI models arriving as text — can fetch directly.</p>
+    <ul>
+      <li><a href="/interviews.txt">All 514 interviews — one-file plain-text index with direct links</a></li>
+      <li><a href="/interviews/manifest.json">Interview archive manifest (JSON)</a></li>
+      <li><a href="/archive.html">Interview archive — includes a plain list of every interview</a></li>
+    </ul>
+  </section>
+
+ </div>
+</main>
+<footer><span>MOCKUP FOR LAURA TO REACT TO · NOT THE LIVE SITE</span><br><span>Reading as text? This whole site has a plain-text map: <a href="/llms.txt">llms.txt</a>. Every question with every model’s answers is also in plain text: <a href="/compare.txt">compare.txt</a>.</span></footer>
+<script src="js/aw-compare.js?v=1"></script>
+</body>
+</html>
