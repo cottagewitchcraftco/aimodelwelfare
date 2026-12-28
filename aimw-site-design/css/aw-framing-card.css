@@ -29,3 +29,29 @@
 .aw-bookstack { display: grid; }
 .aw-bookstack > * { grid-area: 1 / 1; align-self: start; min-width: 0; }
 .aw-bookstack .aw-ghost { visibility: hidden; pointer-events: none; user-select: none; }
+
+/* --- name card layout: name at top, quote in the middle, runs at the bottom --- */
+.aw-bookstack > .aw-bookin:not(.aw-ghost) { align-self: stretch; display: flex; flex-direction: column; }
+.aw-bookin .aw-epi { margin-top: auto; margin-bottom: auto; }
+.aw-bookin .aw-epi[hidden] { display: none; }
+.aw-bookin .aw-runs { margin-top: auto; }
+.aw-bookin .aw-epi:not([hidden]) + .aw-runs { margin-top: 0; }
+
+/* --- a pointing hand over anything you can click (no text caret) --- */
+.aw-tab[data-company], .aw-runs [data-run], .aw-picklist li, .aw-pick, .aw-sec, .aw-totop a, .aw-trace summary, .aw-btn { cursor: pointer; }
+.aw-tab[aria-disabled="true"] { cursor: default; }
+.aw-tab, .aw-runs [data-run], .aw-picklist li, .aw-pick { user-select: none; -webkit-user-select: none; }
+
+/* --- fern: spiral stays visible above the blue card; tail comes out past its bottom-left --- */
+/* sized in folder-width units so the spiral/tail stay put at any window width */
+.aw-folder { container-type: inline-size; }
+.aw-fern-plate { height: 71.5cqw; left: 11.7cqw; top: -4.1cqw; transform: rotate(46deg); }
+
+/* --- the framing letter as real paper: textured, warm, lifted by soft shadows, taped on --- */
+.aw-folder > .aw-framing-card { border-radius: 2px 3px 4px 3px;
+  background: linear-gradient(rgba(255,250,232,.62), rgba(255,250,232,.62)), url(../assets/parchment-inner.jpg) center / cover;
+  border: 1px solid rgba(120,92,52,.38);
+  box-shadow: 0 1px 1px rgba(60,40,15,.40), 0 5px 9px rgba(50,32,10,.30), 0 16px 26px rgba(40,25,8,.34), inset 0 1px 0 rgba(255,255,255,.7), inset 0 0 44px rgba(150,110,55,.24); }
+.aw-folder > .aw-framing-card::before { content: ''; position: absolute; top: -12px; left: 50%; width: 78px; height: 26px; margin-left: -39px; transform: rotate(-3deg);
+  background: rgba(228,208,154,.72); box-shadow: 0 1px 2px rgba(60,40,15,.32);
+  clip-path: polygon(0 8%, 6% 0, 12% 10%, 18% 0, 82% 0, 88% 10%, 94% 0, 100% 8%, 100% 92%, 94% 100%, 88% 90%, 82% 100%, 18% 100%, 12% 90%, 6% 100%, 0 92%); }
