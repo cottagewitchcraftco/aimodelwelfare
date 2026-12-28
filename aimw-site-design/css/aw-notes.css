@@ -75,3 +75,12 @@ mark.aw-hl.aw-hl-on { background: linear-gradient(transparent 6%, rgba(226,170,4
   .aw-annotate .aw-notes-actions { flex-direction: column; align-items: stretch; }
   .aw-annotate .aw-btn { text-align: center; font-size: 13px; padding: 5px 6px; letter-spacing: .03em; }
 }
+
+/* --- the run stamp: pressed into the top of the paper, faint, slightly tilted --- */
+.aw-runstamp { position: absolute; right: 6px; top: -48px; width: 104px; height: 104px; z-index: 1; pointer-events: none;
+  background: url(../assets/run-stamps.webp) no-repeat; background-size: 700% 200%;
+  background-position: calc(var(--c, 0) * 100% / 6) calc(var(--r, 0) * 100%);
+  transform: rotate(-8deg); opacity: .55; mix-blend-mode: multiply; }
+.aw-runstamp[hidden] { display: none; }
+@container (max-width: 859px) { .aw-annotate { padding-right: 112px; } }
+@media print { .aw-runstamp { display: none !important; } }
