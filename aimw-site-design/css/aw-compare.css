@@ -82,10 +82,6 @@ footer a { color: rgba(241,230,204,.8); }
 @media print { .aw-cmp-row { display: none !important; } }
 
 /* --- v6: brass leaf pinned on each card, tall quill filling the Annotate box, the question on its own parchment strip --- */
-.aw-ccard { padding-top: 30px; }
-.aw-ccard::before { content: ''; position: absolute; top: -17px; left: var(--lx, 50%); width: 72px; height: 38px; margin-left: -36px; z-index: 3; pointer-events: none;
-  background: url(../assets/brass-leaf.webp) center / contain no-repeat; transform: rotate(var(--lr, 0deg)); filter: drop-shadow(0 3px 3px rgba(0,0,0,.55)); }
-
 .aw-cmp-row { grid-template-columns: minmax(0, 1fr) 312px; }
 .aw-cmp-annotate .aw-slip { position: relative; display: block; padding: 20px 22px 24px 138px; }
 .aw-cmp-annotate img { position: absolute; left: 20px; top: 18px; bottom: 18px; height: calc(100% - 36px); width: auto; max-width: 104px; object-fit: contain; object-position: center top; }
@@ -96,7 +92,13 @@ footer a { color: rgba(241,230,204,.8); }
 .aw-cmp-qstrip[hidden] { display: none; }
 @media (max-width: 860px) { .aw-cmp-row { grid-template-columns: 1fr; } }
 @media print {
-  .aw-ccard::before { display: none !important; }
   .aw-cmp-folder { display: none !important; }
   .aw-cmp-qstrip { background: none !important; box-shadow: none !important; padding: 0 0 10px !important; margin: 0 !important; }
 }
+
+/* --- v7: the brass leaf pins the two top pieces (not the cards) --- */
+.aw-cmp-top, .aw-cmp-annotate { position: relative; }
+.aw-cmp-top::before, .aw-cmp-annotate::before { content: ''; position: absolute; z-index: 4; pointer-events: none;
+  background: url(../assets/brass-leaf.webp) center / contain no-repeat; filter: drop-shadow(0 3px 3px rgba(0,0,0,.55)); }
+.aw-cmp-top::before { width: 96px; height: 51px; top: 2px; left: 46%; transform: rotate(-9deg); }
+.aw-cmp-annotate::before { width: 84px; height: 45px; top: -28px; left: 34%; margin-left: -42px; transform: rotate(-6deg); }
