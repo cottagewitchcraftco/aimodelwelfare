@@ -98,7 +98,6 @@ footer a { color: rgba(241,230,204,.8); }
 
 /* --- v7: the brass leaf pins the two top pieces (not the cards) --- */
 .aw-cmp-top, .aw-cmp-annotate { position: relative; }
-.aw-cmp-top::before, .aw-cmp-annotate::before { content: ''; position: absolute; z-index: 4; pointer-events: none;
+.aw-cmp-top::before { content: ''; position: absolute; z-index: 4; pointer-events: none;
   background: url(../assets/brass-leaf.webp) center / contain no-repeat; filter: drop-shadow(0 3px 3px rgba(0,0,0,.55)); }
 .aw-cmp-top::before { width: 96px; height: 51px; top: 2px; left: 46%; transform: rotate(-9deg); }
-.aw-cmp-annotate::before { width: 84px; height: 45px; top: -28px; left: 34%; margin-left: -42px; transform: rotate(-6deg); }
