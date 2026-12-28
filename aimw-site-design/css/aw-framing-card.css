@@ -45,7 +45,7 @@
 /* --- fern: spiral stays visible above the blue card; tail comes out past its bottom-left --- */
 /* sized in folder-width units so the spiral/tail stay put at any window width */
 .aw-folder { container-type: inline-size; }
-.aw-fern-plate { height: 71.5cqw; left: 11.7cqw; top: -4.1cqw; transform: rotate(46deg); }
+.aw-fern-plate { height: 86cqw; left: 6.6cqw; top: -13.2cqw; transform: rotate(45deg); }
 
 /* --- the framing letter as real paper: textured, warm, lifted by soft shadows, taped on --- */
 .aw-folder > .aw-framing-card { border-radius: 2px 3px 4px 3px;
@@ -70,3 +70,6 @@
   .aw-tabs { flex-wrap: wrap; justify-content: center; font-size: 14px; padding-left: 0; gap: 6px .5em; }
   .aw-tabs.aw-front { padding-left: 0; }
 }
+
+/* --- brass plate: text sits left of the arrow so they never touch --- */
+.aw-pick .aw-pname { left: 14px; right: 36px; }
