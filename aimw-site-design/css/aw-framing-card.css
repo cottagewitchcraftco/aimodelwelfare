@@ -85,3 +85,10 @@
 
 /* phones: don't reserve a long quote's worth of empty leather */
 @container (max-width: 560px) { .aw-bookin.aw-ghost .aw-epi { display: none; } }
+
+/* small windows: the second row of back tabs gets its own manila strip behind it, like the front row */
+@container (max-width: 440px) {
+  .aw-tabs.aw-back::before { content: ''; position: absolute; left: 8px; right: 8px; top: 50%; bottom: 0; z-index: -1; border-radius: 10px 10px 0 0;
+    background: linear-gradient(rgba(60,38,12,.16), rgba(60,38,12,.16)), url(../assets/manila-tile.jpg) center top / 1320px auto;
+    box-shadow: inset 0 2px 0 rgba(255,245,215,.5); }
+}
