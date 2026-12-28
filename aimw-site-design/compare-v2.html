@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@600&family=Literata:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/aw-archive.css">
 <link rel="stylesheet" href="css/aw-notes.css?v=20261228d">
-<link rel="stylesheet" href="css/aw-compare.css?v=5">
+<link rel="stylesheet" href="css/aw-compare.css?v=6">
 </head>
 <body>
 
@@ -30,7 +30,7 @@
     <p>How different AI models answer the same standardized welfare questions. Select a question to see responses side by side. Filter by company or by model to focus the view.</p>
   </div></div>
   <div class="aw-piece aw-cite aw-cmp-annotate"><div class="aw-slip">
-    <img src="assets/quill-inkwell.webp" alt="" width="300" height="310">
+    <img src="assets/quill-tall.webp" alt="" width="301" height="520">
     <div class="aw-ann-text"><div class="aw-sect aw-ann-title">Annotate</div><p class="aw-notes-intro">Select the model’s words to highlight them and make notes.</p><div class="aw-notes-actions"><span class="aw-notes-count" id="cmp-ncount"></span><button type="button" class="aw-btn" id="cmp-pdf">Save PDF</button><button type="button" class="aw-btn" id="cmp-html">Save web page</button></div></div>
   </div></div>
   </div>
@@ -44,13 +44,13 @@
       <label class="aw-cmp-field"><span class="aw-cmp-label">Model</span>
         <select id="cmp-model" class="aw-cmp-select" disabled><option value="all">All models</option></select></label>
     </div>
-
-    <div class="aw-cmp-chosen" id="cmp-chosen" hidden>
-      <div class="aw-cmp-qnum" id="cmp-qnum"></div>
-      <div class="aw-cmp-q" id="cmp-qtext"></div>
-      <div class="aw-cmp-count" id="cmp-count"></div>
-    </div>
     <p class="aw-cmp-status" id="cmp-status" aria-live="polite"></p>
+  </section>
+
+  <section class="aw-cmp-qstrip" id="cmp-chosen" aria-live="polite" hidden>
+    <div class="aw-cmp-qnum" id="cmp-qnum"></div>
+    <div class="aw-cmp-q" id="cmp-qtext"></div>
+    <div class="aw-cmp-count" id="cmp-count"></div>
   </section>
 
   <section class="aw-cmp-grid" id="cmp-grid" aria-live="polite"></section>
@@ -68,6 +68,6 @@
  </div>
 </main>
 <footer><span>MOCKUP FOR LAURA TO REACT TO · NOT THE LIVE SITE</span><br><span>Reading as text? This whole site has a plain-text map: <a href="/llms.txt">llms.txt</a>. Every question with every model’s answers is also in plain text: <a href="/compare.txt">compare.txt</a>.</span></footer>
-<script src="js/aw-compare.js?v=5"></script>
+<script src="js/aw-compare.js?v=6"></script>
 </body>
 </html>
