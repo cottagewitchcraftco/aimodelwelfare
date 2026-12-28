@@ -1,0 +1,20 @@
+/* aw-framing-card.css — v2: the Interview Framing letter lives in the folder,
+   beside the blue name card, at one fixed size. Only the words inside change.
+   Loaded AFTER aw-archive.css. No motion. */
+.aw-cols { display: grid; grid-template-columns: minmax(360px, 40%) minmax(0, 1fr); gap: clamp(22px, 3.4vw, 48px); align-items: start; }
+.aw-cols .aw-main { min-width: 0; }
+.aw-folder .aw-cols .aw-book { width: auto; min-width: 0; padding-right: clamp(18px, 3vw, 40px); }
+.aw-folder .aw-cols .aw-framing-card { position: relative; z-index: 1; box-sizing: border-box; margin: 0; transform: rotate(.5deg);
+  padding: 24px 30px 22px; }
+/* The real letter and an invisible copy of the LONGEST framing share one cell,
+   so the card is always tall enough for the longest and never changes size. */
+.aw-stack { display: grid; }
+.aw-stack > * { grid-area: 1 / 1; }
+.aw-stack .aw-ghost { visibility: hidden; pointer-events: none; user-select: none; }
+.aw-framing-card .aw-sect { font-size: 27px; }
+.aw-framing-card .aw-letter p { font-size: 17.5px; line-height: 1.5; margin-top: 10px; }
+.aw-framing-card .aw-letter .aw-sign { font-size: 32px; margin-top: 12px; }
+@media (max-width: 860px) {
+  .aw-cols { grid-template-columns: 1fr; gap: 26px; }
+  .aw-folder .aw-cols .aw-framing-card { transform: none; }
+}
