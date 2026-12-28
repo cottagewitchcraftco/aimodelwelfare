@@ -57,7 +57,7 @@
   }
   function renderModels() {
     var c = companyData(state.company); if (!c) return;
-    slot('model-picker-current').textContent = state.model;
+    /* v2: the picker always says 'Choose Model'; the model's name is in the blue card and marked in the list */
     slot('model-list').innerHTML = c.models.map(function (m) {
       var on = m.name === state.model;
       return '<li role="option" aria-selected="' + on + '"' + (on ? ' class="aw-on"' : '') +
@@ -144,7 +144,7 @@
     renderTabs(); renderModels(); renderRuns();
     fetch('../interviews/' + entry.file)
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) { renderInterview(d); fitFraming(); })
+      .then(function (d) { renderInterview(d); fitFraming(); document.dispatchEvent(new CustomEvent('aw:interview', { detail: { file: entry.file, data: d, model: state.model, run: state.run } })); })
       .catch(function (e) { console.error('Interview failed to load:', entry.file, e); });
   }
   function selectCompany(name) {
