@@ -160,3 +160,12 @@ a { color: inherit; }
   .h3-hero { height: auto; aspect-ratio: 3.008 / 1; overflow: hidden; }
   .h3-hero > img { position: absolute; left: -5.60%; top: -20.45%; width: 121.83%; max-width: none; height: auto; object-fit: fill; }
 }
+
+/* ---- 1. a small band of stone gray under the hero, like the bar under the picture in her viewer ---- */
+.s-stone .h3-hero { margin-bottom: 34px; }
+/* ---- 2. the explaining block on a light surface (colours pulled from the windowsill) ---- */
+.s-stone.c-a { --lt: #faf9f5; } .s-stone.c-b { --lt: #f2f3eb; } .s-stone.c-c { --lt: #f9faf5; } .s-stone.c-d { --lt: #e6e7dd; }
+.s-stone .h3-man { background: var(--lt, #f2f3eb) !important; color: #26221c; padding: 3.2rem 1.5rem 3rem; }
+.s-stone .h3-man p, .s-stone .h3-man span { color: #26221c; }
+.s-stone .h3-man .mb-more-q { color: #26221c; }
+.s-stone .h3-man a, .s-stone .h3-man .mb-readmore a { color: #7a3326; }
