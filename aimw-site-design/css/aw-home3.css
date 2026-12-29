@@ -20,13 +20,14 @@ a { color: inherit; }
 .h3-end { height: 40px; border-top: 2px solid #8a6d36; box-shadow: inset 0 3px 6px rgba(0,0,0,.5); }
 
 /* hero: painting with the title card on the side */
-.h3-hero { position: relative; background: #1a1410; height: clamp(400px, 36vw, 500px); overflow: hidden; }
-.h3-hero > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 55% 22%; }
-.h3-card { position: absolute; left: 4%; top: 22px; width: min(460px, 37%); margin: 0; padding: 22px 28px 24px; text-align: center; color: #1f2a22;
-  background: rgba(243,241,233,.95); border: 1px solid rgba(60,50,30,.35); box-shadow: 0 10px 26px rgba(0,0,0,.5), inset 0 0 0 6px rgba(243,241,233,.95), inset 0 0 0 7px rgba(110,90,50,.25); }
+.h3-hero { position: relative; background: #1a1410; height: clamp(420px, 38vw, 540px); overflow: hidden; }
+.h3-hero > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+.h3-card { position: absolute; right: 5%; top: 50%; transform: translateY(-50%); width: min(470px, 38%); margin: 0; padding: 26px 30px 28px; text-align: center; color: #1f2a22;
+  background: rgba(243,241,233,.95); border: 1px solid rgba(60,50,30,.35); box-shadow: 0 10px 26px rgba(0,0,0,.45), inset 0 0 0 6px rgba(243,241,233,.95), inset 0 0 0 7px rgba(110,90,50,.25); }
 .h3-quote { margin: 0; font: 14px/1.5 'Share Tech Mono', ui-monospace, monospace; color: #3a3a30; }
 .h3-quote a { display: block; text-align: right; margin-top: 3px; color: #3a3a30; text-decoration: none; }
-.h3-card h1 { font: 500 clamp(34px, 3.5vw, 48px)/1.04 'EB Garamond', Georgia, serif; margin: 6px 0 6px; color: #1f2a22; }
+.h3-card h1 { font: 500 clamp(30px, 3vw, 42px)/1.1 'EB Garamond', Georgia, serif; margin: 0 0 8px; color: #1f2a22; }
+.h3-tag { font: 500 clamp(19px, 1.8vw, 24px)/1.3 'EB Garamond', Georgia, serif; color: #8c3b2e; margin: 0; }
 .h3-orn { display: flex; align-items: center; gap: 12px; justify-content: center; margin: 2px 0 8px; }
 .h3-orn i { display: block; height: 1px; width: 52px; background: rgba(110,90,50,.55); }
 .h3-orn b { display: block; width: 8px; height: 8px; background: #b79a52; transform: rotate(45deg); }
@@ -120,8 +121,8 @@ a { color: inherit; }
 @media (max-width: 900px) {
   .h3-hero { height: auto; overflow: visible; }
   .h3-hero > img { height: 230px; }
-  .h3-card { position: relative; left: auto; top: auto; width: auto; margin: -34px 16px 0; z-index: 4; padding: 22px 22px; }
-  .h3-card h1 { font-size: 40px; }
+  .h3-card { position: relative; right: auto; top: auto; transform: none; width: auto; margin: -34px 16px 0; z-index: 4; padding: 22px 22px; }
+  .h3-card h1 { font-size: 32px; }
   .h3-center { flex-basis: 100%; text-align: left; font-size: 12.5px; letter-spacing: .1em; }
   .h3-pgrid { grid-template-columns: 1fr 1fr; }
 }
