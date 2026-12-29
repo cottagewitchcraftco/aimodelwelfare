@@ -143,7 +143,7 @@
     m.runs.forEach(function (r) { if (r.run === state.run) entry = r; });
     if (!entry) { entry = m.runs[0]; state.run = entry.run; }
     renderTabs(); renderModels(); renderRuns();
-    fetch('../interviews/' + entry.file)
+    fetch('/interviews/' + entry.file)
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (d) { renderInterview(d); fitFraming(); document.dispatchEvent(new CustomEvent('aw:interview', { detail: { file: entry.file, data: d, model: state.model, run: state.run } })); })
       .catch(function (e) { console.error('Interview failed to load:', entry.file, e); });
