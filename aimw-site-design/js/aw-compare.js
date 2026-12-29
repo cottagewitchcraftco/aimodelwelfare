@@ -31,7 +31,7 @@
       function pump() {
         if (next >= need.length) { if (done >= need.length) resolve(); return; }
         var x = need[next++];
-        fetch('../interviews/' + x.file).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        fetch('/interviews/' + x.file).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
           .then(function (d) { x.full = d; })
           .catch(function (e) { console.error('Failed:', x.file, e); })
           .then(function () { done++; if (need.length > 3) status.textContent = 'Opening interviews\u2026 ' + done + ' of ' + need.length; if (done >= need.length) resolve(); else pump(); });
@@ -309,7 +309,7 @@
   /* start: nothing is downloaded except the small question list (compare.txt, ~3 KB) */
   fillCompanies(); fillModels('');
   selC.disabled = selM.disabled = false;
-  fetch('../compare.txt').then(function (r) { return r.text(); }).then(function (t) {
+  fetch('/compare.txt').then(function (r) { return r.text(); }).then(function (t) {
     var list = [], re = /^Q(\d+): (.+)$/gm, m;
     while ((m = re.exec(t))) list.push({ i: parseInt(m[1], 10) - 1, text: m[2].trim() });
     fillQuestions(list); selQ.disabled = false; status.textContent = 'Select a question above to see how each interviewed model responded.';
