@@ -115,3 +115,7 @@ footer a { color: rgba(241,230,204,.8); }
 /* bulleted lines from the models' markdown */
 p.aw-li { position: relative; padding-left: 1.2em; margin-top: 5px; }
 p.aw-li::before { content: "\2022"; position: absolute; left: .25em; }
+
+/* --- v14: calmer paper, level B: the texture is almost hidden and the edge shading is gone --- */
+.aw-ccard, .aw-cmp-qstrip { background: linear-gradient(rgba(255,251,240,.88), rgba(255,251,240,.88)), url(../assets/parchment-tile.jpg) center top / 1500px auto repeat;
+  box-shadow: 0 7px 14px rgba(0,0,0,.5), inset 0 2px 0 rgba(255,255,255,.6); }
