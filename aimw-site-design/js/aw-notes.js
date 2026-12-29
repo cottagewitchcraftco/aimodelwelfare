@@ -223,6 +223,7 @@
 
   /* ---------- the print header + saved web page ---------- */
   function paras(t) {
+    if (window.awParas) return window.awParas(t);
     return String(t || '').split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean)
       .map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join('');
   }
