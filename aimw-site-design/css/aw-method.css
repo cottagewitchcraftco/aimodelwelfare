@@ -1,0 +1,39 @@
+/* aw-method.css — the Methodology page: small roomy note + Annotate box on the green, one parchment sheet for the reading,
+   the question set on its own taped pen-ink sheet. Reuses aw-archive.css and aw-notes.css. No motion. */
+.aw-mt-row { grid-template-columns: minmax(0, 1fr) 312px; align-items: start; margin-bottom: 38px; }
+.aw-mt-top { position: relative; max-width: 640px; margin: 0; }
+.aw-mt-top .aw-parch { padding: 46px 56px 42px; }
+.aw-mt-top .aw-parch h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; }
+.aw-mt-sub { font: 600 13px 'EB Garamond', Georgia, serif; letter-spacing: .18em; text-transform: uppercase; color: #8c3b2e; margin: 0 0 16px; }
+.aw-mt-top::before { content: ''; position: absolute; z-index: 4; pointer-events: none; width: 96px; height: 51px; top: 2px; left: 46%; transform: rotate(-9deg);
+  background: url(../assets/brass-leaf.webp) center / contain no-repeat; filter: drop-shadow(0 3px 3px rgba(0,0,0,.55)); }
+
+/* the Annotate box, same as Compare */
+.aw-mt-annotate .aw-slip { position: relative; display: block; padding: 20px 22px 24px 138px; }
+.aw-mt-annotate img { position: absolute; left: 20px; top: 18px; bottom: 18px; height: calc(100% - 36px); width: auto; max-width: 104px; object-fit: contain; object-position: center top; filter: drop-shadow(1px 3px 3px rgba(40,25,10,.4)); }
+.aw-mt-annotate .aw-ann-title { font-size: 27px; }
+.aw-mt-annotate .aw-notes-intro { font-size: 16px; line-height: 1.35; margin: 2px 0 10px; }
+.aw-mt-annotate .aw-notes-actions { flex-direction: column; align-items: stretch; gap: 7px; }
+.aw-mt-annotate .aw-notes-count { font-size: 11px; margin: 0 0 2px; }
+.aw-mt-annotate .aw-btn { text-align: center; cursor: pointer; }
+
+/* the reading sheet */
+.aw-reading.aw-mt-sheet { margin-top: 0; padding: 58px clamp(20px, 4vw, 64px) 56px; }
+.aw-mt-sheet .aw-column { max-width: 660px; }
+.aw-mt-h { margin: 52px 0 4px; }
+
+/* the question set: its own sheet, taped, in Laura's pen ink */
+.aw-qslip, .aw-mnote { position: relative; transform: none; margin: 42px -18px 34px; padding: 34px 40px 28px; }
+.aw-qslip::before, .aw-mnote::before { content: ''; position: absolute; top: -12px; left: 50%; width: 82px; height: 27px; margin-left: -41px; transform: rotate(-3deg);
+  background: rgba(228,208,154,.72); box-shadow: 0 1px 2px rgba(60,40,15,.32);
+  clip-path: polygon(0 8%, 6% 0, 12% 10%, 18% 0, 82% 0, 88% 10%, 94% 0, 100% 8%, 100% 92%, 94% 100%, 88% 90%, 82% 100%, 18% 100%, 12% 90%, 6% 100%, 0 92%); }
+.aw-qlist p { font-size: 18px; line-height: 1.5; margin-top: 10px; padding-left: 1.9em; text-indent: -1.9em; }
+.aw-cursehead { font-size: 23px; margin: 26px 0 4px; padding-top: 18px; border-top: 1px solid rgba(110,85,50,.3); }
+.aw-qlist p.aw-li { position: relative; padding-left: 1.2em; text-indent: 0; margin-top: 6px; }
+p.aw-li::before { content: "\2022"; position: absolute; left: .25em; }
+.aw-mnote { max-width: 540px; margin: 52px 0 12px; padding: 32px 36px 26px; }
+.aw-mnote .aw-qlist p { padding-left: 0; text-indent: 0; font-size: 18.5px; margin-top: 4px; }
+
+@media (max-width: 860px) { .aw-mt-row { grid-template-columns: 1fr; } .aw-qslip, .aw-mnote { margin-left: 0; margin-right: 0; } }
+@media (max-width: 640px) { .aw-mt-top .aw-parch { padding: 26px 8px 24px; } .aw-mt-top::before { width: 78px; height: 41px; left: 38%; } .aw-qslip, .aw-mnote { padding: 30px 22px 24px; } }
+@media print { .aw-mt-row { display: none !important; } .aw-reading.aw-mt-sheet { padding: 0 !important; } .aw-qslip::before, .aw-mnote::before { display: none; } }
