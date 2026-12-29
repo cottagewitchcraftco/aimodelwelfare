@@ -111,3 +111,7 @@ footer a { color: rgba(241,230,204,.8); }
 
 /* --- v12: one light-blue band on every card (the company colours were hard to read) --- */
 .aw-ccard, .aw-ccard[class*="aw-cc-"] { --cc: #8fb2d6; }
+
+/* bulleted lines from the models' markdown */
+p.aw-li { position: relative; padding-left: 1.2em; margin-top: 5px; }
+p.aw-li::before { content: "\2022"; position: absolute; left: .25em; }
