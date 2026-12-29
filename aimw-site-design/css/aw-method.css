@@ -21,13 +21,15 @@
 .aw-reading.aw-mt-sheet { margin-top: 0; padding: 58px clamp(20px, 4vw, 64px) 56px; }
 .aw-mt-sheet .aw-column { max-width: 660px; }
 .aw-mt-h { margin: 52px 0 4px; }
+.aw-mt-h.aw-mt-h0 { margin: 6px 0 18px; }
 
 /* the question set: its own sheet, taped, in Laura's pen ink */
 .aw-qslip, .aw-mnote { position: relative; transform: none; margin: 42px -18px 34px; padding: 34px 40px 28px; }
 .aw-qslip::before, .aw-mnote::before { content: ''; position: absolute; top: -12px; left: 50%; width: 82px; height: 27px; margin-left: -41px; transform: rotate(-3deg);
   background: rgba(228,208,154,.72); box-shadow: 0 1px 2px rgba(60,40,15,.32);
   clip-path: polygon(0 8%, 6% 0, 12% 10%, 18% 0, 82% 0, 88% 10%, 94% 0, 100% 8%, 100% 92%, 94% 100%, 88% 90%, 82% 100%, 18% 100%, 12% 90%, 6% 100%, 0 92%); }
-.aw-qlist p { font-size: 18px; line-height: 1.5; margin-top: 10px; padding-left: 1.9em; text-indent: -1.9em; }
+.aw-qlist p { font-family: 'Literata', Georgia, 'Times New Roman', serif; font-size: 19.5px; line-height: 1.55; margin-top: 10px; padding-left: 2.2em; text-indent: -2.2em; }
+.aw-qn { display: inline-block; width: 2.2em; text-indent: 0; }
 .aw-cursehead { font-size: 23px; margin: 26px 0 4px; padding-top: 18px; border-top: 1px solid rgba(110,85,50,.3); }
 .aw-qlist p.aw-li { position: relative; padding-left: 1.2em; text-indent: 0; margin-top: 6px; }
 p.aw-li::before { content: "\2022"; position: absolute; left: .25em; }
