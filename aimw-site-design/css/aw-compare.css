@@ -119,3 +119,13 @@ p.aw-li::before { content: "\2022"; position: absolute; left: .25em; }
 /* --- v14: calmer paper, level B: the texture is almost hidden and the edge shading is gone --- */
 .aw-ccard, .aw-cmp-qstrip { background: linear-gradient(rgba(255,251,240,.88), rgba(255,251,240,.88)), url(../assets/parchment-tile.jpg) center top / 1500px auto repeat;
   box-shadow: 0 7px 14px rgba(0,0,0,.5), inset 0 2px 0 rgba(255,255,255,.6); }
+
+/* --- v15: a parchment sheet beneath the question and the cards (light on light, no glare against the green) --- */
+.aw-cmp-sheet { position: relative; padding: 34px clamp(18px, 3vw, 34px) 38px; border-radius: 3px; margin: 0 0 40px; color: var(--aw-ink, #2a2013);
+  background: linear-gradient(rgba(255,246,222,.16), rgba(255,246,222,.16)), url(../assets/parchment-tile.jpg) center top / 1200px auto repeat;
+  box-shadow: 0 -1px 0 rgba(60,40,15,.45), 0 7px 14px rgba(0,0,0,.45), inset 0 2px 0 rgba(255,255,255,.5), inset 0 0 46px rgba(120,85,40,.34), inset 0 0 0 1px rgba(110,80,40,.35); }
+.aw-cmp-sheet .aw-cmp-qstrip { margin: 0 0 28px; padding: 0 0 18px; background: none; box-shadow: none; border-radius: 0; border-bottom: 1px solid rgba(110,85,50,.3); }
+.aw-cmp-sheet .aw-cmp-grid { gap: 26px 24px; }
+.aw-cmp-sheet .aw-ccard { background: linear-gradient(rgba(255,252,243,.93), rgba(255,252,243,.93)), url(../assets/parchment-tile.jpg) center top / 1500px auto repeat;
+  box-shadow: 0 3px 8px rgba(60,40,15,.28), inset 0 1px 0 rgba(255,255,255,.8), inset 0 0 0 1px rgba(110,80,40,.18); }
+@media print { .aw-cmp-sheet { background: none !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; } }
