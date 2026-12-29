@@ -141,3 +141,13 @@ a { color: inherit; }
   .h3-pgrid { grid-template-columns: 1fr; }
 }
 @media print { .h3-top, .h3-leather, .bc, .h3-end { display: none; } }
+
+/* ---- try-out: ?s=stone — one calm stone-gray ground for the whole page, no framed bands ---- */
+.s-stone body { background: #2b2926; }
+.s-stone .h3-leather, .s-stone .h3-end { display: none; }
+.s-stone .manifesto-band { background: none !important; background-image: none !important; box-shadow: none !important; }
+.s-stone .manifesto-band::before, .s-stone .manifesto-band::after { display: none !important; }
+.s-stone .mb-veins { display: none; }
+.s-stone .h3-man { padding: 3.4rem 1.5rem 3.2rem; }
+.s-stone .h3-pil { padding: 3.2rem 1.5rem 4rem; }
+.s-stone .h3-p { border-top-color: rgba(247,237,208,.28); }
