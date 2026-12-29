@@ -30,6 +30,7 @@
   function slot(n) { return document.querySelector('[data-slot="' + n + '"]'); }
   function esc(s) { return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
   function paras(text) {
+    if (window.awParas) return window.awParas(text);
     return String(text || '').split(/\n\s*\n/).map(function (p) { return p.trim(); })
       .filter(Boolean).map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join('');
   }
