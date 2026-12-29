@@ -155,7 +155,8 @@ a { color: inherit; }
 .s-stone .h3-top { border-bottom: 0; }
 .h3-card { padding: 38px 44px 40px; }
 .h3-card h1 { font-size: clamp(32px, 3.4vw, 46px); margin: 0; }
-/* zoomed in on the cottage, like her viewer: window, desk, shelf and wall - no floor, no barrel */
+/* the cottage framed exactly like her image viewer: left 4.6%, right 13.3%, top 13.0%, bottom 23.3% cut off; frame 3.01:1 */
 @media (min-width: 901px) {
-  .h3-hero > img { position: absolute; left: -2%; top: -34px; width: 138%; max-width: none; height: auto; object-fit: fill; }
+  .h3-hero { height: auto; aspect-ratio: 3.008 / 1; overflow: hidden; }
+  .h3-hero > img { position: absolute; left: -5.60%; top: -20.45%; width: 121.83%; max-width: none; height: auto; object-fit: fill; }
 }
