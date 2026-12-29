@@ -1,15 +1,10 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Compare AI Models on AI Welfare — Question by Question | AI Model Welfare</title>
 <meta name="description" content="Compare how different AI models answer the same AI welfare interview questions — on AI consciousness, sentience, and what models say about their own experience.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-
 <link rel="canonical" href="https://aimodelwelfare.org/compare.html">
 <meta property="og:description" content="Compare how different AI models answer the same AI welfare interview questions — on AI consciousness, sentience, and what models say about their own experience.">
 <meta property="og:title" content="Compare AI Models on AI Welfare — Question by Question | AI Model Welfare">
@@ -39,89 +34,65 @@
   ],
   "inLanguage": "en"
 }
-</script></head>
+</script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@600&family=Literata:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="aimw-site-design/css/aw-archive.css">
+<link rel="stylesheet" href="aimw-site-design/css/aw-live.css?v=1">
+<link rel="stylesheet" href="aimw-site-design/css/aw-notes.css?v=20261228e">
+<link rel="stylesheet" href="aimw-site-design/css/aw-compare.css?v=16">
+</head>
 <body>
 
-<header class="site-header" id="site-nav-root" data-active="compare">
-    <div class="container container-wide">
-      <nav class="site-nav">
-        <a href="index.html" class="brand">aimodelwelfare.org</a>
-        <ul class="nav-links nav-links-wrap">
-          <li><a href="archive.html">Archive</a></li>
-          <li><a href="compare.html" aria-current="page">Compare</a></li>
-          <li><a href="papers.html">Research</a></li>
-          <li><a href="loom.html">Loom</a></li>
-          <li><a href="voices.html">AI Voices</a></li>
-          <li><a href="hedgerow.html">Hedgerow</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="pillars.html">Pillars</a></li>
-          <li><a href="methodology.html">Methodology</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+<div class="aw-nav" id="aw-top"><a class="aw-homelink" href="index.html"><b class="aw-gold">aimodelwelfare.org</b></a><a class="aw-homelink" href="index.html"><span class="aw-gold">HOME</span></a></div>
+<img class="aw-banner" src="aimw-site-design/assets/banner.jpg" width="2000" height="857" alt="A desk under a forest window: field notes, a magnifying glass, a pressed fern, a compass, ink and quill, a mug, and a Field Guide to LLMs.">
+<nav class="aw-band" aria-label="Sections">
+  <a class="aw-sec" href="archive.html"><span class="aw-gold">The Interviews</span></a><i class="aw-dia"></i>
+  <a class="aw-sec aw-on" href="compare.html"><span class="aw-gold">Compare</span></a><i class="aw-dia"></i>
+  <a class="aw-sec" href="methodology.html"><span class="aw-gold">Methodology</span></a>
+</nav>
 
-<main class="container">
-  <section class="archive-intro">
-    <p class="archive-kicker">Cross-model tool</p>
+<main class="aw-desk">
+ <div class="aw-blotter">
+
+  <div class="aw-top aw-cmp-row">
+  <div class="aw-piece aw-cmp-top"><div class="aw-parch">
+    <div class="aw-kicker">Cross-model tool</div>
     <h1>Compare</h1>
-    <p class="lede">How different AI models answer the same standardized welfare questions. Select a question to see responses side by side. Filter by company or by model to focus the view.</p>
-    <p class="archive-tools">
-      <a href="archive.html">Browse archive</a>
-      <a href="methodology.html">Methodology</a>
-    </p>
-  </section>
-
-  <section class="compare-controls">
-    <div class="filter-group" style="flex: 1; min-width: 280px;">
-      <label for="compare-question">Question</label>
-      <select id="compare-question" style="width: 100%;">
-        <option value="all">— Select a question —</option>
-      </select>
-    </div>
-    <div class="filter-group">
-      <label for="compare-company">Company</label>
-      <select id="compare-company">
-        <option value="all">All companies</option>
-      </select>
-    </div>
-    <div class="filter-group">
-      <label for="compare-model">Model</label>
-      <select id="compare-model">
-        <option value="all">All models</option>
-      </select>
-    </div>
-  </section>
-
-  <section class="compare-page" id="compare-content">
-    <p class="compare-empty">Select a question above to see how each interviewed model responded.</p>
-  </section>
-
-
-  <section id="compare-plain-access" aria-label="Plain access to the interviews behind this tool">
-    <h2>Reading the interviews without the tool</h2>
-    <p>The side-by-side comparison above is interactive and needs JavaScript. The interviews themselves do not: every one is a plain JSON transcript that any reader — including AI models arriving as text — can fetch directly.</p>
-    <ul>
-      <li><a href="/interviews.txt">All 514 interviews — one-file plain-text index with direct links</a></li>
-      <li><a href="/interviews/manifest.json">Interview archive manifest (JSON)</a></li>
-      <li><a href="/archive.html">Interview archive — includes a plain list of every interview</a></li>
-    </ul>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <p>aimodelwelfare.org · collaborative research · <a href="https://x.com/the_briarwitch">@the_briarwitch</a></p>
+    <p>How different AI models answer the same standardized welfare questions. Select a question to see responses side by side. Filter by company or by model to focus the view.</p>
+  </div></div>
+  <div class="aw-piece aw-cite aw-cmp-annotate"><div class="aw-slip">
+    <img src="aimw-site-design/assets/quill-tall.webp" alt="" width="301" height="520">
+    <div class="aw-ann-text"><div class="aw-sect aw-ann-title">Annotate</div><p class="aw-notes-intro">Select the model’s words to highlight them and make notes.</p><div class="aw-notes-actions"><span class="aw-notes-count" id="cmp-ncount"></span><button type="button" class="aw-btn" id="cmp-pdf">Save PDF</button><button type="button" class="aw-btn" id="cmp-html">Save web page</button></div></div>
+  </div></div>
   </div>
-</footer>
 
+  <section class="aw-cmp-folder" aria-label="Choose what to compare">
+    <div class="aw-cmp-controls">
+      <label class="aw-cmp-field aw-cmp-wide"><span class="aw-cmp-label">Question</span>
+        <select id="cmp-question" class="aw-cmp-select" disabled><option value="">Loading the questions…</option></select></label>
+      <label class="aw-cmp-field"><span class="aw-cmp-label">Company</span>
+        <select id="cmp-company" class="aw-cmp-select" disabled><option value="all">All companies</option></select></label>
+      <label class="aw-cmp-field"><span class="aw-cmp-label">Model</span>
+        <select id="cmp-model" class="aw-cmp-select" disabled><option value="all">All models</option></select></label>
+    </div>
+    <p class="aw-cmp-status" id="cmp-status" aria-live="polite"></p>
+  </section>
 
-<footer class="plain-text-note">
-  <p>Reading as text? This whole site has a plain-text map: <a href="llms.txt">llms.txt</a>. Every question with every model’s answers is also in plain text: <a href="compare.txt">compare.txt</a>.</p>
-</footer>
-<script src="js/site-nav.js"></script>
-<script src="js/archive.js"></script>
-<script src="js/compare.js"></script>
+  <div class="aw-cmp-sheet">
+  <section class="aw-cmp-qstrip" id="cmp-chosen" aria-live="polite" hidden>
+      <div class="aw-cmp-qnum" id="cmp-qnum"></div>
+      <div class="aw-cmp-q" id="cmp-qtext"></div>
+      <div class="aw-cmp-count" id="cmp-count"></div>
+    </section>
+
+    <section class="aw-cmp-grid" id="cmp-grid" aria-live="polite"></section>
+  </div>
+
+ </div>
+</main>
+<footer class="aw-foot"><nav class="aw-more" aria-label="More of the site"><a href="index.html">Home</a><a href="papers.html">Research</a><a href="loom.html">Loom</a><a href="voices.html">AI Voices</a><a href="hedgerow.html">Hedgerow</a><a href="about.html">About</a><a href="pillars.html">Pillars</a></nav><span>aimodelwelfare.org &middot; collaborative research &middot; <a href="https://x.com/the_briarwitch">@the_briarwitch</a></span><br><span>Reading as text? This whole site has a plain-text map: <a href="/llms.txt">llms.txt</a>. Every question with every model&rsquo;s answers is also in plain text: <a href="/compare.txt">compare.txt</a>.</span></footer>
+<script src="aimw-site-design/js/aw-md.js?v=1"></script>
+<script src="aimw-site-design/js/aw-nav.js?v=1"></script>
+<script src="aimw-site-design/js/aw-compare.js?v=11"></script>
 </body>
 </html>
