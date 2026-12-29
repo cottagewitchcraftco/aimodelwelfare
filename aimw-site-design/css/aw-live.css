@@ -1,0 +1,9 @@
+/* aw-live.css — small additions for the real (promoted) Archive, Compare and Methodology pages:
+   the nav bar links home, and a footer strip links to the rest of the site. No motion. */
+.aw-homelink { text-decoration: none; color: inherit; }
+.aw-foot { text-align: center; padding: 30px 16px 40px; font: 15px/1.9 'Literata', Georgia, serif; color: #cdbf9c; }
+.aw-foot a { color: #e9cf85; }
+.aw-foot .aw-more { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 26px; margin: 0 0 14px; font: 600 18px/1.6 'EB Garamond', Georgia, serif; letter-spacing: .04em; }
+.aw-foot .aw-more a { text-decoration: none; }
+.aw-foot .aw-more a:hover { text-decoration: underline; }
+@media print { .aw-foot { display: none; } }
