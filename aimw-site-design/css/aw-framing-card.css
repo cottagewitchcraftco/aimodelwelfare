@@ -130,3 +130,7 @@
 
 /* reasoning trace: upright, not italic (some are very long) */
 .aw-tracetext { font-style: normal; }
+
+/* bulleted lines from the models' markdown */
+p.aw-li { position: relative; padding-left: 1.2em; margin-top: 5px; }
+p.aw-li::before { content: "\2022"; position: absolute; left: .25em; }
