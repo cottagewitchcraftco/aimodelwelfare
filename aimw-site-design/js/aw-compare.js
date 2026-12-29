@@ -20,7 +20,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var selQ = $('cmp-question'), selC = $('cmp-company'), selM = $('cmp-model'), status = $('cmp-status');
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-  function paras(t) { return String(t || '').split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean).map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join(''); }
+  function paras(t) { if (window.awParas) return window.awParas(t); return String(t || '').split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean).map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join(''); }
   function opt(v, label) { var o = document.createElement('option'); o.value = v; o.textContent = label; return o; }
 
   /* ----- fetching: only the interviews of the model you chose (never more than 14) ----- */
