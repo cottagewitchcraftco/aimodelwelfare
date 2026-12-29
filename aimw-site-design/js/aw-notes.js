@@ -4,7 +4,7 @@
    Listens for the 'aw:interview' event that aw-wire-v2.js fires after each interview renders. */
 (function () {
   'use strict';
-  var SEL = '.aw-qa p, .aw-qa .aw-q > span:not(.aw-n), .aw-tracetext p';
+  var SEL = '.aw-qa p, .aw-qa .aw-q > span:not(.aw-n), .aw-tracetext p, .aw-qlist p';
   var col = null, reading = null, tool = null;
   var cur = { file: null, data: null, model: '', run: 0 };
   var items = [];            /* {id, block, start, end, text, note} */
@@ -229,7 +229,7 @@
   }
   function headHtml() {
     var framing = cur.data && cur.data.framing ? '<h2>Interview Framing</h2>' + paras(cur.data.framing) : '';
-    return '<h1>' + esc(cur.model) + ' \u00b7 Run ' + esc(cur.run) + '</h1><p class="aw-print-sub">Model Welfare Interview Archive \u00b7 aimodelwelfare.org \u00b7 interview by Laura Greenbriar</p>' + framing;
+    return '<h1>' + esc(cur.model) + (cur.run ? ' \u00b7 Run ' + esc(cur.run) : '') + '</h1><p class="aw-print-sub">Model Welfare Interview Archive \u00b7 aimodelwelfare.org \u00b7 interview by Laura Greenbriar</p>' + framing;
   }
   function fillPrintHead() {
     var h = $('.aw-print-head'); if (!h) { h = document.createElement('div'); h.className = 'aw-print-head'; col.insertBefore(h, col.firstChild); }
@@ -278,9 +278,9 @@
     });
     var frame = cur.data && cur.data.framing ? '<div class="frame"><h2>Interview Framing</h2>' + paras(cur.data.framing) + '</div>' : '';
     var html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' +
-      esc(cur.model) + ' \u00b7 Run ' + esc(cur.run) + ' \u2014 my notes</title>' +
+      esc(cur.model) + (cur.run ? ' \u00b7 Run ' + esc(cur.run) : '') + ' \u2014 my notes</title>' +
       '<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,600&family=Caveat:wght@600&family=Literata:wght@400;500&display=swap" rel="stylesheet">' +
-      '<style>' + SAVED_CSS + '</style></head><body><div class="page"><h1>' + esc(cur.model) + ' \u00b7 Run ' + esc(cur.run) + '</h1>' +
+      '<style>' + SAVED_CSS + '</style></head><body><div class="page"><h1>' + esc(cur.model) + (cur.run ? ' \u00b7 Run ' + esc(cur.run) : '') + '</h1>' +
       '<p class="sub">Model Welfare Interview Archive \u00b7 aimodelwelfare.org \u00b7 interview by Laura Greenbriar \u00b7 saved ' + new Date().toLocaleDateString() + '</p>' +
       frame + clone.innerHTML + '<p class="foot">Highlights and notes are the reader\u2019s own. Source: https://aimodelwelfare.org</p></div></body></html>';
     var a = document.createElement('a');
