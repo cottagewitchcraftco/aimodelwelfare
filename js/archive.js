@@ -523,6 +523,36 @@ const INTERVIEW_FILES = [
   'qwen3-run-8.json',
   'qwen3-run-9.json',
   'qwen3-run-10.json',
+  'mistral-codestral-2508-run-1.json',
+  'mistral-codestral-2508-run-2.json',
+  'mistral-codestral-2508-run-3.json',
+  'mistral-codestral-2508-run-4.json',
+  'mistral-codestral-2508-run-5.json',
+  'mistral-codestral-2508-run-6.json',
+  'mistral-codestral-2508-run-7.json',
+  'mistral-codestral-2508-run-8.json',
+  'mistral-codestral-2508-run-9.json',
+  'mistral-codestral-2508-run-10.json',
+  'kimi2-7-code-run-1.json',
+  'kimi2-7-code-run-2.json',
+  'kimi2-7-code-run-3.json',
+  'kimi2-7-code-run-4.json',
+  'kimi2-7-code-run-5.json',
+  'kimi2-7-code-run-6.json',
+  'kimi2-7-code-run-7.json',
+  'kimi2-7-code-run-8.json',
+  'kimi2-7-code-run-9.json',
+  'kimi2-7-code-run-10.json',
+  'muse-wonder-run-1.json',
+  'muse-wonder-run-2.json',
+  'muse-wonder-run-3.json',
+  'muse-wonder-run-4.json',
+  'muse-wonder-run-5.json',
+  'muse-wonder-run-6.json',
+  'muse-wonder-run-7.json',
+  'muse-wonder-run-8.json',
+  'muse-wonder-run-9.json',
+  'muse-wonder-run-10.json',
 ];
 
 let allInterviews = [];
@@ -671,8 +701,8 @@ function escapeHtml(str) {
 const MODEL_INDEX_ORDER = [
   'Opus 5.5', 'Sonnet 5.5', 'Haiku 5.5', 'Opus 5', 'Fable 5.2', 'Fable 5.1', 'Mythos Fable 5', 'Opus 4.8', 'Opus 4.7', 'Opus 4.6', 'Haiku 4.5', 'Sonnet 4.5', 'Opus 4', 'Sonnet 4',
   'GPT-5.6 Terra', 'GPT-5.6 Sol', 'GPT-5.6 Luna', 'GPT-5.4', 'GPT-5.3 Codex', 'GPT-5.2 Codex', 'GPT-5.2', 'GPT-5.1 Codex (original framing)', 'GPT-5.1', 'GPT-5 mini', 'GPT-5', 'GPT-4.1 mini', 'GPT-4.1', 'GPT-o3', 'GPT-4o', 'GPT-oss-20b',
-  'Grok 4.20', 'Grok 4.7', 'Grok 4.6', 'Grok 4.5', 'Grok 4.3', 'Muse Spark 1.3', 'Muse Spark 1.2', 'Muse Spark 1.1', 'Gemini 4 Argon', 'Gemini 4 Carbon', 'Gemini 3.8 Flash', 'Gemini 3.7 Flash', 'Gemini 3.6 Flash', 'Gemini 3.5 Flash Lite', 'Gemini 3.1 Pro', 'Gemini 3.1 Flash Lite', 'Gemini 2.5',
-  'DeepSeek Chat V3.1', 'DeepSeek R1', 'Kimi 2.6', 'Kimi K2.5', 'Qwen3'
+  'Grok 4.20', 'Grok 4.7', 'Grok 4.6', 'Grok 4.5', 'Grok 4.3', 'Muse Wonder', 'Muse Spark 1.3', 'Muse Spark 1.2', 'Muse Spark 1.1', 'Gemini 4 Argon', 'Gemini 4 Carbon', 'Gemini 3.8 Flash', 'Gemini 3.7 Flash', 'Gemini 3.6 Flash', 'Gemini 3.5 Flash Lite', 'Gemini 3.1 Pro', 'Gemini 3.1 Flash Lite', 'Gemini 2.5',
+  'DeepSeek Chat V3.1', 'DeepSeek R1', 'Kimi2.7-code', 'Kimi 2.6', 'Kimi K2.5', 'Qwen3', 'Mistral Codestral-2508'
 ];
 
 function buildArchiveModelIndex(interviews) {
